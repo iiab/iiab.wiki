@@ -19,21 +19,11 @@ The first steps are the same for each system:
 ```
 "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.me/images.json
 ```
-If you like you can create a .bat or .cmd file with your favorite editor in any directory you like. Just add the same line.
-The following command is a little longer but does the same thing:
-```
-"C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo https://raw.githubusercontent.com/iiab/iiab-factory/master/box/rpi/iiab-imager/os_list_imagingutility.json
-```
-
-4. You can test George's images with:
-```
-"C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo https://raw.githubusercontent.com/georgejhunt/iiab-factory/testiiab/box/rpi/iiab-imager/os_list_imagingutility.json
-```
-
-4. If you created a .bat or .cmd file you can navigate to it in File Explorer and double click it.
-4. Another approach is to pin rpi-imager to the task bar and then edit the icon adding one of the lines above.
-4. If your .bat or .cmd file is in your path, open the command prompt, (you may need to click start, and enter "comm", and then click on the command icon).
-4. Then type "imager" or whatever you called your .bat file, get the big red window, click on "OS", and verify that "IIAB" menu is at the top of the list.
+4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image. There are easier ways:
+    1. Put the above command in an "imager.bat" or "imager.cmd" file, and you can navigate to it in File Explorer and double click it.
+    4. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
+    4. If you put you .bat or .cmd file in c:\windows, which is always in your path, you only need to type "imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
+    4. Success is verified when you see the big red rpi-imager window appear, and when you click on "OS", you see an "IIAB" menu at the top of the list.
 
 #### Linux
  
