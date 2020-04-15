@@ -1,4 +1,4 @@
-## Which **Internet In A Box** (IIAB) Image is Best for Me?
+## Which Raspberry Pi OS Image should I use for **Internet In A Box** (IIAB)?
 
 ### Raspbian Lite
  
