@@ -34,13 +34,13 @@ The first steps are the same for each system:
     apt install ./rpi-imager
  ```
  3. On my ubuntu machine, this placed the **rpi-imager** in /usr/bin/rpi-imager. This directory is usually in the path for the operating system. This means that you can type **rpi-imager** located in any directory, and it will start up.
- 4. But we are goint to put a little shell script into /usr/local/sbin/ which calls **rpi-imager** with a parameter which adds the IIAB menu items to the ones supplied by the rpi foundation.
+ 4. But we are going to put a little shell script into /usr/local/sbin/ which calls **rpi-imager** with a parameter which adds the IIAB menu items to the ones supplied by the rpi foundation.
  4. Use the text editor that your are familiar with to create a file with the following contents:
  ```
 #!/bin/bash
-# start up the rpi-imager and specify a root menu
+# start up the rpi-imager and specify a root repo
 
- /usr/bin/rpi-imager --repo https://raw.githubusercontent.com/iiab/iiab-factory/master/box/rpi/iiab-imager/os_list_imagingutility.json
+ /usr/bin/rpi-imager --repo http://iiab.me/images.json
 chmod 755  /usr/local/sbin/imager
 ```
 1. Test your script. Type ```imager```, and click on **OS**. Success is indicated if the top menu item is an IIAB item.
@@ -52,7 +52,7 @@ chmod 755  /usr/local/sbin/imager
 1. Execute the following lines by cutting and pasting into a terminal window (on my Mac the **Terminal.app** is in the Applications/utilities folder
 ```
 cd   # navigate to your home directory
-sudo cp "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo  https://raw.githubusercontent.com/iiab/iiab-factory/master/box/rpi/iiab-imager/os_list_imagingutility.json" > /usr/local/bin/imager
+sudo cp "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.me/images.json" > /usr/local/bin/imager
 sudo chmod 755 imager
 ```
 4. If you are wanting to use imager frequently, I find it convenient to drag the **Terminal.app** to the task bar so that it is easily available.
