@@ -67,7 +67,7 @@ OLPC laptops with an SD card of 32, 64, or 128 GB and a subset of the content fo
 
 #### Raspberry Pi 3, 3 B+ or 4
 
-1 GB RAM, typically with a microSD card of 32, 64, 128 or 256 GB.  Four USB ports optionally allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
+1 GB RAMor higher, typically with a microSD card of 32, 64, 128 or 256 GB.  Four USB ports optionally allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
 
 - Use the Raspbian OS _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
 
