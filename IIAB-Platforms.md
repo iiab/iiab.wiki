@@ -10,7 +10,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
    * [Raspbian Buster](https://www.raspberrypi.org/downloads/raspbian/) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
    * [Ubuntu 20.04](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (AMD64)](https://releases.ubuntu.com/20.04/) or [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660)).
-     * As of late April 2020, you may need to install Node.js 10.x manually using `apt install nodejs npm`, <!--then upgrade it to Node.js 12.x using https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa,--> then add the line `nodejs_installed: True` to the end of file `/etc/iiab/iiab_state.yml` (create this file if necessary!)
+     * As of late April 2020, until Node.js 12.x auto-installs, you might still need to install Node.js 10.x manually using `apt install nodejs npm`, <!--then upgrade it to Node.js 12.x using https://linuxconfig.org/how-to-install-node-js-on-ubuntu-20-04-lts-focal-fossa,--> then add the line `nodejs_installed: True` to the end of file `/etc/iiab/iiab_state.yml` (create this file if necessary!)
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
