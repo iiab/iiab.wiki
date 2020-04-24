@@ -10,6 +10,26 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
    * [Raspbian Buster](https://www.raspberrypi.org/downloads/raspbian/) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
    * [Ubuntu 20.04](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (AMD64)](https://releases.ubuntu.com/20.04/) or [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
+     * Before you boot Ubuntu 20.04 on Raspberry Pi, you can enter a WiFi-to-Internet SSID and password by editing file [network-config](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#3-wifi-or-ethernet) at the top-level of the microSD card.  After you boot it, we recommend you run `mv /etc/netplan/50-cloud-init.yaml /etc/netplan/02-iiab-config.yaml`.  At the end of the day, most IIAB's should contain these 2 files in /etc/netplan:
+       * 01-iiab-config.yaml containing an "ethernets:" section:
+         ```
+         network:
+           ethernets:
+             eth0:
+               dhcp4: yes
+               optional: true
+         ```
+       * 02-iiab-config.yaml containing a "wifis:" section:
+         ```
+         network:
+           wifis:
+             wlan0:
+               dhcp4: true
+               optional: true
+               access-points:
+                 [ACTUAL-SSID]:
+                   password: [REDACTED]
+         ```
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
