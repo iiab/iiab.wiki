@@ -10,8 +10,9 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
    * [Raspbian Buster](https://www.raspberrypi.org/downloads/raspbian/) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
    * [Ubuntu 20.04](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (AMD64)](https://releases.ubuntu.com/20.04/) or [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
-     * Before you first boot Ubuntu 20.04 on Raspberry Pi, you can enter a WiFi-to-Internet SSID and password by editing the pre-existing file [network-config](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#3-wifi-or-ethernet) at the top-level of the microSD card, so that IIAB can be installed over WiFi (instead of Ethernet).  Then after you boot, we recommend you run `mv /etc/netplan/50-cloud-init.yaml /etc/netplan/02-iiab-config.yaml`.  Finally, your IIAB should contain just these 2 files in /etc/netplan at the end of the day: (ideally!)
-       * 01-iiab-config.yaml containing an "ethernets:" section:
+     * Before you first boot Ubuntu 20.04 on Raspberry Pi, you can enter a WiFi-to-Internet SSID and password by editing the pre-existing file [network-config](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#3-wifi-or-ethernet) at the top-level of the microSD card (so that IIAB can be installed over WiFi, instead of over Ethernet).  Then boot the Raspberry Pi, [log in](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server), and run `mv /etc/netplan/50-cloud-init.yaml /etc/netplan/02-iiab-config.yaml`.  Finally, your IIAB should contain just these 2 files in /etc/netplan (ideally!) if you choose to abide by recommended norms &mdash; if so create/edit them to appear as follows:
+       * `/etc/netplan/01-iiab-config.yaml` should contain the "ethernets:" section:
+
          ```
          network:
            ethernets:
@@ -19,7 +20,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
                dhcp4: yes
                optional: true
          ```
-       * 02-iiab-config.yaml containing a "wifis:" section:
+       * `/etc/netplan/02-iiab-config.yaml` should contain the "wifis:" section:
          ```
          network:
            wifis:
@@ -27,8 +28,8 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
                dhcp4: true
                optional: true
                access-points:
-                 [ACTUAL-SSID]:
-                   password: [REDACTED]
+                 ACTUAL-SSID:
+                   password: ACTUAL-PASSWORD
          ```
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
