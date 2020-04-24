@@ -20,7 +20,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
                dhcp4: yes
                optional: true
          ```
-       * `/etc/netplan/02-iiab-config.yaml` should contain the "wifis:" section:
+       * `/etc/netplan/02-iiab-config.yaml` should contain the "wifis:" section &mdash; populated with your building's actual WiFi-to-Internet SSID and password:
          ```
          network:
            wifis:
