@@ -1,5 +1,5 @@
 * IIAB Tech Docs
-  * [Platforms](./IIAB-Platforms)
+  * [Platforms (OS's)](./IIAB-Platforms)
   * [Installation](./IIAB-Installation)
   * [Networking](./IIAB-Networking)
   * [Variables](./IIAB-Variables)
