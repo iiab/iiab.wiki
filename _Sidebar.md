@@ -1,3 +1,4 @@
+* [Frequently Asked Questions](http://FAQ.IIAB.IO)
 * IIAB Tech Docs
   * [Platforms (OS's)](./IIAB-Platforms)
   * [Installation](./IIAB-Installation)
