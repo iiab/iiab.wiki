@@ -40,8 +40,8 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 - [Kolibri 0.13.2+](https://medium.com/kolibri-releases/kolibri-v0-13-is-here-4ac99259367a) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Nextcloud 18.0.4+](https://nextcloud.com/blog/) ([changelog](https://nextcloud.com/changelog/#latest18)) with URL _box/nextcloud_
 - [Calibre-Web 0.6.6](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_
-- [Calibre 4.14+](https://calibre-ebook.com/whats-new) on PC's (3.39.1+ on Raspbian, 4.12+ on Ubuntu) with URL _box:8080_
-- [Lokole 0.5.12+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/opwen-webapp/releases)) email for rural communities, students and teachers, with URL _box/lokole_
+- [Calibre](https://calibre-ebook.com/whats-new) 4.12+ on Ubuntu and 3.39.1+ on Raspbian/Debian, with URL _box:8080_
+- [Lokole 0.6.1+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers, with URL _box/lokole_
 - [Moodle 3.8.2+](https://docs.moodle.org/dev/Moodle_3.8.2_release_notes) based on [3.8](https://docs.moodle.org/dev/Moodle_3.8_release_notes), with URL _box/moodle_
 - [WordPress 5.4+](https://wordpress.org/news/2020/03/adderley/) with URL _box/wordpress_
 - [Kiwix 3.1.0-2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
@@ -78,9 +78,7 @@ Frequently Asked Questions: [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
 
 ### Known Issues
 
-- On Ubuntu 18.04, IIAB's [1-line installer](http://download.iiab.io) must be run as root  <sub><sub>[#1714](https://github.com/iiab/iiab/issues/1714)</sub></sub>
 - If you install IIAB on one kind of Raspberry Pi (e.g. RPi 4) and then move the microSD card to another kind of Raspberry Pi (e.g. RPi 3 / 3 B+, or e.g. RPi Zero W) you'll likely need to run `rfkill unblock wifi`.  Do this after the microSD is inserted into the new hardware, so that hostapd (and your IIAB hotspot!) work.  <sub><sub>[#2265](https://github.com/iiab/iiab/issues/2265)</sub></sub>
-- Admin Console removes comments from local_vars.yml  <sub><sub>[#1964](https://github.com/iiab/iiab/issues/1964)</sub></sub>
 - Nextcloud video(s) might not play?  <sub><sub>[#2262](https://github.com/iiab/iiab/issues/2262)</sub></sub>
 - Kolibri blocks you from logging in at times, with its login page infinitely/rapidly looping.  Deleting your browser's cookies is not quite enough to work around this problem, but running your browser in incognito/privacy mode does work.  <sub><sub>[#1532](https://github.com/iiab/iiab/issues/1532)</sub></sub>
 - Sugarizer generally requires MongoDB, which is no longer packaged by Linux OS's like Debian 10 Buster.  <sub><sub>[#1437](https://github.com/iiab/iiab/issues/1437)</sub></sub>
