@@ -63,7 +63,7 @@ As of July 2019, for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Relea
 
 2. Delete your existing/installed Map Pack from within `/library/www/osm-vector-maps` &mdash; it will be a sub-directory named something like `en-osm-omt_africa_2017-07-03_v0.2` &mdash; that contains many gigabytes.
 
-3. Not necessary after 2019-06-26:
+3. <strike>Not necessary after 2019-06-26:</strike>
 
    <strike>Use a text editor like `nano` to remove the deleted Map Pack's stanza (all 8 lines of it) from:</strike>
 
