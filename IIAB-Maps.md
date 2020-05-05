@@ -17,7 +17,7 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
   - World to Zoom 10 &mdash; 1.69 GB
   - The Entire World &mdash; which now fits within ~53 GB ([Live Demo!](http://iiab.me/maps))
 
-This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see the [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics) sections below.
+This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## How do I install an IIAB Map Pack for my region?
 
@@ -39,7 +39,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 ## Can I upgrade an IIAB Map Pack?
 
-Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the [instructions above](https://github.com/iiab/iiab/wiki/IIAB-Maps/_edit#how-do-i-install-an-iiab-map-pack-for-my-region).
+Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the [instructions above](#how-do-i-install-an-iiab-map-pack-for-my-region).
 
 But for those trying to understand how it all works, here below are summary details.
 
