@@ -37,19 +37,27 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 5. Once your Map Pack is installed, try it out at http://box/maps &mdash; and also look over your new IIAB home page (typically http://box, http://box.lan, http://172.18.96.1, or http://box.local) where a new Content Pack should appear, briefly describing the Map Pack you installed &mdash; for students and teachers to click on!
 
-## How do I upgrade an IIAB Map Pack?
+## Can I upgrade an IIAB Map Pack?
+
+Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the [instructions above](https://github.com/iiab/iiab/wiki/IIAB-Maps/_edit#how-do-i-install-an-iiab-map-pack-for-my-region).
+
+But for those trying to understand how it all works, here are summary details:
 
 In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:
 
 - http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
 
-In the future, IIAB Maps will use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs more automagically, while noting that the internal format for Map Packs may change!  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
+This is stored on your IIAB here: (as of April 2020)
+
+- /etc/iiab/regions.json
+
+In the future, IIAB Maps may use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs more automagically, while noting that the internal format for Map Packs may change!  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
 
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate _(published Map Packs)_
 - https://github.com/georgejhunt/maps/blob/new-bboxes/resources/regions.json _(deprecated)_
 - https://github.com/iiab/maps/blob/master/osm-source/ukids/assets/regions.json _(deprecated)_
 
-As of July 2019, for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)) the process of upgrading an IIAB Map Pack could be done manually following these instructions:
+As of July 2019, for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes) the process of upgrading an IIAB Map Pack could be done manually following these instructions: _(some of these details may have since changed!)_
 
 1. Back up your Internet-in-a-Box (IIAB) using one of the techniques described in http://FAQ.IIAB.IO > "How do I back up, shrink & copy IIAB microSD cards?"
 
