@@ -10,7 +10,7 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
 - Search for cities/towns/settlements that have more than 1000 people (127,654 are included).
 - Attractive [IIAB Map Packs](http://iiab.me/maps/maplist/) (most are 4-to-23 GB each) now available for:
 
-  - ~7 Major Continents
+  - 7 Major "Continents"
   - The Middle East
   - Central America & the Caribbean
   - Spanish-speaking Regions
@@ -27,7 +27,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region:
 
-   - As of May 2020 you can choose among each of the ~7 major continents, Central America (3.77 GB), the Middle East (7.66 GB), Spanish-speaking Regions (8.30 GB), World to Zoom 10 (1.69 GB) or the World (53.17 GB).
+   - As of May 2020 you can choose among each of 7 major "continents", Central America (3.77 GB), the Middle East (7.66 GB), Spanish-speaking Regions (8.30 GB), World to Zoom 10 (1.69 GB) or the World (53.17 GB).
 
 4. After making your choice, kick off your Map Pack download/installation using the `Install Selected Region` button:
 
@@ -47,7 +47,7 @@ In the weeks/months after installing your IIAB Map Pack, you might notice that a
 
 - http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
 
-When installing IIAB, a copy of the above is placed on your IIAB here: (as of April 2020)
+When you install IIAB, a copy of the above is placed on your IIAB here: (as of April 2020)
 
 - /etc/iiab/regions.json
 
