@@ -47,11 +47,11 @@ In the weeks/months after installing your IIAB Map Pack, you might notice that a
 
 - http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
 
-This is stored on your IIAB here: (as of April 2020)
+When installing IIAB, a copy of the above is placed on your IIAB here: (as of April 2020)
 
 - /etc/iiab/regions.json
 
-In the future, IIAB Maps may use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs more automagically, while noting that the internal format for Map Packs may change!  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
+In the future, IIAB Maps may use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs more automagically, while noting that the internal format for Map Packs might change!  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
 
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate _(published Map Packs)_
 - https://github.com/georgejhunt/maps/blob/new-bboxes/resources/regions.json _(deprecated)_
