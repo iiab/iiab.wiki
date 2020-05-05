@@ -41,7 +41,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the [instructions above](https://github.com/iiab/iiab/wiki/IIAB-Maps/_edit#how-do-i-install-an-iiab-map-pack-for-my-region).
 
-But for those trying to understand how it all works, here are summary details:
+But for those trying to understand how it all works, here below are summary details.
 
 In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:
 
