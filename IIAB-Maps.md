@@ -47,7 +47,7 @@ When you [install IIAB](http://download.iiab.io), a copy of the above is placed 
 
 - `/etc/iiab/regions.json`
 
-In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after IIAB 7.1 is released in May 2020.
+In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020.
 
 ## Where are IIAB Maps stored?
 
@@ -63,7 +63,7 @@ An example (generally containing many gigabytes!) might be:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-Sometime after IIAB 7.1 is released in May 2020 (as [#1726](https://github.com/iiab/iiab/issues/1726) advances) IIAB Map Packs might instead be stored herein:
+Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020 (as [#1726](https://github.com/iiab/iiab/issues/1726) advances) IIAB Map Packs might instead be stored herein:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
