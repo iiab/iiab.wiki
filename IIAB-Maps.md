@@ -49,9 +49,9 @@ When you [install IIAB](http://download.iiab.io), a copy of the above is placed 
 
 In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020.
 
-## Where are IIAB Maps stored?
-
 If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
+
+## Where are IIAB Maps stored?
 
 IIAB Map Packs are published to the Internet Archive for download, in places like:
 
@@ -68,6 +68,8 @@ An example (generally containing many gigabytes!) might be:
 Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020 (as [#1726](https://github.com/iiab/iiab/issues/1726) advances) IIAB Map Packs might instead be stored herein:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
+
+If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
 
 ## Known Issues ##
 
