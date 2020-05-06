@@ -51,11 +51,13 @@ In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json a
 
 ## Where are IIAB Maps stored?
 
-If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
+If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
 
-- https://archive.org/search.php?query=osm-vector&sort=-publicdate _(published Map Packs)_
+IIAB Map Packs are published to the Internet Archive for download, in places like:
 
-Locally, IIAB Map Packs themselves are stored in a subdirectory of:
+- https://archive.org/search.php?query=osm-vector&sort=-publicdate
+
+After you've downloaded and installed a Map Pack (following instructions [How do I install an IIAB Map Pack for my region?](#how-do-i-install-an-iiab-map-pack-for-my-region)) it will be stored locally on your IIAB in a subdirectory of:
 
 - `/library/www/osm-vector-maps`
 
