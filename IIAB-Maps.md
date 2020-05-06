@@ -39,7 +39,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 ## Can I upgrade an IIAB Map Pack?
 
-Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the [instructions above](#how-do-i-install-an-iiab-map-pack-for-my-region).
+Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the above instructions ([How do I install an IIAB Map Pack for my region?](#how-do-i-install-an-iiab-map-pack-for-my-region))
 
 But for those trying to understand how it all works, here below are summary details.
 
