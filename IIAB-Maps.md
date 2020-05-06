@@ -31,7 +31,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 4. After making your choice, kick off your Map Pack download/installation using the `Install Selected Region` button:
 
-   - Please be patient as this can sometimes take a few hours, depending on your Internet connection etc!  You can monitor the progress by clicking `Utilities` (on top) > `Display Job Status` (on the left).
+   - Please be patient as this can sometimes take several (or many) hours, depending on your Internet connection etc!  You can monitor the progress by clicking `Utilities` (on top) > `Display Job Status` (on the left).
 
    - Here's a working example of IIAB maps in action, so you know how they'll appear after your chosen Map Pack unpacks and installs itself, including fully-zoomable details of all continents in this example: http://iiab.me/maps
 
