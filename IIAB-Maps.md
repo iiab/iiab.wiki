@@ -37,62 +37,45 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 5. Once your Map Pack is installed, try it out at http://box/maps &mdash; and also look over your new IIAB home page (typically http://box, http://box.lan, http://172.18.96.1, or http://box.local) where a new Content Pack should appear, briefly describing the Map Pack you installed &mdash; for students and teachers to click on!
 
-## Can I upgrade an IIAB Map Pack?
+## Where is the regions.json "catalog" of available IIAB Maps?
 
-Not necessarily.  Your best bet is to install a fresh copy of the [very latest IIAB](http://download.iiab.io) &mdash; and then follow the above instructions ([How do I install an IIAB Map Pack for my region?](#how-do-i-install-an-iiab-map-pack-for-my-region))
-
-But for those trying to understand how it all works, here below are summary details.
-
-In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:
+This link should always show the latest "catalog" of available IIAB Maps Packs:
 
 - http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
 
-When you install IIAB, a copy of the above is placed on your IIAB here: (as of April 2020)
+When you [install IIAB](http://download.iiab.io), a copy of the above is placed locally on your IIAB here: (since April 2020)
 
 - `/etc/iiab/regions.json`
 
-In the future, IIAB Maps may use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs more automagically, while noting that the internal format for Map Packs might change!  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
+In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after IIAB 7.1 is released in May 2020.
+
+## Where are IIAB Maps stored?
+
+If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), and we can explain some of the underlying mechanics like:
 
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate _(published Map Packs)_
-- https://github.com/georgejhunt/maps/blob/new-bboxes/resources/regions.json _(deprecated)_
-- https://github.com/iiab/maps/blob/master/osm-source/ukids/assets/regions.json _(deprecated)_
 
-As of July 2019, for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes) the process of upgrading an IIAB Map Pack could be done manually following these instructions: _(some of these details may have since changed!)_
+Locally, IIAB Map Packs themselves are stored in a subdirectory of:
 
-1. Back up your Internet-in-a-Box (IIAB) using one of the techniques described in http://FAQ.IIAB.IO > "How do I back up, shrink & copy IIAB microSD cards?"
+- `/library/www/osm-vector-maps`
 
-2. Delete your existing/installed Map Pack from within `/library/www/osm-vector-maps` &mdash; it will be a sub-directory named something like `en-osm-omt_africa_2017-07-03_v0.2` &mdash; that contains many gigabytes.
+An example (generally containing many gigabytes!) might be:
 
-3. <strike>Not necessary after 2019-06-26:</strike>
+- `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-   <strike>Use a text editor like `nano` to remove the deleted Map Pack's stanza (all 8 lines of it) from:</strike>
+Sometime after IIAB 7.1 is released in May 2020 (as [#1726](https://github.com/iiab/iiab/issues/1726) advances) IIAB Map Packs might instead be stored herein:
 
-   <strike>`/library/www/html/common/assets/vector-map-idx.json`</strike>
+- `/library/www/osm-vector-maps/viewer/tiles`
 
-4. [Upgrade your IIAB software](http://wiki.laptop.org/go/IIAB/FAQ#Can_I_upgrade_IIAB_software.3F) as explained within http://FAQ.IIAB.IO
+## Known Issues ##
 
-   _Optimization: if you're in a hurry, and you're sure you don't want to upgrade other IIAB Apps (using `./iiab-install --reinstall`) then instead run `./runrole osm-vector-maps` at that point, which completes a lot faster (in about 1 minute)._
+As of May 2020, some known issues include:
 
-5. Get your **new** Map Pack by following the original instructions above ("How do I install an IIAB Map Pack for my region?") i.e. http://box.lan/admin > `Install Content` > `Get Map Region`.
+- [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
+- [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
+- [#1800](https://github.com/iiab/iiab/issues/1800) "Remove confusing alert"
 
-6. Beautify, update or [customize your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) (e.g. http://box) as necessary!
-
-## Warnings ##
-
-1. If you downloaded a Map Pack prior to 2019-07-25, you can make it work far more reliably on mobile devices & low-memory client machines by running these manual steps:
-
-   ```
-   sudo su -
-   cd /library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.23    # YOUR MAP PACK DIRECTORY
-   mv main.js main.js.old
-   wget https://raw.githubusercontent.com/iiab/maps/master/osm-source/regional-base/build/main.js
-   ```
-
-   As corresponds to PR [iiab/iiab-admin-console#247](https://github.com/iiab/iiab-admin-console/pull/247).
-
-2. In some upgrade situations glitches can arise, e.g. [#1791](https://github.com/iiab/iiab/issues/1791), [#1793](https://github.com/iiab/iiab/issues/1793) and [#1800](https://github.com/iiab/iiab/issues/1800).
-
-   If you get completely stuck, don't hesitate to [contact us](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) !
+If you get completely stuck, don't hesitate to [contact us](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) !
 
 ## What might future IIAB Maps bring?
 
