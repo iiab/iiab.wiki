@@ -39,7 +39,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 ## Where is the regions.json "catalog" of available IIAB Maps?
 
-This link should always show the latest "catalog" of available IIAB Maps Packs:
+This link should always show the latest "catalog" of available IIAB Map Packs:
 
 - http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
 
@@ -99,7 +99,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 
 Much of the original work on IIAB Maps was coordinated by Braddock Gaskill and Joel Steres in 2012-2015.
 
-More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)) and July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)).
+More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)) and May 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)).
 
 Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
