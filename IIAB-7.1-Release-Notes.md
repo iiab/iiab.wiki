@@ -53,7 +53,7 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 - [Node.js 12 LTS](https://medium.com/@nodejs/introducing-node-js-12-76c41a1b3f3f) ([changelog](https://nodejs.org/en/blog/release/))  <sub><sub>[PR #2075](https://github.com/iiab/iiab/pull/2075)</sub></sub>
 - USB sticks/drives ([containing teacher content, "instantly" displayed at http://box/usb](http://faq.iiab.io/#Can_teachers_display_their_own_content.3F)) can now be removed cleanly and reliably  <sub><sub>[#2277](https://github.com/iiab/iiab/issues/2277)</sub></sub>
 - [iiab-diagnostics](https://github.com/iiab/iiab/blob/master/scripts/iiab-diagnostics.README.md) now uses dpaste.com so [volunteers](http://internet-in-a-box.org/pages/contributing.html) can help you with remote IT support, redacting your passwords to protect your community's security  <sub><sub>[PR #2339](https://github.com/iiab/iiab/pull/2339)</sub></sub>
-- [WikiHow](https://wikihow.com/) is now searchable in Spanish  <sub><sub>[PR #2198](https://github.com/iiab/iiab/pull/2198)</sub></sub>
+- [WikiHow](https://wikihow.com/) is now searchable in Spanish  <sub><sub>[PR #2349](https://github.com/iiab/iiab/pull/2349)</sub></sub>
 
 ### What might future versions bring?
 
