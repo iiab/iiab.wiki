@@ -57,11 +57,15 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 
 ### What might future versions bring?
 
+- IIAB out-of-box guided discovery:
+  - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
+  - Automatic installation of "content bouquets" during IIAB installation (up to 64 GB or 128 GB typically) so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
+  - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
+  - Out-of-box experience/guidance on our most popular OS ("Raspbian With Desktop") ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
 - Restructuring of OSM (OpenStreetMap) <sub><sub>[#877](https://github.com/iiab/iiab/issues/877), [#1726](https://github.com/iiab/iiab/issues/1726) and [similar](https://github.com/iiab/iiab/search?q=OSM&type=Issues)</sub></sub>
-- Automatic installation of "content bouquets" during IIAB installation (up to 64 GB or 128 GB typically) so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
-- IIAB out-of-box experience on "Raspbian With Desktop" OS.  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>  With [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising teachers and students, with actionable subtitles in common languages.  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
+  - Custom maps based on WikiData? (Swapnil  GSoC project)
+  - [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
 - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
-- [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
 - For a more detailed list, see the [Internet-in-a-Box (IIAB) 7.2 Milestone](https://github.com/iiab/iiab/milestone/7)
 
 ### Credits
