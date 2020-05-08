@@ -41,7 +41,7 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 - [Nextcloud 18.0.4+](https://nextcloud.com/blog/) ([changelog](https://nextcloud.com/changelog/#latest18)) with URL _box/nextcloud_
 - [Calibre-Web 0.6.7](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_
 - [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspbian/Debian) with URL _box:8080_
-- [Lokole 0.6.3+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers, with URL _box/lokole_
+- [Lokole 0.6.4+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers, with URL _box/lokole_
 - [Moodle 3.8.2+](https://docs.moodle.org/dev/Moodle_3.8.2_release_notes) based on [3.8](https://docs.moodle.org/dev/Moodle_3.8_release_notes), with URL _box/moodle_
 - [WordPress 5.4.1+](https://wordpress.org/support/wordpress-version/version-5-4-1/) based on [5.4](https://wordpress.org/news/2020/03/adderley/), with URL _box/wordpress_
 - [Kiwix 3.1.0-2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
