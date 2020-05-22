@@ -34,6 +34,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
                    password: ACTUAL-PASSWORD
          ```
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
+       * Further details within https://github.com/iiab/iiab/issues/2379#issuecomment-630512598
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
