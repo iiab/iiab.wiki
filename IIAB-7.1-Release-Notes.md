@@ -1,6 +1,6 @@
-<!--TBA: Expected in Q1 2020.>
+<!--TBA: Expected in Q2 2020.>
 
-<!--For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).-->
+<!--For now, please see the [IIAB 7.0 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes).-->
 
 ### _DRAFT_
 
