@@ -72,9 +72,11 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 
 Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To serve One & All.
 
+Building on this software and designs contributed by Shanti Bhardwa, Nzolantima Swasisa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
+
 _Not just in your own community &mdash; but by keeping in touch with our global volunteer community network ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
 
-[[Many Contributors TBA](http://internet-in-a-box.org/pages/contributing.html)]
+<!--[[Many Contributors TBA](http://internet-in-a-box.org/pages/contributing.html)]-->
 
 Join our Thursday calls if you too can help: [MINUTES.IIAB.IO](http://MINUTES.IIAB.IO)
 
