@@ -13,7 +13,8 @@
   * [Features](./Raspberry-Pi-Image-Features)
   * [Installation](./Rpi-Imager-Installation)
 * Release Notes
-  * [7.1 - DRAFT](./IIAB-7.1-Release-Notes)
+  * [7.2 - DRAFT](./IIAB-7.2-Release-Notes)
+  * [7.1 - June 6, 2020](./IIAB-7.1-Release-Notes)
   * [7.0 - Sept 30, 2019](./IIAB-7.0-Release-Notes)
   * [6.7 - Feb 21, 2019](./IIAB-6.7-Release-Notes)
   * [6.6 - Sept 12, 2018](./IIAB-6.6-Release-Notes)
