@@ -60,11 +60,11 @@ Here is the complete list of the steps required.  Some may already be done.
 
    **Traditionally we use Standard partitioning, but increasingly since 2017 LVM partitioning is possible as well.  In any case, the above "IIAB Platforms" document is the place to start for all partitioning tips.**
 
-2. Install your OS (e.g. [Ubuntu 20.04 LTS](http://releases.ubuntu.com/20.04/) or [Debian 10 "Buster"](https://www.debian.org/distrib/)) using a **minimal** install (do install ssh, but avoid installing Apache or most anything else!)  If using a Raspberry Pi 3, 3 B+ or 4, install the latest [Raspbian OS](https://www.raspberrypi.org/downloads/raspbian/) ("With Desktop" graphical version or "Lite" headless version, but DO NOT USE NOOBS) onto a microSD.  If installing onto XO laptops, use [OLPC's latest OS](http://wiki.laptop.org/go/Releases) (based on Fedora 18).  See more at [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) and read "What OS should I use? " at [FAQ.IIAB.IO](http://FAQ.IIAB.IO#What_OS_should_I_use.3F).  _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
+2. Install your OS (e.g. [Ubuntu 20.04 LTS](http://releases.ubuntu.com/20.04/) or [Debian 10 "Buster"](https://www.debian.org/distrib/)) using a **minimal** install (do install ssh, but avoid installing Apache or most anything else!)  If using a Raspberry Pi 3, 3 B+ or 4, we recommend you install the latest [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) ("With Desktop" graphical version or "Lite" headless version, but DO NOT USE NOOBS) onto a microSD.  If installing onto XO laptops, use [OLPC's latest OS](http://wiki.laptop.org/go/Releases) (based on Fedora 18).  See more at [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) and read "What OS should I use? " at [FAQ.IIAB.IO](http://FAQ.IIAB.IO#What_OS_should_I_use.3F).  _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
 
 3. While installing over Wi-Fi is possible, an Ethernet (live Internet) cable is **strongly recommended** during installation!
 
-   If you have no choice but to install over Wi-Fi, on Raspbian please use "sudo raspi-config" -> Network Options -> Wi-Fi to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
+   If you have no choice but to install over Wi-Fi, you can use use "sudo raspi-config" (on Raspberry Pi OS) -> Network Options -> Wi-Fi to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
 
    _No matter what your OS, log into your machine with an attached monitor/keyboard or via ssh.  Before proceeding, verify your Internet connection by typing:_
 ```
@@ -76,7 +76,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
 5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" for each of the commands below, that is OK too.
 
-6. On Raspbian, Ubuntu or Debian, doing everything from scratch involves a few simple steps:
+6. On Raspberry Pi OS, Ubuntu or Debian, doing everything from scratch involves a few simple steps:
 
 ```
    apt update
@@ -122,7 +122,7 @@ STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-
 ```
    curl d.iiab.io/install.txt | sudo bash
 ```
-_This 1-line installer requires the latest Raspbian OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10 (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
+_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10 (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
@@ -143,7 +143,7 @@ As explained in the above "curl" script, a reboot is generally necessary before 
    git pull
    ./iiab-install --reinstall
 ```
-Also At Your Own Risk: On Raspbian, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.laptop.org/go/IIAB/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
+Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.laptop.org/go/IIAB/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
 
 _Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._
 
@@ -180,15 +180,13 @@ Naturally, while the ["Do Everything from Scratch"](https://github.com/iiab/iiab
 
 #### Raspberry Pi 3, or 3 B+ or 4
 
-The most recent IIAB for Raspian Lite (or for the full Raspbian with Desktop, including desktop apps) can be installed from http://download.iiab.io
+We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (Lite version, or with desktop).
 
-There is also a README with instructions.
+WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
-You can also have a look at:
+As of May 2020, IIAB can also be installed on Ubuntu 20.04 LTS on Raspberry Pi.
 
-       https://www.raspberrypi.org/documentation/installation/installing-images/
-
-Please ignore everything down to **WRITING AN IMAGE TO THE SD CARD** (we support Raspbian but not NOOBS!)
+Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)) after you've installed your OS, you can then proceed to install IIAB from http://download.iiab.io
 
 #### Mini PC's like Intel NUC and Gigabyte BRIX
 
@@ -204,7 +202,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 #### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
 
-* Install [OLPC OS 13.2.10](http://wiki.laptop.org/go/Release_notes/13.2.10) or similar onto the XO laptop
+* Install [OLPC OS 13.2.11](http://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
 * In ``My Settings -> Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
 * Install git and Ansible: (for dependencies)
@@ -216,7 +214,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of late July 2019, [Ansible 2.8.2+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
+  _As of late June 2020, [Ansible 2.9.6+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
