@@ -2,15 +2,26 @@
 
 <!--For now, please see the [IIAB 7.0 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes).-->
 
-### _DRAFT_
+Internet-in-a-Box (IIAB) 7.1 was released June 6, 2020.<!-- ([announcement](https://groups.google.com/forum/m/#!topic/unleashkids/Xe0eBQ4GFso)).-->
+
+Use it to "steal" the [Internet's crown jewels](http://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
+
+Install Internet-in-a-Box (IIAB) 7.1 using its [1-line installer](http://download.iiab.io/7.1) to transform an old laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
+
+**Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.3, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
+
+In addition, our [new DIY videos](http://iiab.net/videos/) help less-connected communities get up to speed with technology essentials, to craft their very own community library.<!-- Our [YouTube videos](http://wiki.laptop.org/go/IIAB/FAQ#What_technical_documentation_exists.3F) help you customize your Internet-in-a-Box "learning hotspot" — for your school, your clinic, your library, your entire region — or your very own family.-->
+
+_The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
+
+<!--### _DRAFT_
 
 [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) version 7.1 will build upon [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes), to be released June 6, 2020 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/6), [Wiki](http://wiki.laptop.org/go/IIAB/7.1)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
 
-See our Frequently Asked Questions ([FAQ.IIAB.IO](http://wiki.laptop.org/go/IIAB/FAQ)) and consider installing a pre-release today:
+See our Frequently Asked Questions ([FAQ.IIAB.IO](http://wiki.laptop.org/go/IIAB/FAQ)) and consider installing Internet-in-a-Box today:
 
 <p align="center">
-  <b><a href=http://download.iiab.io>download.iiab.io</a></b>
-  <!--[download.iiab.io](http://download.iiab.io)-->
+  <b>curl <a href=http://download.iiab.io/7.1/install.txt>download.iiab.io/7.1/install.txt</a> | sudo bash</b>
 </p>
 
 Please [join us in making this major release happen](http://internet-in-a-box.org/pages/contributing.html), Thank You!
@@ -21,7 +32,7 @@ Internet-in-a-Box brings the [Internet's crown jewels](http://internet-in-a-box.
 
 Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
 
-Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) with a $35 Raspberry Pi 4 computer, starting today?
+Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) with a $35 Raspberry Pi 4 computer, starting today?-->
 
 ### What's New?
 
@@ -74,7 +85,7 @@ Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To s
 
 Building on this software and designs contributed by Shanti Bhardwa, Nzolantima Swasisa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
 
-_Not just in your own community &mdash; but by keeping in touch with our global volunteer community network ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
+_Not just in your own community &mdash; but by keeping in touch with our [global volunteer community network](http://internet-in-a-box.org/pages/contributing.html) ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
 
 <!--[[Many Contributors TBA](http://internet-in-a-box.org/pages/contributing.html)]-->
 
