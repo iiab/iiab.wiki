@@ -10,7 +10,7 @@ Install Internet-in-a-Box (IIAB) 7.1 using its [1-line installer](http://downloa
 
 **Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.3, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
 
-In addition, our [new DIY videos](http://iiab.net/videos/) help less-connected communities get up to speed with technology essentials, to craft their very own community library.<!-- Our [YouTube videos](http://wiki.laptop.org/go/IIAB/FAQ#What_technical_documentation_exists.3F) help you customize your Internet-in-a-Box "learning hotspot" — for your school, your clinic, your library, your entire region — or your very own family.-->
+In addition, our [new DIY videos](http://iiab.net/videos/) help less-connected communities get up to speed with technology essentials, to craft their very own IIAB community library.<!-- Our [YouTube videos](http://wiki.laptop.org/go/IIAB/FAQ#What_technical_documentation_exists.3F) help you customize your Internet-in-a-Box "learning hotspot" — for your school, your clinic, your library, your entire region — or your very own family.-->
 
 _The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
 
