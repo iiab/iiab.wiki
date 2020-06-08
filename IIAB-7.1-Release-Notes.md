@@ -6,7 +6,7 @@
 
 Use it to "steal" the [Internet's crown jewels](http://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
-Install Internet-in-a-Box (IIAB) 7.1 using its [1-line installer](http://download.iiab.io/7.1) to transform an old laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
+Install Internet-in-a-Box (IIAB) 7.1 using its [1-line installer](http://download.iiab.io/7.1) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
 
 **Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.3, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
 
