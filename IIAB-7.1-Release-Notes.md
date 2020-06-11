@@ -79,6 +79,8 @@ Why not build your own [LIBRARY OF ALEXANDRIA](https://www.youtube.com/channel/U
 - Restructuring of OSM (OpenStreetMap) <sub><sub>[#877](https://github.com/iiab/iiab/issues/877), [#1726](https://github.com/iiab/iiab/issues/1726) and [similar](https://github.com/iiab/iiab/search?q=OSM&type=Issues)</sub></sub>
   - Custom maps based on [Wikidata](https://en.wikipedia.org/wiki/Wikidata)? (Swapnil Sinha's [GSoC](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2020) [project](https://phabricator.wikimedia.org/T248800))
   - [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
+- Local Search Engine across most/all IIAB Content  <sub><sub>[#2429](https://github.com/iiab/iiab/issues/2429)</sub></sub>
+- Lokole (community email) opportunities for tighter integration  <sub><sub>[#2445](https://github.com/iiab/iiab/issues/2445)</sub></sub>
 - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
 - For a more detailed list, see the [Internet-in-a-Box (IIAB) 7.2 Milestone](https://github.com/iiab/iiab/milestone/7).
 
