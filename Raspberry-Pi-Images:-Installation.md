@@ -22,7 +22,7 @@ The first steps are the same for each system:
 4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image. There are easier ways:
     1. Put the above command in an "iiab-imager.bat" or "iiab-imager.cmd" file, and you can navigate to it in File Explorer and double click it.
     4. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
-    4. If you put you .bat or .cmd file in c:\windows, which is always in your path, you only need to type "iiab-imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
+    4. If you put your **iiab-imager.bat** or .cmd file in c:\windows, which is always in your path, you only need to type "iiab-imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
     4. Success is verified when you see the big red rpi-imager window appear, and when you click on "OS", you see an "IIAB" menu at the top of the list.
 
 #### Linux
