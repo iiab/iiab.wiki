@@ -12,26 +12,24 @@ Author: George Hunt; Last Updated: Mar 29, 2020
 
 |    OS   | Version | Bits |[IIAB Preset](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)  |  Size   | WiFi Clients | GUI   |              Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Raspbian| Lite | 32 | Min  | 4.5GB | 18 |  NO  | Uses less RAM and SD card|
-| Raspbian| Full | 32 | Med  | 11.3GB | 24 |  Optional  | 18 clients(RPi4), or 24(RPi3+), GUI uses 150MB less RAM when off              |
-| Ubuntu| LXDE | 64 | Min  | 7.3GB | 32 | Optional  | 32 clients,10% Faster, LXDE uses 1.8GB of SD Card           |
+| Raspbian| Lite | 32 | Min  | 4.5GB | 18 |  No  | Uses less RAM and SD card|
+| Raspbian| Full | 32 | Med  | 11.3GB | 24 |  Yes  | 18 clients(RPi4), or 24(RPi3+), GUI uses 150MB less RAM when off              |
+| Ubuntu| Server | 64 | Min  | 7.3GB | 32 |  No  | 32 clients,10% Faster (64bit)           |
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list. It is very easy to use:
 
     1. for most situations, just "CHOSE OS" and "CHOSE SD CARD", and "WRITE".
     1. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System. But it has more steps:
         1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation. And there is a search function at archive.org).
-        2. Unzip the file you have downloaded. See unzip suggestions in the first paragraph of the [Raspbian download]
     (https://www.raspberrypi.org/downloads/raspbian/) page.
-        1. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the unzipped image file (<image  name>.img).
+        1. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 5. Put the SD card in your RPi, and apply power.
 6. Look for the WiFi SSID "Internet in a Box", and associate to it.
 7. If it does not automatically open a browser, open your browser and browse to "box.lan".
 8. On a Mac or Linux, you can ssh into the rpi with "ssh iiab-admin@box.lan" (using username/password iiab-admin/g0adm1n). On a Windows machine, download and use "putty" to do the same.
 9. Use ```sudo su``` to become root.
 9. Then change the iiab-admin password with the command ```passwd iiab-admin```, the create a root password with ```passwd```.
-9. Use the terminal command  ```sudo iiab-gui on``` or ```sudo iiab-gui off``` to change the at-boot default behavior of the GUI. 
-9. If you set the boot GUI default to "off", you can toggle the GUI on with ```startx```, and off by logging out from the menu. The reason you might want to let the default be "GUI off" is that there would be about 150MB more RAM available to service client requests when the RPi is acting as a server.
+
 
 ## Archived IIAB Images
 Author: Tim Moody; Last Updated: Mar 16, 2019
