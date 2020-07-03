@@ -14,7 +14,7 @@ Author: George Hunt; Last Updated: Mar 29, 2020
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Released| Raspbian| Full | 32 | Med  | 11.3 GB | 24 |  Yes  | 18 clients(RPi4), or 24(RPi3+), GUI may be easier for beginners              |
 | Released| Raspbian| Lite | 32 | Min  | 4.5 GB | 18 |  No  | Uses less RAM and SD card|
-| Released| Raspbian| Lite | 32 | Min  | 3.1 GB | 10 |  No  | Good for Rpi Zero W |
+| Released| Raspbian| Lite | 32 | Min  | 3.6 GB | 10 |  No  | Good for Rpi Zero W |
 | Experimental| Ubuntu| Server | 64 | Min  | 7.3 GB | 32 |  No  | 32 clients,10% Faster (64bit) | 
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list. It is very easy to use:
