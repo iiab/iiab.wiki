@@ -26,16 +26,16 @@ Additional tips below, if this is your first time!
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.  It is very easy to use:
 
-    1. for most situations, just "CHOSE OS" and "CHOSE SD CARD", and "WRITE".
+    1. For most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and "WRITE".
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
 
         1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).
     (https://www.raspberrypi.org/downloads/raspberry-pi-os/) page.
         2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 
-4. Put the SD card in your RPi, and apply power.
+4. Put the microSD card in your RPi, and apply power.
 5. Look for the WiFi SSID "Internet in a Box", and associate to it.
 6. If it does not automatically open a browser, open your browser and browse to "box.lan".
 7. On a Mac or Linux, you can ssh into the RPi with "ssh iiab-admin@box.lan" (using username/password iiab-admin/g0adm1n).  On a Windows machine, download and use "putty" to do the same.
-8. Use ```sudo su``` to become root.
-9. Then change the iiab-admin password with the command ```passwd iiab-admin```, the create a root password with ```passwd```.
+8. Use ```sudo su -``` to become root.
+9. Then change the iiab-admin password with the command ```passwd iiab-admin``` &mdash; likewise you can create a root password with ```passwd root```.
