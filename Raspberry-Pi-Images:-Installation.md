@@ -8,7 +8,7 @@ For each of the systems, after the normal install process, you can create a file
 
 The first steps are the same for each system:
    
-1. Open the browser you normally use,
+1. Open the browser you normally use.
 2. Click on https://www.raspberrypi.org/downloads/
 3. Download the package for your OS.
 4. The downloads usually go into a predefined place. But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop down option.
@@ -22,6 +22,7 @@ The first steps are the same for each system:
    "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.me/images.json
 ```
 4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image. There are easier ways:
+
     1. Put the above command in an "iiab-imager.bat" or "iiab-imager.cmd" file, and you can navigate to it in File Explorer and double click it.
     2. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
     3. If you put your **iiab-imager.bat** or .cmd file in c:\windows, which is always in your path, you only need to type "iiab-imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
