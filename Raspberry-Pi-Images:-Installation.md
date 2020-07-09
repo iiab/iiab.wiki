@@ -1,5 +1,7 @@
 ## Installing RPI-IMAGER
-#### Introduction -- Windows, Mac OS, Linux
+
+#### Introduction -- Windows, macOS, Linux
+
 Each of the three major Operating Systems has standard methods of adding programs. Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems. This page explains the steps that are similar in some respects, but also particular to each OS.
 
 For each of the systems, after the normal install process, you can create a file, with the proper contents for your OS, placed in the correct place, which adds the IIAB images to the ones made available by the Raspberry Pi Foundation.
@@ -7,7 +9,7 @@ For each of the systems, after the normal install process, you can create a file
 The first steps are the same for each system:
    
 1. Open the browser you normally use,
-2. Click on the following URL https://www.raspberrypi.org/downloads/.
+2. Click on https://www.raspberrypi.org/downloads/
 3. Download the package for your OS.
 4. The downloads usually go into a predefined place. But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop down option.
  
@@ -21,8 +23,8 @@ The first steps are the same for each system:
 ```
 4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image. There are easier ways:
     1. Put the above command in an "iiab-imager.bat" or "iiab-imager.cmd" file, and you can navigate to it in File Explorer and double click it.
-    4. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
-    4. If you put your **iiab-imager.bat** or .cmd file in c:\windows, which is always in your path, you only need to type "iiab-imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
+    2. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
+    3. If you put your **iiab-imager.bat** or .cmd file in c:\windows, which is always in your path, you only need to type "iiab-imager" at the command prompt, (Get a command prompt by clicking start, type "comm", and then click on the command icon).
     4. Success is verified when you see the big red rpi-imager window appear, and when you click on "OS", you see an "IIAB" menu at the top of the list.
 
 #### Linux
@@ -44,7 +46,7 @@ The first steps are the same for each system:
 ```
 6. Test your script. Type ```iiab-imager```, and click on **OS**. Success is indicated if the top menu item is an IIAB item.
 
-#### Mac OS
+#### macOS
 
 1. Open the downloaded ```imager.dmg``` in **Finder** by double clicking on it.
 2. In the Mac world, dragging the rpi-imager into the **Applications** folder is the normal step.
@@ -55,7 +57,7 @@ The first steps are the same for each system:
 4. If you are wanting to use imager frequently, I find it convenient to drag the **Terminal.app** to the task bar so that it is easily available.
 5. In the terminal, you will need to type ```iiab-imager```.
 
-#### How It Works
+#### How it Works
 
 There are 3 .json files that make this work.  They are...
 
