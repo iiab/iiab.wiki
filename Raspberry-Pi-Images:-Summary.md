@@ -1,12 +1,19 @@
 # Raspberry Pi Images
 
-* The Raspberry Pi Foundation has recently announced their [rpi-imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) which runs on Windows, Mac OS, and Linux. This tool makes getting started with IIAB quick and easy. 
+The Raspberry Pi Imager (rpi-imager) was introduced in March 2020, and makes it incredibly easy to install Internet-in-a-Box (IIAB) on a Raspberry Pi.
 
-* Once a downloaded image is written to an SD card, and running on a RPi, there are tools for updating to the most recent version, and using IIAB's browser based **Administrative Console** to download content.
+Use this to download an IIAB image direct to your microSD card &mdash; that you'll insert and run in your Raspberry Pi &mdash; it's that easy:
+
+* Start by installing [rpi-imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) onto your favorite Windows, macOS, or Linux machine.
+* [Run it using `--repo http://iiab.me/images.json`](../Raspberry-Pi-Images:-Installation)
+* Insert the microSD card into a Raspberry Pi 3 or higher, then turn it on.
+* Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+
+Additional tips below, if this is your first time!
 
 ### Steps to Install an Image on a Raspberry Pi
 
-1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space). [See detailed installation instructions for each Operating System](../Raspberry-Pi-Images:-Features)
+1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](../Raspberry-Pi-Images:-Features)
 
 2. Image Choices -- [For more information -- Which Image is for Me?](../Raspberry-Pi-Images:-Features).
 
@@ -17,18 +24,18 @@
 | Released | Raspberry Pi OS | Lite | 32 | Min  | 3.6 GB | 18-24? (formerly 10?) |  No  | Medical Edition, Designed for RPi Zero W |
 | Experimental | Ubuntu 20.04 | Server | 64 | Min  | 7.3 GB | 18-24? (formerly 32?) |  No  | 10% Faster (64-bit) [Ubuntu 19.10 used to support 32 WiFi clients] | 
 
-3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list. It is very easy to use:
+3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.  It is very easy to use:
 
     1. for most situations, just "CHOSE OS" and "CHOSE SD CARD", and "WRITE".
-    2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System. But it has more steps:
+    2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
 
-        1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation. And there is a search function at archive.org).
+        1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).
     (https://www.raspberrypi.org/downloads/raspberry-pi-os/) page.
         2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 
 4. Put the SD card in your RPi, and apply power.
 5. Look for the WiFi SSID "Internet in a Box", and associate to it.
 6. If it does not automatically open a browser, open your browser and browse to "box.lan".
-7. On a Mac or Linux, you can ssh into the RPi with "ssh iiab-admin@box.lan" (using username/password iiab-admin/g0adm1n). On a Windows machine, download and use "putty" to do the same.
+7. On a Mac or Linux, you can ssh into the RPi with "ssh iiab-admin@box.lan" (using username/password iiab-admin/g0adm1n).  On a Windows machine, download and use "putty" to do the same.
 8. Use ```sudo su``` to become root.
 9. Then change the iiab-admin password with the command ```passwd iiab-admin```, the create a root password with ```passwd```.
