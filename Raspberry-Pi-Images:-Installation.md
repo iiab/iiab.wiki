@@ -55,9 +55,18 @@ The first steps are the same for each system:
 4. If you are wanting to use imager frequently, I find it convenient to drag the **Terminal.app** to the task bar so that it is easily available.
 5. In the terminal, you will need to type ```iiab-imager```.
 
-#### Source Code
+#### How It Works
 
-The above [images.json](http://iiab.me/images.json) file (and its 2 child .json files) are typically generated every few months, using techniques outlined here: (e.g. this happens when someone generates new IIAB images, typically soon after an IIAB release)
+There are 3 .json files that make this work.  They are...
+
+- [images.json](http://iiab.me/images.json) (sourced from [os_list_imagingutility.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility.json))
+
+...and its 2 child .json files:
+
+- [os_list_imagingutility_iiab_subitems.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_subitems.json)
+- [os_list_imagingutility_iiab_experimental.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_experimental.json)
+
+These .json files are typically re-generated every few months, using techniques outlined here: (e.g. this happens when someone generates new IIAB images, typically soon after an IIAB release)
 
 - https://github.com/iiab/iiab/issues/2446
 - https://github.com/iiab/iiab-factory/pull/113
