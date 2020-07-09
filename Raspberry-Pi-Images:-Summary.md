@@ -13,7 +13,7 @@ Additional tips below, if this is your first time!
 
 ### Steps to Install an Image on a Raspberry Pi
 
-1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](./Raspberry-Pi-Images:-Features)
+1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](./Raspberry-Pi-Images:-Installation)
 
 2. Image Choices -- [For more information -- Which Image is for Me?](./Raspberry-Pi-Images:-Features).
 
