@@ -15,7 +15,7 @@
 | Released | Raspberry Pi OS | Graphical Desktop | 32 | Medium  | 11.3 GB | 18-24? (formerly 24?) |  Yes  | 18 WiFi clients (RPi 3 B+ and RPi 4), or 24 (RPi 3), GUI may be easier for beginners              |
 | Released | Raspberry Pi OS | Lite | 32 | Min  | 4.5 GB | 18-24? (formerly 18?) |  No  | Uses less RAM and SD card|
 | Released | Raspberry Pi OS | Lite | 32 | Min  | 3.6 GB | 18-24? (formerly 10?) |  No  | Medical Edition, Designed for RPi Zero W |
-| Experimental | Ubuntu 20.04 | Server | 64 | Min  | 7.3 GB | 18-24? (formerly 32?) |  No  | 10% Faster (64bit) [Ubuntu 19.10 used to support 32 WiFi clients] | 
+| Experimental | Ubuntu 20.04 | Server | 64 | Min  | 7.3 GB | 18-24? (formerly 32?) |  No  | 10% Faster (64-bit) [Ubuntu 19.10 used to support 32 WiFi clients] | 
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list. It is very easy to use:
 
