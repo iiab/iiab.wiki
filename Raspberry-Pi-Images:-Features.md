@@ -1,5 +1,9 @@
 ## Which Raspberry Pi OS Image should I use for **Internet In A Box** (IIAB)?
 
+**_APOLOGIES THIS PAGE IS STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
+
+**_THIS PAGE SHOULD BE UPDATED SOON IN JULY/AUGUST 2020!_**
+
 ### Raspbian Lite
  
 #### Pros
