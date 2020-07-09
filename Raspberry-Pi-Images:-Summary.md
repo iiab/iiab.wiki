@@ -5,7 +5,7 @@ The Raspberry Pi Imager (rpi-imager) was introduced in [March 2020](https://www.
 Use this to download an IIAB image direct to your microSD card &mdash; that you'll insert and run in your Raspberry Pi &mdash; it's that easy:
 
 * Start by installing [rpi-imager](https://www.raspberrypi.org/downloads/) onto your favorite Windows, macOS, or Linux machine.
-* [Run it with `--repo http://iiab.me/images.json`](../Raspberry-Pi-Images:-Installation)
+* [Run it with `--repo http://iiab.me/images.json`](./Raspberry-Pi-Images:-Installation)
 * Insert the microSD card into a Raspberry Pi 3 or higher, then turn it on.
 * Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
 
@@ -13,9 +13,9 @@ Additional tips below, if this is your first time!
 
 ### Steps to Install an Image on a Raspberry Pi
 
-1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](../Raspberry-Pi-Images:-Features)
+1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](./Raspberry-Pi-Images:-Features)
 
-2. Image Choices -- [For more information -- Which Image is for Me?](../Raspberry-Pi-Images:-Features).
+2. Image Choices -- [For more information -- Which Image is for Me?](./Raspberry-Pi-Images:-Features).
 
 | Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | WiFi <br>Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! THIS INFO SHOULD BE VALIDATED & UPDATED SOON IN JULY 2020!] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
