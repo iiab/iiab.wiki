@@ -66,7 +66,9 @@ There are 3 .json files that make this work.  They are...
 - [os_list_imagingutility_iiab_subitems.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_subitems.json)
 - [os_list_imagingutility_iiab_experimental.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_experimental.json)
 
-These .json files are typically re-generated every few months, using techniques outlined here: (e.g. this happens when someone generates new IIAB images, typically soon after an IIAB release)
+os_list_imagingutility.json (and images.json) only needs re-generation if the Raspberry Pi Foundation publishes new images.
+
+The two IIAB .json files must be re-generated every time IIAB publishes a new image, using techniques outlined here: (e.g. this happens every couple of months, typically soon after an IIAB release)
 
 - https://github.com/iiab/iiab/issues/2446
 - https://github.com/iiab/iiab-factory/pull/113
