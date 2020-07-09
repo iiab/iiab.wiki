@@ -6,9 +6,9 @@ Author: George Hunt; Last Updated: Mar 29, 2020
 * Once a downloaded image is written to an SD card, and running on a RPi, there are tools for updating to the most recent version, and using IIAB's browser based **Administrative Console** to download content.
 
 ### Steps to Install an Image on a RPi
-1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space). [See detailed installation instructions for each Operating System](Rpi-Imager-Installation)
+1. Download and install [rpi-imager](https://www.raspberrypi.org/downloads/) on your working laptop or desktop (needs about 50GB of free space). [See detailed installation instructions for each Operating System](../Raspberry-Pi-Images:-Features)
 
-2. Image Choices -- [For more information -- Which Image is for Me?](Raspberry-Pi-Image-Features).
+2. Image Choices -- [For more information -- Which Image is for Me?](../Raspberry-Pi-Images:-Features).
 
 | Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | WiFi <br>Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! THIS INFO SHOULD BE VALIDATED & UPDATED SOON IN JULY 2020!] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -22,7 +22,7 @@ Author: George Hunt; Last Updated: Mar 29, 2020
     1. for most situations, just "CHOSE OS" and "CHOSE SD CARD", and "WRITE".
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System. But it has more steps:
         1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation. And there is a search function at archive.org).
-    (https://www.raspberrypi.org/downloads/raspbian/) page.
+    (https://www.raspberrypi.org/downloads/raspberry-pi-os/) page.
         2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 4. Put the SD card in your RPi, and apply power.
 5. Look for the WiFi SSID "Internet in a Box", and associate to it.
