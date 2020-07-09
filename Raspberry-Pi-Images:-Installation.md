@@ -61,7 +61,7 @@ There are 3 .json files that make this work.  They are...
 
 - [images.json](http://iiab.me/images.json) (sourced from [os_list_imagingutility.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility.json))
 
-...and its 2 child .json files:
+...and its 2 "child" .json files:
 
 - [os_list_imagingutility_iiab_subitems.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_subitems.json)
 - [os_list_imagingutility_iiab_experimental.json](https://github.com/iiab/iiab-factory/blob/master/box/rpi/iiab-imager/os_list_imagingutility_iiab_experimental.json)
