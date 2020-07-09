@@ -12,10 +12,10 @@ Author: George Hunt; Last Updated: Mar 29, 2020
 
 | Menu|    OS   | OS  <br>Version | Bits |[IIAB <br>Preset](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)  |  Size   | WiFi <br>Clients [APOLOGIES OS'S ARE CHANGING THEIR WIFI FIRMWARES RECENTLY! THIS INFO SHOULD BE VALIDATED & UPDATED SOON IN JULY 2020!] | GUI   |              Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Released| Raspbian| Full | 32 | Med  | 11.3 GB | 18-24? (formerly 24?) |  Yes  | 18 clients(RPi4), or 24(RPi3+), GUI may be easier for beginners              |
+| Released| Raspbian| Full | 32 | Med  | 11.3 GB | 18-24? (formerly 24?) |  Yes  | 18 WiFi clients (RPi 3 B+ and RPi 4), or 24 (RPi 3), GUI may be easier for beginners              |
 | Released| Raspbian| Lite | 32 | Min  | 4.5 GB | 18-24? (formerly 18?) |  No  | Uses less RAM and SD card|
 | Released| Raspbian| Lite | 32 | Min  | 3.6 GB | 18-24? (formerly 10?) |  No  | Medical Edition, Designed for Rpi Zero W |
-| Experimental| Ubuntu| Server | 64 | Min  | 7.3 GB | 18-24? (formerly 32?) |  No  | 32 clients,10% Faster (64bit) | 
+| Experimental| Ubuntu| Server | 64 | Min  | 7.3 GB | 18-24? (formerly 32?) |  No  | 10% Faster (64bit) [Ubuntu 19.10 used to support 32 WiFi clients] | 
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list. It is very easy to use:
 
