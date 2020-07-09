@@ -57,7 +57,7 @@ The first steps are the same for each system:
 
 #### Source Code
 
-The above images.json file (and its 2 child .json files) are typically generated every few months, using techniques outlined here: (e.g. this happens when someone generates new IIAB images typically soon after an IIAB release)
+The above [images.json](http://iiab.me/images.json) file (and its 2 child .json files) are typically generated every few months, using techniques outlined here: (e.g. this happens when someone generates new IIAB images typically soon after an IIAB release)
 
 - https://github.com/iiab/iiab/issues/2446
 - https://github.com/iiab/iiab-factory/pull/113
