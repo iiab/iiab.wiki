@@ -8,8 +8,8 @@
  
 #### Pros
 
-1. Runs best on low powered hardware like the RPi Zero W.
-2. Small Size.  Does not compete for SD card space with content.
+1. Runs best on low-powered hardware like the RPi Zero W.
+2. Small Size.  Allows more content to be installed on your microSD card.
 3. Does not compete for memory that might otherwise be used by a Graphical User Interface (GUI).
 4. Raspberry Pi OS supplies a text mode configuration utility (raspi-config) which simplifies many tasks.
 5. If used on a RPi Zero W, the lower hardware performance limits the number of clients.
@@ -27,12 +27,12 @@
 1. The GUI and menuing system showcase the services and functions of the Raspberry Pi OS.
 2. Skills learned on other Operating Systems transfer more easily during IIAB setup.
 3. There is a wide selection of programs which permit using this image as a stand alone computer.  The image is dual-purpose, as both a client and as a server.
-4. RealVNC has apparently licensed their remote desktop server to Raspberry Pi Foundation.  This version of the VNC server provides a WiFi remote GUI connection.  It lets clients authenticate via regular linux user/password credentials which greatly simplifies  server security.
-5. As a first trial run, this image greatly simplifies setting up a Raspberry pi, and trying IIAB.  It eliminates the need for separate purchase of a monitor, keyboard, mouse, and the miscellaneous video cables -- assuming that a VNC viewer can be installed on the laptop or desktop used to download images and copy them to SD cards.
+4. RealVNC has apparently licensed their remote desktop server to Raspberry Pi Foundation.  This version of the VNC server provides a WiFi remote GUI connection.  It lets clients authenticate via regular Linux user/password credentials which greatly simplifies server security.
+5. As a first trial run, this image greatly simplifies setting up a Raspberry pi, and trying IIAB.  It eliminates the need for separate purchase of a monitor, keyboard, mouse, and the miscellaneous video cables -- assuming that a VNC viewer can be installed on the laptop or desktop used to download images and copy them to the microSD card.
 
 #### Cons
 
-1. Compared with the Lite image (4GB), it uses more than twice as much SD card (11GB).
+1. Compared with the Lite image (4GB), it uses more than twice as much microSD card (11GB).
 2. The GUI uses about 200KB of memory.  This is more of an issue with early RPi's that had 256MB or 512MB, compared with the RPi 4 which comes with 1GB, 2GB, or 4GB of memory.
 3. If used as a teacher's computer at the front of the classroom, it's use as a regular computer might might unintentionally contribute to less reliable server performance for the whole classroom.
 4. The RPi 3 has been verified to function with 24 WiFi clients, but on RPi 3 B+ and RPi 4 the limit appears to be 18 connections.
