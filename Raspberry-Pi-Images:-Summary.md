@@ -4,7 +4,7 @@ The Raspberry Pi Imager (rpi-imager) was introduced in [March 2020](https://www.
 
 Use this to download an IIAB image direct to your microSD card &mdash; that you'll insert and run in your Raspberry Pi &mdash; it's that easy:
 
-* Start by installing [rpi-imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) onto your favorite Windows, macOS, or Linux machine.
+* Start by installing [rpi-imager](https://www.raspberrypi.org/downloads/) onto your favorite Windows, macOS, or Linux machine.
 * [Run it with `--repo http://iiab.me/images.json`](../Raspberry-Pi-Images:-Installation)
 * Insert the microSD card into a Raspberry Pi 3 or higher, then turn it on.
 * Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
