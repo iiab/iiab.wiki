@@ -88,6 +88,8 @@ _INVITATION: If you can help ongoing efforts to polish maps for children in offl
 _Thanks for your help evolving this into a continuously more friendly community product, as Usability Engineering begins right here &mdash; thanks to all who can assist!  Background: Internet-in-a-Box is a [volunteer community](http://internet-in-a-box.org/pages/contributing.html) that greatly welcomes your suggestions and contributions !_
 
 - Map issues (and pull requests) currently being discussed or worked on: https://github.com/iiab/iiab/issues?q=is%3Aopen+OSM
+- George Hunt's July 2020 work providing 4 more satellite photo with 4 more levels of zoom (for any 100x100 km, 300x300 km or 1000x1000 km regions of interest) is summarized under "July 9, 2020" at http://minutes.iiab.io
+- Swapnil Sinha's 2020 GSoC project building thematic/custom maps based on Wikidata is summarized under https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring
 - The extreme slowness of downloads from archive.org (often as slow as 1-2 mbit/sec in early 2020, but apparently somewhat improved to 10-20 mbit/sec in July 2020) could be mitigated using torrents &mdash; as the Internet Archive already seeds &mdash; but these would need to be augmented.
 - http://box/maps causes Chrome to crash rather often on Android, and the user experience could use improvement: [#1728](https://github.com/iiab/iiab/issues/1728)
 - Individual .mbtiles Map Packs (e.g. smaller map regions, for cities, countries, etc) might in future be directly downloadable to your IIAB, as new ones are published here: https://openmaptiles.com/downloads/planet/
