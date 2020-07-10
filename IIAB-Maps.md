@@ -65,7 +65,7 @@ An example (generally containing many gigabytes!) might be:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released (possibly in conjunction with [#1726](https://github.com/iiab/iiab/issues/1726)) IIAB Map Packs might instead be stored herein:
+Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released (possibly in conjunction with [#1726](https://github.com/iiab/iiab/issues/1726) unbundling code from data) IIAB Map Packs might instead be stored herein:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
