@@ -65,11 +65,11 @@ An example (generally containing many gigabytes!) might be:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020 (as [#1726](https://github.com/iiab/iiab/issues/1726) advances) IIAB Map Packs might instead be stored herein:
+Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released (possibly in conjunction with [#1726](https://github.com/iiab/iiab/issues/1726)) IIAB Map Packs might instead be stored herein:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
-If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
+If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!
 
 ## Known Issues ##
 
