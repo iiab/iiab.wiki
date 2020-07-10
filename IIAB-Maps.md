@@ -47,7 +47,7 @@ When you [install IIAB](http://download.iiab.io), a copy of the above is placed 
 
 - `/etc/iiab/regions.json`
 
-In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released in May 2020.
+In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released.
 
 If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
 
