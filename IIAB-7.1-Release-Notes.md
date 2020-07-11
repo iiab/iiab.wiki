@@ -2,7 +2,7 @@
 
 <!--For now, please see the [IIAB 7.0 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes).-->
 
-[Internet-in-a-Box](http://internet-in-a-box.org/) (IIAB) 7.1 was released June 6, 2020<!-- (announcement forthcoming!)--><!-- ([announcement](https://groups.google.com/forum/m/#!topic/unleashkids/Xe0eBQ4GFso)).-->
+[Internet-in-a-Box](http://internet-in-a-box.org/) (IIAB) 7.1 was released June 6, 2020.<!-- (announcement forthcoming!)--><!-- ([announcement](https://groups.google.com/forum/m/#!topic/unleashkids/Xe0eBQ4GFso)).-->
 
 Use it to "steal" the [Internet's crown jewels](http://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
