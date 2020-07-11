@@ -89,7 +89,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 
 - Map issues (and pull requests) currently being discussed or worked on: https://github.com/iiab/iiab/issues?q=is%3Aopen+OSM
 - Higher-resolution satellite photos within localized area(s), that George Hunt is working on (mid-2020) to provide 4 more levels of zoom (for any 100x100 km, 300x300 km or 1000x1000 km regions of interest) as summarized under "July 9, 2020" at http://minutes.iiab.io
-- Thematic/Custom maps and/or overlays based on [Wikidata](https://en.wikipedia.org/wiki/Wikidata) (Swapnil Sinha's [GSoC](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2020) [project](https://phabricator.wikimedia.org/T248800))
+- Thematic/Custom maps and/or overlays based on [Wikidata](https://en.wikipedia.org/wiki/Wikidata) (Swapnil Sinha's [GSoC](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2020) [project](https://phabricator.wikimedia.org/T248800)).
 - The extreme slowness of downloads from archive.org (often as slow as 1-2 mbit/sec in early 2020, but apparently somewhat improved to 10-20 mbit/sec in July 2020) could be mitigated using torrents &mdash; as the Internet Archive already seeds &mdash; but these would need to be augmented.
 - http://box/maps causes Chrome to crash rather often on Android, and the user experience could use improvement: [#1728](https://github.com/iiab/iiab/issues/1728)
 - Individual .mbtiles Map Packs (e.g. smaller map regions, for cities, countries, etc) might in future be directly downloadable to your IIAB, as new ones are published here: https://openmaptiles.com/downloads/planet/
