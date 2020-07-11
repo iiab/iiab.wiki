@@ -6,7 +6,7 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
 
 - Zoomable maps (15 levels of vector zoom from 0-14, scales beautifully to level 18) offering detailed resolution to about 1 m within the bounding box focus area.  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, thanks to [OpenMapTiles.org](https://OpenMapTiles.org)
 - Every IIAB Map Pack also includes worldwide map data outside its bounding box focus area (11 levels of vector zoom, from 0-10).
-- Every IIAB Map Pack also includes worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.
+- Every IIAB Map Pack also includes worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.  [In future you may be able to download 4 more levels, i.e. up to zoom level 13, for your community's local regions of interest.]
 - Search for cities/towns/settlements that have more than 1000 people (127,654 are included).
 - Attractive [IIAB Map Packs](http://iiab.me/maps/maplist/) ([alternate site](http://d.iiab.io/content/OSM/vector-tiles/maplist/), [older site](http://iiab.net/maps/maplist/)) are available for: (most are 4-to-23 GB)
 
