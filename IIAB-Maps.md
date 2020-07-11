@@ -17,7 +17,7 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
   - World to Zoom 10 &mdash; 1.69 GB
   - The Entire World &mdash; which now fits within ~53 GB ([Live Demo!](http://iiab.me/maps))
 
-This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
+This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## How do I install an IIAB Map Pack for my region?
 
@@ -27,7 +27,7 @@ This represents the state-of-the-art as of May 2020, for [IIAB 7.1](https://gith
 
 3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region:
 
-   - As of May 2020 you can choose among each of 7 major "continents", Central America (3.77 GB), the Middle East (7.66 GB), Spanish-speaking Regions (8.30 GB), World to Zoom 10 (1.69 GB) or the World (53.17 GB).
+   - As of July 2020 you can choose among each of 7 major "continents", Central America (3.77 GB), the Middle East (7.66 GB), Spanish-speaking Regions (8.30 GB), World to Zoom 10 (1.69 GB) or the World (53.17 GB).
 
 4. After making your choice, kick off your Map Pack download/installation using the `Install Selected Region` button:
 
@@ -73,7 +73,7 @@ If you too are a map hacker interested in contributing, please [contact us](http
 
 ## Known Issues ##
 
-As of May 2020, some known issues include:
+As of July 2020, some known issues include:
 
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
@@ -103,7 +103,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 
 Much of the original work on IIAB Maps was coordinated by Braddock Gaskill and Joel Steres in 2012-2015.
 
-More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)) and May 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)).
+More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)) and June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)).
 
 Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
