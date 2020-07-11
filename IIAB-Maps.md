@@ -88,14 +88,15 @@ _INVITATION: If you can help ongoing efforts to polish maps for children in offl
 _Thanks for your help evolving this into a continuously more friendly community product, as Usability Engineering begins right here &mdash; thanks to all who can assist!  Background: Internet-in-a-Box is a [volunteer community](http://internet-in-a-box.org/pages/contributing.html) that greatly welcomes your suggestions and contributions !_
 
 - Map issues (and pull requests) currently being discussed or worked on: https://github.com/iiab/iiab/issues?q=is%3Aopen+OSM
-- George Hunt's mid-2020 work providing satellite photos with 4 more levels of zoom (for any 100x100 km, 300x300 km or 1000x1000 km regions of interest) is summarized under "July 9, 2020" at http://minutes.iiab.io
-- Swapnil Sinha's 2020 GSoC project building thematic/custom maps based on Wikidata is summarized under https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring
+- Higher-resolution satellite photos within localized area(s), that George Hunt is working on (mid-2020) to provide 4 more levels of zoom (for any 100x100 km, 300x300 km or 1000x1000 km regions of interest) as summarized under "July 9, 2020" at http://minutes.iiab.io
+- Thematic/Custom maps and/or overlays based on [Wikidata](https://en.wikipedia.org/wiki/Wikidata) (Swapnil Sinha's [GSoC](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2020) [project](https://phabricator.wikimedia.org/T248800))
 - The extreme slowness of downloads from archive.org (often as slow as 1-2 mbit/sec in early 2020, but apparently somewhat improved to 10-20 mbit/sec in July 2020) could be mitigated using torrents &mdash; as the Internet Archive already seeds &mdash; but these would need to be augmented.
 - http://box/maps causes Chrome to crash rather often on Android, and the user experience could use improvement: [#1728](https://github.com/iiab/iiab/issues/1728)
 - Individual .mbtiles Map Packs (e.g. smaller map regions, for cities, countries, etc) might in future be directly downloadable to your IIAB, as new ones are published here: https://openmaptiles.com/downloads/planet/
 - Multiple Map Packs might be downloadable to your IIAB, all of them viewable thru the same http://box/maps URL, possibly by combining their .mbtiles files into a single unified .mbtiles file, e.g. using [append2region](https://github.com/iiab/iiab-factory/blob/master/content/vector-tiles/append2region), similar to what Jérôme Gagnon-Voyer proposed in his original design doc (listed at the bottom of this page).
 - Descriptions of Map Packs (on your http://box IIAB Home Page) could offer more tips & tricks for teachers and students, e.g. how to search for cities etc.
-- http://box/maps/maplist/ might show more of a visual catalog of what maps were available around the time your IIAB was originally installed, or most recently updated?
+- http://box/maps/maplist/ visual catalog might update itself, showing IIAB operator the very latest maps available?
+- [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
 - Please [suggest](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) the highest priority mapmaking needs and/or how you might help!
 
 ## Credits
