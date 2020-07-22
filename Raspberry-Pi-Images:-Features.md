@@ -2,6 +2,8 @@
 
 **_APOLOGIES THIS PAGE IS STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
 
+**_UPDATES EMERGING @ https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary_**
+
 **_THIS PAGE SHOULD BE UPDATED SOON IN JULY/AUGUST 2020!_**
 
 ### Raspberry Pi OS Lite
