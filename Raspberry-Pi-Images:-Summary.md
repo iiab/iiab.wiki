@@ -22,7 +22,7 @@ Additional tips below, if this is your first time!
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Released | Raspberry Pi OS | Graphical Desktop | 32 | Medium | 11.3 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | Yes | GUI easier for beginners              |
 | Released | Raspberry Pi OS | Lite | 32 | Min | 4.5 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Uses less RAM and SD card |
-| Released | Raspberry Pi OS | Lite | 32 | Medical | 3.6 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Medical Edition, Designed for RPi Zero W |
+| Released | Raspberry Pi OS | Lite | 32 | Medical | 3.6 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Medical Edition, designed for RPi Zero W |
 | Experimental | Ubuntu 20.04 | Server | 64 | Min | 7.3 GB | 15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_ | No | USED TO BE ~10% Faster (64-bit) | 
 
 3. Start the ```rpi-imager``` with this command in a terminal window: **"iiab-imager"**. We have installed the **"iiab-imager"** script which in turn calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.  It is very easy to use:
