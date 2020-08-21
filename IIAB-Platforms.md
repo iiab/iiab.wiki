@@ -42,10 +42,6 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) is experimentally supported as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_.  Admin Console might not yet work, pending things like: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Raspberry Pi OS (64-bit)](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) (formerly known as Raspbian) is an early beta release as of 2020-05-28.  Install tips are evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64 _(WARNING: IIAB's [1-line installer](http://download.iiab.io) must be run as root!)_
-   * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
-   * [Ubuntu 19.10](http://releases.ubuntu.com/19.10/) Eoan Ermine:
-     * [Server & Desktop editions for AMD64](http://cdimage.ubuntu.com/releases/19.10/release/), released 2019-10-17 <!--([server](http://cdimage.ubuntu.com/ubuntu-server/daily/current/) or [desktop](http://cdimage.ubuntu.com/daily-live/current/))-->
-       * Install Tips: _[#2003](https://github.com/iiab/iiab/issues/2003)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
@@ -65,6 +61,10 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
 3) The following OS's are **no longer recommended** at this time:
 
+   * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
+   * [Ubuntu 19.10](http://releases.ubuntu.com/19.10/) Eoan Ermine:
+     * [Server & Desktop editions for AMD64](http://cdimage.ubuntu.com/releases/19.10/release/), released 2019-10-17 <!--([server](http://cdimage.ubuntu.com/ubuntu-server/daily/current/) or [desktop](http://cdimage.ubuntu.com/daily-live/current/))-->
+       * Install Tips: _[#2003](https://github.com/iiab/iiab/issues/2003)_
    * [Debian 9.x](https://www.debian.org/releases/stretch/) "Stretch" LTS
    * [CentOS 7.7](https://www.centos.org/download/) LTS
    * [Ubuntu 16.04](http://releases.ubuntu.com/16.04/) LTS
