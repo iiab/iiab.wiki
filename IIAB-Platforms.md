@@ -66,9 +66,9 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
      * [Server & Desktop editions for AMD64](http://cdimage.ubuntu.com/releases/19.10/release/), released 2019-10-17 <!--([server](http://cdimage.ubuntu.com/ubuntu-server/daily/current/) or [desktop](http://cdimage.ubuntu.com/daily-live/current/))-->
        * Install Tips: _[#2003](https://github.com/iiab/iiab/issues/2003)_
    * [Debian 9.x](https://www.debian.org/releases/stretch/) "Stretch" LTS
-   * [CentOS 7.7](https://www.centos.org/download/) LTS
+   * [CentOS 7.x](https://www.centos.org/download/) LTS
    * [Ubuntu 16.04](http://releases.ubuntu.com/16.04/) LTS
-   * [Debian 8.11](https://www.debian.org/releases/jessie/debian-installer/) "Jessie" LTS
+   * [Debian 8.x](https://www.debian.org/releases/jessie/debian-installer/) "Jessie" LTS
    * [Fedora 18 (32-bit)](http://wiki.laptop.org/go/Releases) for legacy support of One Laptop per Child's (OLPC) XO laptops
 
 _**[Contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](http://internet-in-a-box.org/pages/contributing.html) strengthening everyone's community product!**_
