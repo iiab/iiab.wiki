@@ -39,7 +39,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
 
-   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) is experimentally supported as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_
+   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) is experimentally supported as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_.  Admin Console might not yet work, pending things like: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Raspberry Pi OS (64-bit)](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) (formerly known as Raspbian) is an early beta release as of 2020-05-28.  Install tips are evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64 _(WARNING: IIAB's [1-line installer](http://download.iiab.io) must be run as root!)_
    * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
