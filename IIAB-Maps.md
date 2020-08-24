@@ -19,33 +19,40 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
 
 This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
-## How do I install an IIAB Map Pack for my region?
-
-1. If you have not yet, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.1 (or higher) from http://download.iiab.io
+## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
+1. For IIAB 7.1, and earlier, regions are downloaded as a single zip file, including programs and data.
 
 2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Region` (on the left).
 
-3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region:
+3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region
 
-   - As of July 2020 you can choose among each of 7 major "continents", Central America (3.77 GB), the Middle East (7.66 GB), Spanish-speaking Regions (8.30 GB), World to Zoom 10 (1.69 GB) or the World (53.17 GB).
+## For 7.2 and later Maps, How do I Select and Install Tiles for my region?
+1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
-4. After making your choice, kick off your Map Pack download/installation using the `Install Selected Region` button:
+2. When the one-line installer runs to completion, a page will declare success, and the instructions will be to "hit return to reboot".
 
-   - Please be patient as this can sometimes take several (or many) hours, depending on your Internet connection etc!  You can monitor the progress by clicking `Utilities` (on top) > `Display Job Status` (on the left).
+3. The default one line versions of local_vars.yml for small, medium, or large install installs a **Maps Preview** version which installs quickly but only zooms about seven times. 
+
+3. The data-tiles can be downloaded by associating to the wifi, and taking the **Maps Installer** option on the home page menu.
+
+4. To install additional Map Regions you need to get a terminal session on the server. Do one of the following:
+    1. Get a remote wifi ssh session on the server using "ssh iiab-admin@box.lan" and the default password [See the FAQ](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_default_passwords.3F).
+    2. On your IIAB server, use a keyboard, mouse, and monitor, and browse to http://localhost/osm-vector-maps/installer. (This assumes that you have a "Desktop" version of the server, and a browser installed).
+.
+4. The regional detail tiles can be added by copying the command line displayed in #4 above.    - You can choose among each of the ~7 major continents, Central America (5.7 GB), the Middle East (10.4 GB) or the World (80.5 GB).
+
+4. After making your choice, double click on the window that starts with "sudo iiab-install-map-region", copy the selected line (ctr-C), and paste it into the terminal mentioned in #5 above.
+
+   - Please be patient as this can sometimes take a few hours, depending on your Internet connection etc!  You can monitor the progress by watching the output on the terminal screen.
 
    - Here's a working example of IIAB maps in action, so you know how they'll appear after your chosen Map Pack unpacks and installs itself, including fully-zoomable details of all continents in this example: http://iiab.me/maps
 
-5. Once your Map Pack is installed, try it out at http://box/maps &mdash; and also look over your new IIAB home page (typically http://box, http://box.lan, http://172.18.96.1, or http://box.local) where a new Content Pack should appear, briefly describing the Map Pack you installed &mdash; for students and teachers to click on!
+## How do I upgrade an IIAB Map Pack?
 
-## Where is the regions.json "catalog" of available IIAB Maps?
+In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:
 
-This link should always show the latest "catalog" of available IIAB Map Packs:
+- http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
 
-- http://download.iiab.io/content/OSM/vector-tiles/maplist/assets/regions.json
-
-When you [install IIAB](http://download.iiab.io), a copy of the above is placed locally on your IIAB here: (since April 2020)
-
-- `/etc/iiab/regions.json`
 
 In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released.
 
