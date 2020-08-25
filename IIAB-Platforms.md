@@ -40,7 +40,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
 
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) is experimentally supported as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_.  Admin Console might not yet work, pending things like: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
-   * [Raspberry Pi OS (64-bit)](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) (formerly known as Raspbian) is an early beta release as of 2020-05-27.  Install tips are evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
+   * [Raspberry Pi OS (64-bit)](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) (formerly known as Raspbian) is an early beta release as of 2020-05-27.  An experimental [64-bit RaspiOS Lite](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) version is also available as of 2020-08-24.  Install tips are evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64 _(WARNING: IIAB's [1-line installer](http://download.iiab.io) must be run as root!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
