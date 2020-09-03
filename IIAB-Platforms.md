@@ -36,10 +36,10 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within https://github.com/iiab/iiab/issues/2379#issuecomment-630512598
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
+   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_.  IIAB's Admin Console should work too, thanks to: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right:
 
-   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) is experimentally supported as of 2020-08-21: _[PR #2483](https://github.com/iiab/iiab/pull/2483)_.  Admin Console should work too, thanks to: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Raspberry Pi OS (64-bit)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release 2020-05-27.  Then a [64-bit Lite (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64 _(WARNING: IIAB's [1-line installer](http://download.iiab.io) must be run as root!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
