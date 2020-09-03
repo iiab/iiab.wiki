@@ -40,7 +40,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
 2) The following OS's are theoretically possible, _but may require extensive babysitting to get right:_
 
-   * [Raspberry Pi OS (64-bit)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release 2020-05-27.  Then a [64-bit Lite (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
+   * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release 2020-05-27.  Then a [64-bit Lite (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
