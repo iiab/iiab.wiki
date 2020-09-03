@@ -18,7 +18,7 @@ Additional tips below, if this is your first time!
 
 2. Image Choices -- [For more information -- Which Image is for Me?](./Raspberry-Pi-Images:-Features).
 
-| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! THIS INFO SHOULD BE VALIDATED & UPDATED SOON IN JULY/AUGUST 2020!] | GUI | Features                                          |
+| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS. ] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Released | Raspberry Pi OS | Graphical Desktop | 32 | Medium | 11.3 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | Yes | GUI easier for beginners              |
 | Released | Raspberry Pi OS | Lite | 32 | Min | 4.5 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Uses less RAM and SD card |
