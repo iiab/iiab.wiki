@@ -38,7 +38,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_.
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
-2) The following OS's are theoretically possible, _but may require extensive babysitting to get right:_
+2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
 
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
