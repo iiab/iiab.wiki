@@ -81,9 +81,9 @@ In practice, IIAB has been tested on the platforms and configurations below.  Fo
 
 #### Raspberry Pi 3, 3 B+ or 4
 
-2GB RAM (or higher) is preferred in 2020, but 1 GB RAM (or even 512 MB RAM) can still work on a Raspberry Pi if you carefully build your IIAB without too many apps/services.
+2GB RAM (or higher) is preferred, but 1 GB RAM (or even 512 MB RAM) can still work on a Raspberry Pi if you carefully build your IIAB without too many apps/services, right-sized for a small community's needs.
 
-Typically a microSD card of 32, 64, 128 or 256 GB will be used.  Also the Raspberry Pi's 4 USB ports can allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
+Typically a microSD card of 32, 64, 128 or 256 GB will be used, though SSD's have been tested experimentally.  Also the Raspberry Pi's 4 USB ports can allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
 
 (And after building your Internet-in-a-Box microSD inside a Raspberry Pi 3, 3 B+ or 4, also consider testing it within the amazing/tiny 512MB Raspberry Pi Zero W, available for [as little as $3.14 at Micro Center](http://www.microcenter.com/product/486575/zero_w) stores in the USA.)
 
@@ -101,9 +101,9 @@ Virtual machines (VM's) with varying configurations, especially Ubuntu and Debia
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
-OLPC laptops with an SD card of 32, 64, or 128 GB and a subset of the content found on machines with more storage or with an external hard drive.
+In the past, IIAB was run on One Laptop Per Child (OLPC) laptops, typically with an SD card of 32, 64, or 128 GB, e.g. with a subset of the content found on machines with more storage, or with an external hard drive.
 
-- Only Fedora 18 has been tested, arising from [OLPC OS](http://wiki.laptop.org/go/Releases)
+FYI this used Fedora 18, building on the [OLPC OS](http://wiki.laptop.org/go/Releases).
 
 ## Disk Partitioning
 
