@@ -93,7 +93,7 @@ Mini PC's also include MSI and Zotac etc, typically configured with 4 to 8 GB RA
 
 #### Other Recent Intel/AMD Computers
 
-A number of users have successfully deployed IIAB on late model desktop and laptop computers.
+A number of implementers have successfully deployed IIAB on late model desktop and laptop computers.
 
 #### VirtualBox VM
 
