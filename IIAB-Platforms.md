@@ -35,7 +35,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
          ```
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within https://github.com/iiab/iiab/issues/2379#issuecomment-630512598
-   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_.
+   * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR #iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
