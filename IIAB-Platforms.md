@@ -8,7 +8,7 @@ Please install a **minimal** OS if possible, as [IIAB's installer](http://downlo
 
 1) [FAQ.IIAB.IO](http://FAQ.IIAB.IO) documents Internet-in-a-Box (IIAB) [OS trends](http://FAQ.IIAB.IO#What_OS_should_I_use.3F), among these recommended choices:
 
-   * [Raspberry Pi OS (32-bit)](https://www.raspberrypi.org/downloads/raspbian/) (formerly known as Raspbian) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
+   * [Raspberry Pi OS (32-bit)](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (formerly known as Raspbian) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
      * If you choose Raspberry Pi OS "Lite" (instead of "with desktop") and want to install IIAB using a WiFi connection to the Internet (instead of an Ethernet cable to the Internet) here are instructions to [set up WiFi up via the command line](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md).
    * [Ubuntu 20.04.1](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (amd64)](https://releases.ubuntu.com/20.04/), or more experimentally on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
      * If you choose to install IIAB using a WiFi connection to the Internet (instead of an Ethernet cable to the Internet) then before you first boot Ubuntu 20.04 on Raspberry Pi, you should: (A) Enter your building's WiFi SSID and password by editing the pre-existing file [network-config](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#3-wifi-or-ethernet) at the top-level of the microSD card.  (B) Boot the Raspberry Pi, [log in](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server), and run `sudo mv /etc/netplan/50-cloud-init.yaml /etc/netplan/02-iiab-config.yaml`.  (C) Finally, your IIAB should contain just these 2 files in /etc/netplan (ideally!) if you choose to abide by recommended norms &mdash; if so create/edit them to appear much as these 2 examples:
@@ -75,37 +75,35 @@ _**[Contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_suppor
 
 ## Hardware Platforms
 
-Theoretically IIAB should run on any machine that can run Ubuntu, Debian or close derivatives (like Raspbian, Ubermix, etc).  CentOS 7 and Fedora are not nearly as well supported, as of February 2019 ([#1434](https://github.com/iiab/iiab/issues/1434)).
+Theoretically IIAB should run on any machine that can run Ubuntu, Debian or close derivatives (like Raspberry Pi OS, Ubermix, etc).<!--  CentOS 7 and Fedora are not nearly as well supported, as of February 2019 ([#1434](https://github.com/iiab/iiab/issues/1434)).-->
 
 In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
+
+#### Raspberry Pi 3, 3 B+ or 4
+
+2GB RAM (or higher) is preferred in 2020, but 1 GB RAM (or even 512 MB RAM) can still work on a Raspberry Pi if you carefully build your IIAB without too many apps/services.
+
+Typically a microSD card of 32, 64, 128 or 256 GB will be used.  Also the Raspberry Pi's 4 USB ports can allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
+
+(And after building your Internet-in-a-Box microSD inside a Raspberry Pi 3, 3 B+ or 4, also consider testing it within the amazing/tiny 512MB Raspberry Pi Zero W, available for [as little as $3.14 at Micro Center](http://www.microcenter.com/product/486575/zero_w) stores in the USA.)
 
 #### Intel NUC and Gigabyte BRIX
 
 Mini PC's also include MSI and Zotac etc, typically configured with 4 to 8 GB RAM and a 1TB internal hard disk, or 200+ GB SSD.  Most models have a minimum of four USB ports and some have an internal Wi-Fi adapter.
 
-- Install Ubuntu 18.04 LTS, or Debian 10 "Buster" <!--or CentOS 7.6-->
+#### Other Recent Intel/AMD Computers
+
+A number of users have successfully deployed IIAB on late model desktop and laptop computers.
+
+#### VirtualBox VM
+
+Virtual machines (VM's) with varying configurations, especially Ubuntu and Debian, are often used for testing and proofs-of-concept.
 
 #### OLPC XO-1.5, XO-1.75, XO-4
 
 OLPC laptops with an SD card of 32, 64, or 128 GB and a subset of the content found on machines with more storage or with an external hard drive.
 
 - Only Fedora 18 has been tested, arising from [OLPC OS](http://wiki.laptop.org/go/Releases)
-
-#### Raspberry Pi 3, 3 B+ or 4
-
-1 GB RAM or higher, typically with a microSD card of 32, 64, 128 or 256 GB.  Four USB ports optionally allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
-
-- Use the Raspbian OS _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
-
-(After building your Internet-in-a-Box microSD inside a Raspberry Pi 3 or 3 B+, also consider testing it within the amazing/tiny 512MB Raspberry Pi Zero W, available for [as little as $3.14 at Micro Center](http://www.microcenter.com/product/486575/zero_w) stores in the USA.)
-
-#### VirtualBox VM
-
-Virtual machines with varying configurations, especially Ubuntu and Debian, are often used for testing and proofs-of-concept.
-
-#### Other Recent Intel/AMD Computers
-
-A number of users have successfully deployed IIAB on late model desktop and laptop computers.
 
 ## Disk Partitioning
 
