@@ -6,7 +6,7 @@ Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#dis
 
 Please install a **minimal** OS if possible, as [IIAB's installer](http://download.iiab.io) will add the packages you need.
 
-1) [FAQ.IIAB.IO](http://FAQ.IIAB.IO) documents Internet-in-a-Box (IIAB) [OS trends](http://FAQ.IIAB.IO#What_OS_should_I_use.3F).  **Please choose one of these 4 OS's:**
+1) [FAQ.IIAB.IO](http://FAQ.IIAB.IO) documents Internet-in-a-Box (IIAB) [OS trends](http://FAQ.IIAB.IO#What_OS_should_I_use.3F).  **Please choose one of these 4 GNU/Linux OS's:**
 
    * [Raspberry Pi OS (32-bit)](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (formerly known as Raspbian) on Raspberry Pi 3, 3 B+ or 4 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
      * If you choose Raspberry Pi OS "Lite" (instead of "with desktop") and want to install IIAB using a WiFi connection to the Internet (instead of an Ethernet cable to the Internet) here are instructions to [set up WiFi up via the command line](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md).
