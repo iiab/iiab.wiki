@@ -60,23 +60,27 @@ Here is the complete list of the steps required.  Some may already be done.
 
    **Traditionally we use Standard partitioning, but increasingly since 2017 LVM partitioning is possible as well.  In any case, the above "IIAB Platforms" document is the place to start for all partitioning tips.**
 
-2. Install your OS (e.g. [Ubuntu 20.04 LTS](http://releases.ubuntu.com/20.04/) or [Debian 10 "Buster"](https://www.debian.org/distrib/)) using a **minimal** install (do install ssh, but avoid installing Apache or most anything else!)  If using a Raspberry Pi 3, 3 B+ or 4, we recommend you install the latest [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) ("With Desktop" graphical version or "Lite" headless version, but DO NOT USE NOOBS) onto a microSD.  If installing onto XO laptops, use [OLPC's latest OS](http://wiki.laptop.org/go/Releases) (based on Fedora 18).  See more at [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) and read "What OS should I use? " at [FAQ.IIAB.IO](http://FAQ.IIAB.IO#What_OS_should_I_use.3F).  _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
+2. Install [your OS](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) using a **minimal** install (do install ssh, but avoid installing Apache/NGINX or most anything else!)
+
+   _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
 
 3. While installing over Wi-Fi is possible, an Ethernet (live Internet) cable is **strongly recommended** during installation!
 
    If you have no choice but to install over Wi-Fi, you can use use "sudo raspi-config" (on Raspberry Pi OS) -> Network Options -> Wi-Fi to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
 
    _No matter what your OS, log into your machine with an attached monitor/keyboard or via ssh.  Before proceeding, verify your Internet connection by typing:_
+
 ```
    ping mit.edu
 ```
+
 4. **Verify you don't have an old/troublesome version of Ansible installed!**
 
    _Read ["What is Ansible and what version should I use?"](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) (or suffer the consequences :-)_
 
 5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" for each of the commands below, that is OK too.
 
-6. On Raspberry Pi OS, Ubuntu or Debian, doing everything from scratch involves a few simple steps:
+6. Run these commands:
 
 ```
    apt update
@@ -118,10 +122,13 @@ Here is the complete list of the steps required.  Some may already be done.
    # Installs Admin Console; runs iiab-get-kiwix-cat to d/l Kiwix catalog
    # Installs Dynamic Menuing for /library/www/html/home/index.html
 ```
+
 STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](http://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](http://wiki.laptop.org/go/IIAB/local_vars_min.yml), [~12 server apps](http://wiki.laptop.org/go/IIAB/local_vars.yml), or [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml))
+
 ```
    curl d.iiab.io/install.txt | sudo bash
 ```
+
 _This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10 (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
@@ -131,23 +138,28 @@ Finally, please browse our [install script](https://github.com/iiab/iiab-factory
 **Whereas subsequent runs (e.g. via Admin Console -> Configure -> Install Configured Options) can take as little as 10-to-20 minutes on a modern Raspberry Pi.**
 
 Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
+
 ```
    http://download.iiab.io/6.2/x86/centos-load.txt
    https://github.com/iiab/iiab-factory/blob/master/curl-me
 ```
+
 As explained in the above "curl" script, a reboot is generally necessary before IIAB becomes fully functional, e.g. to put Hostname change into effect, etc.
 
 **Please note that if you need to upgrade from a recent version, and it has been some time since you cloned IIAB, you may want to consider the following instead of a fresh install:** _(upgrades are at your own risk)_
+
 ```
    cd /opt/iiab/iiab/
    git pull
    ./iiab-install --reinstall
 ```
+
 Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.laptop.org/go/IIAB/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
 
 _Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._
 
 You can see the log of the last install by typing:
+
 ```
    more /opt/iiab/iiab/iiab-install.log
 ```
@@ -214,7 +226,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of late June 2020, [Ansible 2.9.6+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
+  _As of late September 2020, [Ansible 2.9.6+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
