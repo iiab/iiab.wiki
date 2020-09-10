@@ -25,7 +25,4 @@ Why not build your own [LIBRARY OF ALEXANDRIA](http://internet-in-a-box.org/) wi
 
 ### Known Issues
 
-WARNING: IF YOU CONNECT YOUR IIAB'S
-INTERNAL WIFI TO THE INTERNET OVER 5 GHz, YOU'LL PREVENT OLDER LAPTOPS/
-PHONES/TABLETS (WHICH REQUIRE 2.4 GHz) FROM CONNECTING TO YOUR IIAB'S
-INTERNAL HOTSPOT.  See: "wifi_up_down: True" in /etc/iiab/local_vars.yml
+* If you connect your IIAB's internal Wi-Fi to the Internet over 5 GHz, you'll prevent older laptops/phones/tablets (which require 2.4 GHz) from connecting to your IIAB's internal hotspot, if `wifi_up_down: True` was set e.g. in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
