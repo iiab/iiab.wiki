@@ -22,3 +22,10 @@ Internet-in-a-Box brings the [Internet's crown jewels](http://internet-in-a-box.
 Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
 
 Why not build your own [LIBRARY OF ALEXANDRIA](http://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?
+
+### Known Issues
+
+WARNING: IF YOU CONNECT YOUR IIAB'S
+INTERNAL WIFI TO THE INTERNET OVER 5 GHz, YOU'LL PREVENT OLDER LAPTOPS/
+PHONES/TABLETS (WHICH REQUIRE 2.4 GHz) FROM CONNECTING TO YOUR IIAB'S
+INTERNAL HOTSPOT.  See: "wifi_up_down: True" in /etc/iiab/local_vars.yml
