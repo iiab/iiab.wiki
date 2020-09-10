@@ -25,25 +25,25 @@ Why not build your own [LIBRARY OF ALEXANDRIA](http://internet-in-a-box.org/) wi
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region of the world &mdash; with 14 levels of zoom.
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km regions of the world needed by your community &mdash; with 14 levels of zoom.
 
 ### What's Upgraded?
 
 - [Kolibri 0.14.3+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Nextcloud 20.0.0+](https://nextcloud.com/blog/) ([changelog](https://nextcloud.com/changelog/#latest20)) ETA 2020-10-03, with URL _box/nextcloud_
 - [Calibre-Web 0.6.8+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_
-- [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspberry Pi OS/Debian) with URL _box:8080_
-- [Lokole 0.6.10+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers &mdash; with new options emerge to sync email nightly.  With URL _box/lokole_  <sub><sub>[PR #2514](https://github.com/iiab/iiab/pull/2514)</sub></sub>
+- [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspberry Pi OS/Debian) with URL _box:8080_  (same versions as IIAB 7.1)
+- [Lokole 0.6.10+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers &mdash; with new options to sync email nightly.  With URL _box/lokole_  <sub><sub>[PR #2514](https://github.com/iiab/iiab/pull/2514)</sub></sub>
 - [Moodle 3.9.1+](https://docs.moodle.org/dev/Moodle_3.8.3_release_notes) based on [3.9](https://docs.moodle.org/dev/Moodle_3.9_release_notes) (see "Known Issues" below) with URL _box/moodle_
 - [WordPress 5.5.1+](https://wordpress.org/support/wordpress-version/version-5-5-1/) based on [5.5](https://wordpress.org/news/2020/08/eckstine/), with URL _box/wordpress_
 - [Kiwix 3.1.2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
-- [Minetest 5.1.1 Server](https://www.minetest.net/) ([changelog](https://dev.minetest.net/Changelog#5.1.0_.E2.86.92_5.1.1)). Allows client machines with the 5.x Minetest app to run this Minecraft-like collaborative game in a shared virtual environment.  (Same version as IIAB 7.1)
-- [Sugarizer 1.3.0](https://groups.google.com/forum/m/#!topic/unleashkids/8vgGJ_LG_CA) ([changelog](https://github.com/llaske/sugarizer/blob/master/CHANGELOG.md#130---2020-03-27)) using [Sugarizer Server 1.2.0](https://github.com/llaske/sugarizer-server/) ([changelog](https://github.com/llaske/sugarizer-server/blob/master/CHANGELOG.md#120---2019-12-01)) with URL _box/sugarizer_  (Same version as IIAB 7.1)
+- [Minetest 5.1.1 Server](https://www.minetest.net/) ([changelog](https://dev.minetest.net/Changelog#5.1.0_.E2.86.92_5.1.1)). Allows client machines with the 5.x Minetest app to run this Minecraft-like collaborative game in a shared virtual environment.  (same version as IIAB 7.1)
+- [Sugarizer 1.3.0](https://groups.google.com/forum/m/#!topic/unleashkids/8vgGJ_LG_CA) ([changelog](https://github.com/llaske/sugarizer/blob/master/CHANGELOG.md#130---2020-03-27)) using [Sugarizer Server 1.2.0](https://github.com/llaske/sugarizer-server/) ([changelog](https://github.com/llaske/sugarizer-server/blob/master/CHANGELOG.md#120---2019-12-01)) with URL _box/sugarizer_  (same version as IIAB 7.1)
 - [MediaWiki 1.35.0](https://mediawiki.org/wiki/Release_notes/1.35) ([changelog](https://www.mediawiki.org/wiki/Release_notes/1.35#MediaWiki_1.35.0)) ETA mid-September, with URL _box/mediawiki_
 - [Node-RED 1.1.3+](https://nodered.org/blog/2020/06/30/version-1-1-released) ([changelog](https://github.com/node-red/node-red/blob/master/CHANGELOG.md), [docs](https://nodered.org/docs/)) with URL _box/nodered_
 - [Gitea 1.12.4](https://github.com/iiab/iiab/tree/master/roles/gitea#gitea-readme) ([changelog](https://github.com/go-gitea/gitea/releases)) lightweight self-hosted "GitHub" version control system, to learn to code collaboratively, with URL _box/gitea_
 - [phpMyAdmin 5.0.2](https://www.phpmyadmin.net/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL 
- (Same version as IIAB 7.1)
+ (same version as IIAB 7.1)
 - [Node.js 12 LTS](https://medium.com/@nodejs/introducing-node-js-12-76c41a1b3f3f) ([changelog](https://nodejs.org/en/blog/release/)) across all apps <sub><sub>[PR #2489](https://github.com/iiab/iiab/pull/2489)</sub></sub>
 - usbmount 0.0.22 to automount USB sticks/drives ([containing teacher content, "instantly" displayed at http://box/usb](http://faq.iiab.io/#Can_teachers_display_their_own_content.3F))  <sub><sub>[#2491](https://github.com/iiab/iiab/issues/2491)</sub></sub>
 - [MySQL security](https://mariadb.com/kb/en/securing-mariadb/) enhanced  <sub><sub>[PR #2488](https://github.com/iiab/iiab/pull/2488)</sub></sub>
