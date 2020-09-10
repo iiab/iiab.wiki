@@ -60,7 +60,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
    **Traditionally we use Standard partitioning, but increasingly since 2017 LVM partitioning is possible as well.  In any case, the above "IIAB Platforms" document is the place to start for all partitioning tips.**
 
-2. Install [your OS](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) using a **minimal** install (do install ssh, but avoid installing Apache/NGINX or most anything else!)
+2. Install a **minimal** version of [your OS](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) (installing ssh is fine, but avoid installing Apache/NGINX or most anything else, as these will be installed for you later!)
 
    _WARNING: OTHER LINUX DISTRIBUTIONS MAY NOT/YET WORK!_
 
