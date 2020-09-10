@@ -78,7 +78,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
    _Read ["What is Ansible and what version should I use?"](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) (or suffer the consequences :-)_
 
-5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" for each of the commands below, that is OK too.
+5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" with each of the commands below, that is OK too.
 
 6. Run these commands:
 
