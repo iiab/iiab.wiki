@@ -4,7 +4,7 @@
 
 Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning) below.
 
-Install a **minimal** OS, as [IIAB's installer](http://download.iiab.io) will add the packages you need.
+Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://download.iiab.io) will add the packages you need.
 
 1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["What OS should I use?"](http://FAQ.IIAB.IO#What_OS_should_I_use.3F))_
 
