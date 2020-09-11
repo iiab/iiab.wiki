@@ -41,6 +41,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
 
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
+   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64 _(WARNING: IIAB's [1-line installer](http://download.iiab.io) must be run as root!)_
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
@@ -57,7 +58,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
      * Run IIAB's 1-line installer: http://d.iiab.io
      * Turn aufs (UnionFS) back on.
      * Consider building a USB stick to install everything at once onto other laptops/desktops, reading "Rebuilding the Base Image" in http://www.ubermix.org/customization.html ("5. Expert Options", then "1. Update the image on the key using this machine as a model")
-   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
 
 3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
 
