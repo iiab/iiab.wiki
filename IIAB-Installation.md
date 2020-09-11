@@ -24,17 +24,18 @@
 
 ## Overview
 
-To build an Internet-in-a-Box (IIAB) server, you need 3 steps:
+Our 1-line installer at http://download.iiab.io is all you need to get started!
 
-1. Install the Software
-2. Configure the Server - Set Parameters and Enable Services
-3. Add Content
+Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
-Our 1-line installer at http://download.iiab.io is really all you need to get started as of 2019!
+1. Configure [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) (choose apps/services, etc)<!--the Server - Set Parameters and Enable Apps/Services-->
+2. [Install the Software](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch)
+3. [Add Content](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)
 
-For more customized IIAB installs however, please watch our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14, and continue reading below.
+We've come a long way since our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14.
+<!--For more customized IIAB installs however, please watch our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14, and continue reading below.-->
 
-_Building your own DIY Library of Alexandria is very much worth it in the end &mdash; we strongly encourage you to [get in touch](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) with our global volunteer community network (http://OFF.NETWORK) such that the very best learning content is increasingly available to deserving minds of all ages, in ALL countries._
+_Building your own DIY Library of Alexandria is one of the most valuable gifts you can offer to your community!  <!--is very much worth it in the end--> As you do this, we strongly encourage you to [get in touch](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) with our global volunteer community network (http://OFF.NETWORK) such that the very best learning content is increasingly available to deserving minds of all ages, in ALL countries!_
 
 _Thank you for taking Digital Libraries seriously for one & all!_
 
