@@ -50,7 +50,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
  (same version as IIAB 7.1)
 - [Node.js 12 LTS](https://medium.com/@nodejs/introducing-node-js-12-76c41a1b3f3f) ([changelog](https://nodejs.org/en/blog/release/)) across all apps <sub><sub>[PR #2489](https://github.com/iiab/iiab/pull/2489)</sub></sub>
 - usbmount 0.0.22 to automount USB sticks/drives ([containing teacher content, "instantly" displayed at http://box/usb](http://faq.iiab.io/#Can_teachers_display_their_own_content.3F))  <sub><sub>[#2491](https://github.com/iiab/iiab/issues/2491)</sub></sub>
-- [MySQL security](https://mariadb.com/kb/en/securing-mariadb/) enhanced  <sub><sub>[PR #2488](https://github.com/iiab/iiab/pull/2488)</sub></sub>
+- [MySQL (MariaDB) security](https://mariadb.com/kb/en/securing-mariadb/) enhanced  <sub><sub>[PR #2488](https://github.com/iiab/iiab/pull/2488)</sub></sub>
 - [iiab-diagnostics](https://github.com/iiab/iiab/blob/master/scripts/iiab-diagnostics.README.md) now uses sprunge.us so [volunteers](http://internet-in-a-box.org/pages/contributing.html) can help you with remote IT support, redacting your passwords to protect your community's security  <sub><sub>[PR #2476](https://github.com/iiab/iiab/pull/2476)</sub></sub>
 
 ### What might future versions bring?
