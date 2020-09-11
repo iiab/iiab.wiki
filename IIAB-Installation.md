@@ -168,9 +168,7 @@ You can see the log of the last install by typing:
 
 ### Take a Short Cut
 
-If you want to install a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) onto a Raspberry Pi microSD card, follow these instructions:
-
-https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary
+If you want to install a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) onto a Raspberry Pi microSD card, follow these instructions: https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary
 
 <!--This step applies if you've been given a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) for a particular configuration and even content i.e. if everything from the steps listed above has already been completed for you.
 
