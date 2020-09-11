@@ -26,8 +26,8 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 ### What's New?
 
 - Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!
-  - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps), allowing you to see schools and larger buildings.
-  - 10 levels of zoom are included for the entire world, allowing you to see glaciers, mountains, lakes, forests etc.
+  - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) &mdash; allowing you to see schools and many buildings.
+  - 10 levels of zoom are included for the entire world &mdash; allowing you to see glaciers, mountains, lakes, forests etc.
 - Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier user interface.
 
 ### What's Upgraded?
