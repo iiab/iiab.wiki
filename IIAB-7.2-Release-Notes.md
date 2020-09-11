@@ -25,8 +25,8 @@ Why not build your own [LIBRARY OF ALEXANDRIA](http://internet-in-a-box.org/) wi
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps), &mdash; instead of just 10 levels when you zoom in on the rest of the world.
-- Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps), instead of just 10 levels when you zoom in on the rest of the world.
+- Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier user interface.
 
 ### What's Upgraded?
 
