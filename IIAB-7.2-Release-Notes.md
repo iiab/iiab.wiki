@@ -28,7 +28,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) &mdash; allowing you to see schools, buildings, city parks and sports fields.
   - 10 levels of zoom are included for the entire world &mdash; allowing you to see glaciers, mountains, lakes, forests, cities and agriculture.
-- [Ansible 2.10](https://docs.ansible.com/ansible/devel/porting_guides/porting_guide_2.10.html) by Red Hat / IBM (ETA [2020-10-22](https://groups.google.com/forum/#!topic/ansible-devel/618bSHJ7K64)) is completely overhauled e.g. for 64-bit OS's, with additional modules migrated to [Ansible Collections](https://github.com/ansible-collections/overview), and is used to install IIAB apps/services.  <sub><sub>[PR #2512](https://github.com/iiab/iiab/pull/2512)</sub></sub>
+- [Ansible 2.10](https://docs.ansible.com/ansible/devel/porting_guides/porting_guide_2.10.html) by Red Hat / IBM is overhauled for 64-bit OS's, and modularized using [Ansible Collections](https://github.com/ansible-collections/overview), for installation of IIAB apps/services.  <sub><sub>[PR #2518](https://github.com/iiab/iiab/pull/2518)</sub></sub>
 - Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier graphical interface.  <sub><sub>[PR #2501](https://github.com/iiab/iiab/pull/2501)</sub></sub>
 
 ### What's Upgraded?
@@ -38,7 +38,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - [Calibre-Web 0.6.8+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_
 - [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspberry Pi OS/Debian) with URL _box:8080_  (same versions as IIAB 7.1)
 - [Lokole 0.6.10+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers &mdash; with new options to sync email nightly.  With URL _box/lokole_  <sub><sub>[PR #2514](https://github.com/iiab/iiab/pull/2514)</sub></sub>
-- [Moodle 3.9.2+](https://docs.moodle.org/dev/Moodle_3.9.2_release_notes) ETA [2020-09-14](https://moodle.org/mod/forum/discuss.php?d=410064), based on [3.9 LTS](https://docs.moodle.org/dev/Moodle_3.9_release_notes), with URL _box/moodle_
+- [Moodle 3.9.2+](https://docs.moodle.org/dev/Moodle_3.9.2_release_notes) based on [3.9 LTS](https://docs.moodle.org/dev/Moodle_3.9_release_notes), with URL _box/moodle_
 - [WordPress 5.5.1+](https://wordpress.org/support/wordpress-version/version-5-5-1/) based on [5.5](https://wordpress.org/news/2020/08/eckstine/), with URL _box/wordpress_
 - [Kiwix 3.1.2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
 - [Minetest 5.1.1 Server](https://www.minetest.net/) ([changelog](https://dev.minetest.net/Changelog#5.1.0_.E2.86.92_5.1.1)). Allows client machines with the 5.x Minetest app to run this Minecraft-like collaborative game in a shared virtual environment.  (same version as IIAB 7.1)
