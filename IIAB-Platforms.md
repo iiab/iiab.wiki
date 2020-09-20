@@ -40,7 +40,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
 
-   * [Ubuntu 20.10 Groovy Gorilla](http://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/) pre-releases generally work, but if you need Node.js prior to 2020-10-22, install it manually: (running these 2 lines as root)
+   * [Ubuntu 20.10 Groovy Gorilla](http://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/) pre-releases for Raspberry Pi generally work ("Hard-Float" version or "64-bit ARM" version) but if you need Node.js prior to 2020-10-22 (e.g. for Node-RED or Sugarizer) install that manually: (running these 2 lines as root)
      * apt -y install nodejs npm
      * echo 'nodejs_installed: Yes' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
