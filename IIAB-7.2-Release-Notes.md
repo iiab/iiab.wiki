@@ -29,7 +29,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) &mdash; allowing you to see schools, buildings, city parks and sports fields.
   - 10 levels of zoom are included for the entire world &mdash; allowing you to see glaciers, mountains, lakes, forests, cities and agriculture.
 - [Ansible 2.10](https://docs.ansible.com/ansible/devel/porting_guides/porting_guide_2.10.html) by Red Hat / IBM is overhauled for 64-bit OS's, and modularized using [Ansible Collections](https://github.com/ansible-collections/overview), for installation of IIAB apps/services.  <sub><sub>[PR #2527](https://github.com/iiab/iiab/pull/2527)</sub></sub>
-- Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier graphical interface.  <sub><sub>[PR #2501](https://github.com/iiab/iiab/pull/2501)</sub></sub>
+- Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier graphical interface.  Likewise [Ubuntu 20.10 "Groovy Gorilla"](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)  for Raspberry Pi can work, if you need a bleeding-edge OS with the latest Linux 5.8 kernel etc.  <sub><sub>[PR #2501](https://github.com/iiab/iiab/pull/2501)</sub></sub>
 
 ### What's Upgraded?
 
