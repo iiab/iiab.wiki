@@ -35,7 +35,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 - [Kolibri 0.14.3+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Nextcloud 20.0.0+](https://nextcloud.com/blog/) ([changelog](https://nextcloud.com/changelog/#latest20)) ETA [2020-10-03](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule#nextcloud-20), with URL _box/nextcloud_
-- [Calibre-Web 0.6.8+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_
+- [Calibre-Web 0.6.9](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) ETA [late September](https://github.com/janeczku/calibre-web/issues/1617), with customizable URL's _box/books, box/libros, box/livres_  <sub><sub>[#2534](https://github.com/iiab/iiab/issues/2534)</sub></sub>
 - [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspberry Pi OS/Debian) with URL _box:8080_  (same versions as IIAB 7.1)
 - [Lokole 0.6.10+](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) ([changelog](https://github.com/ascoderu/lokole/releases)) email for rural communities, students and teachers &mdash; with new options to sync email nightly.  With URL _box/lokole_  <sub><sub>[PR #2514](https://github.com/iiab/iiab/pull/2514)</sub></sub>
 - [Moodle 3.9.2+](https://docs.moodle.org/dev/Moodle_3.9.2_release_notes) based on [3.9 LTS](https://docs.moodle.org/dev/Moodle_3.9_release_notes), with URL _box/moodle_
