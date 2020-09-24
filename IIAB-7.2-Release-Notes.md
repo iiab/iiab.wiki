@@ -25,12 +25,12 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[#1605](https://github.com/iiab/iiab/issues/1605)</sub></sub>
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) &mdash; allowing you to see schools, buildings, city parks and sports fields.
   - 10 levels of zoom are included for the entire world &mdash; allowing you to see glaciers, mountains, lakes, forests, cities and agriculture.
-- Connect 5X more WiFi clients devices than Raspberry Pi OS (which limits you to 6 student WiFi devices on recent Raspberry Pis, or 10 on older Raspberry Pis).
+- Connect 5X more WiFi clients devices than Raspberry Pi OS (which limits you to 6 student WiFi devices on recent Raspberry Pis, or 10 on older Raspberry Pis).  <sub><sub>[#823](https://github.com/iiab/iiab/issues/823)</sub></sub>
   - IIAB 7.2 increases this to [30-32 simultaneous students' WiFi devices](https://github.com/iiab/iiab/blob/master/roles/firmware/tasks/main.yml) — in support of full classrooms.
-  - Use this so your student devices and teacher/librarian smartphones don't get locked out!  <sub><sub>[#823](https://github.com/iiab/iiab/issues/823)</sub></sub>
+  - Use this so your student devices and teacher/librarian smartphones don't get locked out!
 - [Ansible 2.10](https://docs.ansible.com/ansible/devel/porting_guides/porting_guide_2.10.html) by Red Hat / IBM is overhauled for 64-bit OS's, and modularized using [Ansible Collections](https://github.com/ansible-collections/overview), with safer installation of IIAB apps/services.  <sub><sub>[PR #2527](https://github.com/iiab/iiab/pull/2527)</sub></sub> <sub><sub>[PR #2541](https://github.com/iiab/iiab/pull/2541)</sub></sub>
 - Support for [Linux Mint 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems), as requested in several developing world countries, for its friendlier graphical interface.  Likewise [Ubuntu 20.10 "Groovy Gorilla"](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)  for Raspberry Pi can work, if you need a bleeding-edge OS with the latest Linux 5.8 kernel etc.  <sub><sub>[PR #2501](https://github.com/iiab/iiab/pull/2501)</sub></sub>
 
