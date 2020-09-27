@@ -25,7 +25,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[#1605](https://github.com/iiab/iiab/issues/1605)</sub></sub>
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub>
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) &mdash; allowing you to see schools, buildings, city parks and sports fields.
   - 10 levels of zoom are included for the entire world &mdash; allowing you to see larger glaciers, mountains, lakes, forests, cities and agriculture.
 - Connect 5X more WiFi clients devices than Raspberry Pi OS (which limits you to 6 student WiFi devices on recent Raspberry Pis, or 10 on older Raspberry Pis).  <sub><sub>[#823](https://github.com/iiab/iiab/issues/823#issuecomment-662285202)</sub></sub>
