@@ -19,33 +19,39 @@ These Map Packs are compressed and use vector (not bitmap) techniques so you can
 
 This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
-## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
-1. For IIAB 7.1, and earlier, regions are downloaded as a single zip file, including programs and data.
+## What's New with IIAB Maps?
 
-2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Region` (on the left).
+Please see the [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
 
-3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region
+## For IIAB 7.2 and later Maps, How do I Select and Install Tiles for my region?
 
-## For 7.2 and later Maps, How do I Select and Install Tiles for my region?
 1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
 2. When the one-line installer runs to completion, a page will declare success, and the instructions will be to "hit return to reboot".
 
 3. The default one line versions of local_vars.yml for small, medium, or large install installs a **Maps Preview** version which installs quickly but only zooms about seven times. 
 
-3. The data-tiles can be downloaded by associating to the wifi, and taking the **Maps Installer** option on the home page menu.
+4. The data-tiles can be downloaded by associating to the wifi, and taking the **Maps Installer** option on the home page menu.
 
-4. To install additional Map Regions you need to get a terminal session on the server. Do one of the following:
+5. To install additional Map Regions you need to get a terminal session on the server. Do one of the following:
     1. Get a remote wifi ssh session on the server using "ssh iiab-admin@box.lan" and the default password [See the FAQ](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_default_passwords.3F).
     2. On your IIAB server, use a keyboard, mouse, and monitor, and browse to http://localhost/osm-vector-maps/installer. (This assumes that you have a "Desktop" version of the server, and a browser installed).
-.
-4. The regional detail tiles can be added by copying the command line displayed in #4 above.    - You can choose among each of the ~7 major continents, Central America (5.7 GB), the Middle East (10.4 GB) or the World (80.5 GB).
 
-4. After making your choice, double click on the window that starts with "sudo iiab-install-map-region", copy the selected line (ctr-C), and paste it into the terminal mentioned in #5 above.
+6. The regional detail tiles can be added by copying the command line displayed in #4 above.    - You can choose among each of the ~7 major continents, Central America (5.7 GB), the Middle East (10.4 GB) or the World (80.5 GB).
+
+7. After making your choice, double click on the window that starts with "sudo iiab-install-map-region", copy the selected line (ctr-C), and paste it into the terminal mentioned in #5 above.
 
    - Please be patient as this can sometimes take a few hours, depending on your Internet connection etc!  You can monitor the progress by watching the output on the terminal screen.
 
    - Here's a working example of IIAB maps in action, so you know how they'll appear after your chosen Map Pack unpacks and installs itself, including fully-zoomable details of all continents in this example: http://iiab.me/maps
+
+## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
+
+1. For IIAB 7.1, and earlier, regions are downloaded as a single zip file, including programs and data.
+
+2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Region` (on the left).
+
+3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region
 
 ## How do I upgrade an IIAB Map Pack?
 
