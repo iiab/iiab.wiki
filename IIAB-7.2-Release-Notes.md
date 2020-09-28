@@ -73,6 +73,18 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### Credits
 
+Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To serve One & All.
+
+Building on this software and designs contributed by Nzolantima Swasisa, Nathan Koops, Shanti Bhardwa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
+
+_Not just in your own community &mdash; but by keeping in touch with our [global volunteer community network](http://internet-in-a-box.org/pages/contributing.html) ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
+
+<!--[[Many Contributors TBA](http://internet-in-a-box.org/pages/contributing.html)]-->
+
+Join our Thursday calls if you too can help: [MINUTES.IIAB.IO](http://MINUTES.IIAB.IO)
+
+Frequently Asked Questions: [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
+
 ### Known Issues
 
 - If you connect your IIAB's internal Wi-Fi to the Internet over 5 GHz, you'll prevent older laptops/phones/tablets (which require 2.4 GHz) from connecting to your IIAB's internal hotspot, if `wifi_up_down: True` was set e.g. in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
