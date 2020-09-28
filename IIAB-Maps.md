@@ -21,7 +21,7 @@ This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://git
 
 ## What's New with IIAB Maps?
 
-Please see the [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
+Please see the [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
 
 ## For IIAB 7.2 and later Maps, How do I Select and Install Tiles for my region?
 
