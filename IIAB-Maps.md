@@ -4,9 +4,10 @@
 
 These Map Packs are compressed and use vector (not bitmap) techniques so you can easily download and install an entire continent/region, or the entire world, also including satellite photos:
 
-- Zoomable maps (15 levels of vector zoom from 0-14, scales beautifully to level 18) offering detailed resolution to about 1 m within the bounding box focus area.  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, thanks to [OpenMapTiles.org](https://OpenMapTiles.org)
-- Every IIAB Map Pack also includes worldwide map data outside its bounding box focus area (11 levels of vector zoom, from 0-10).
-- Every IIAB Map Pack also includes worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.  [In future you may be able to download 4 more levels, i.e. up to zoom level 13, for your community's local regions of interest.]
+- Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) offer detailed resolution to about 1 m within the bounding box focus area (typically a continent).  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
+  - Every IIAB Map Pack also includes worldwide vector maps (11 levels of zoom, from 0-10).
+  - Every IIAB Map Pack also includes worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.
+- Hi-Res Satellite Photo Regions add 4 more levels of zoom (zoom levels 10-13) within any square (100x100 km, 300x300 km, or 1000x1000 km) that you find useful for your local community.
 - Search for cities/towns/settlements that have more than 1000 people (127,654 are included).
 - Attractive [IIAB Map Packs](http://iiab.me/maps/maplist/) ([alternate site](http://d.iiab.io/content/OSM/vector-tiles/maplist/), [older site](http://iiab.net/maps/maplist/)) are available for: (most are 4-to-23 GB)
 
