@@ -17,7 +17,7 @@
    - Worldwide vector maps (11 levels of zoom, from 0-10).
    - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering pixel resolution of approximately 306 x 306 m.
 
-2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up to zoom level 13, offering pixel resolution of approximately 38 x 38 m) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) that your local community finds useful.
+2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up to zoom level 13, offering pixel resolution of approximately 38 x 38 m) in as many square regions (100x100 km, 300x300 km, or 1000x1000 km) as your community finds useful.
 
 3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
 
@@ -40,7 +40,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
      - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
-   - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square of your choosing (100x100 km, 300x300 km, or 1000x1000 km).
+   - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing.
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
 
