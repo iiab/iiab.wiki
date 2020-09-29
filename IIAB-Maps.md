@@ -46,17 +46,21 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - Either way, log in as user: `iiab-admin`
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
-4. Following the visual instructions, copy and paste the command into your IIAB Terminal, and hit [Enter].
+4. **Copy** and **Paste** the gray line into your IIAB Terminal:
 
+   - Triple-clicking is an easy way to highlight the entire gray textfield before you copy it.
+   - After pasting that into your IIAB Terminal, hit [Enter].
    - If necessary, enter `iiab-admin`'s password again (for sudo).
 
 5. Keep an eye on the downloading progress at the command-line there, every now and then, to make sure it's moving along.
 
-   - Please be patient as this can sometimes take Many Hours, depending on your Internet connection etc.
+   - Please be patient as this can sometimes take many hours, depending on your Internet connection etc.
+   - Very large Map Packs should be left to download overnight (and possibly beyond).
 
-6. Finally here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
+6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
-   - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s) !
+   - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Satellite Photo Region(s) you've downloaded !
+   - Consider [beautifying your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using http://box.lan/admin > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`) as an invitation to your local community, helping them get to know the maps and satellite photos you've arranged, and how to search for cities etc!
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
