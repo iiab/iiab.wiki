@@ -15,9 +15,9 @@
 
    - Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) with detailed resolution to about 1 m, in the bounding box focus area (typically a continent!)  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
    - Worldwide vector maps (11 levels of zoom, from 0-10).
-   - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 500 m.
+   - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering 306 x 306 m pixel resolution.
 
-2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up zoom level 13, resolution about 5 m) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) that your local community finds useful.
+2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up zoom level 13, offering 38 x 38 m pixel resolution) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) that your local community finds useful.
 
 3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
 
