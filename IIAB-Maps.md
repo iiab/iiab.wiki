@@ -51,7 +51,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 
 6. Finally here's a working example of IIAB Maps in action, so you know roughly what to look forward to, in this case including all continents: http://iiab.me/maps
 
-   - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s)!
+   - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s) !
 
 ## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
 
