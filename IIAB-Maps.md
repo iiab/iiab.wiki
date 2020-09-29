@@ -1,24 +1,27 @@
 # Internet-in-a-Box (IIAB) Maps
 
-[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) provides offline Map Packs that are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising.
+[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising:
 
-These Map Packs are compressed and use vector (not bitmap) techniques so you can easily download and install an entire continent/region, or the entire world, also including satellite photos:
+1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar region: (most are 6-to-30 GB)
 
-- Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) offer detailed resolution to about 1 m within the bounding box focus area (typically a continent).  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
-  - Every IIAB Map Pack also includes worldwide vector maps (11 levels of zoom, from 0-10).
-  - Every IIAB Map Pack also includes worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.
-- Hi-Res Satellite Photo Regions add 4 more levels of zoom (zoom levels 10-13) within any square (100x100 km, 300x300 km, or 1000x1000 km) that you find useful for your local community.
-- Search for cities/towns/settlements that have more than 1000 people (127,654 are included).
-- Attractive [IIAB Map Packs](http://iiab.me/maps/maplist/) ([alternate site](http://d.iiab.io/content/OSM/vector-tiles/maplist/), [older site](http://iiab.net/maps/maplist/)) are available for: (most are 4-to-23 GB)
+   - 7 Major "Continents"
+   - The Middle East
+   - Central America & the Caribbean
+   - Spanish-speaking Regions
+   - World to Zoom 10 &mdash; 2.73 GB
+   - The Entire World &mdash; 80.48 GB ([Live Demo Coming Soon!](http://iiab.me/maps))
 
-  - 7 Major "Continents"
-  - The Middle East
-  - Central America & the Caribbean
-  - Spanish-speaking Regions
-  - World to Zoom 10 &mdash; 1.69 GB
-  - The Entire World &mdash; which now fits within ~53 GB ([Live Demo!](http://iiab.me/maps))
+   Every IIAB Map Pack includes: [[1](http://iiab.me/maps/maplist/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)]
 
-This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).  For nuts & bolts details as to how this came together, please see these sections below: [Can I upgrade an IIAB Map Pack?](#can-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
+   - Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) with detailed resolution to about 1 m, in the bounding box focus area (typically a continent!)  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
+   - Worldwide vector maps (11 levels of zoom, from 0-10).
+   - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering detailed resolution to about 1 km.
+
+2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up zoom level 13) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) that your local community finds useful.
+
+3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
+
+That's the state-of-the-art as of September 2020, for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## What's New with IIAB Maps?
 
