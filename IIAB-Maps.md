@@ -31,7 +31,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically http://box/osm-vector-maps/installer/) to choose the Map Pack you want, and then later the Satellite Photos most useful for your local region(s).
+2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want, and then later the Satellite Photos most useful for your local region(s).
 
    - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
@@ -60,7 +60,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Satellite Photo Region(s) you've downloaded !
-   - Consider [beautifying your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using http://box.lan/admin > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`) as an invitation to your local community, helping them get to know the maps and satellite photos you've arranged, and how to search for cities etc!
+   - Consider [beautifying your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using http://box.lan/admin > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`) as an invitation to your local community, helping them explore the maps and satellite photos you've arranged, and how to search for cities etc!
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
