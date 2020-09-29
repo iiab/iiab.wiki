@@ -36,7 +36,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
      - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
-   - Pick custom region(s) where you want Hi-Res Satellite Photos (zoom levels 0-13).  This gives you 4 more zoom levels of zoom.
+   - Pick custom region(s) where you want Hi-Res Satellite Photos (zoom levels 0-13).  This gives you 4 more levels of zoom.
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
 
