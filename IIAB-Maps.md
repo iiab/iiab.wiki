@@ -80,10 +80,11 @@ In the weeks/months after installing your IIAB Map Pack, you might notice that a
 
 - http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
 
+IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB) to allow you to upgrade Map Packs rather automagically in future.
 
-In the future, IIAB Maps might use the "perma_ref" names (seen in regions.json above) to allow you to upgrade Map Packs rather automagically &mdash; while noting that IIAB Map Packs will likely change from a .zip format to an .mbtiles format  &mdash; sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released.
+Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
 
-If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more.
+_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
 
 ## Where are IIAB Maps stored?
 
@@ -103,7 +104,7 @@ An example (generally containing many gigabytes!) would have been:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
 
 ## Known Issues ##
 
