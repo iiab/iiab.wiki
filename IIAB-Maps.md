@@ -80,7 +80,7 @@ In the weeks/months after installing your IIAB Map Pack, you might notice that a
 
 - http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
 
-IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB) to allow you to upgrade Map Packs rather automagically in future.
+IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB) to allow you to upgrade Map Packs more automagically in future.
 
 Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
 
