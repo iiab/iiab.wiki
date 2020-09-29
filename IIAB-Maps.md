@@ -87,23 +87,23 @@ IIAB Map Packs are published to the Internet Archive for download, in places lik
 
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate
 
-After you've downloaded and installed a Map Pack (following instructions [How do I install an IIAB Map Pack for my region?](#how-do-i-install-an-iiab-map-pack-for-my-region)) it will be stored locally on your IIAB in a subdirectory of:
+After you've downloaded and installed a Map Pack (following instructions [How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-72-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 1.8G osm-planet_z0-z10_2019.mbtiles, lo-res satellite photos = 939M low-res satellite_z0-z9_v3.mbtiles) will be stored in this directory:
+
+- `/library/www/osm-vector-maps/viewer/tiles`
+
+In the past (e.g. IIAB 7.1) Map Packs were unzipped into a subdirectory or:
 
 - `/library/www/osm-vector-maps`
 
-An example (generally containing many gigabytes!) might be:
+An example (generally containing many gigabytes!) would have been:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
-
-Sometime after [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) is released (possibly in conjunction with [#1726](https://github.com/iiab/iiab/issues/1726) unbundling code from data) IIAB Map Packs might instead be stored herein:
-
-- `/library/www/osm-vector-maps/viewer/tiles`
 
 If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!
 
 ## Known Issues ##
 
-As of July 2020, some known issues include:
+As of July 2020, some known issues included:
 
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
