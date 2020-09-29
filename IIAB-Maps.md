@@ -21,29 +21,37 @@ This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://git
 
 ## What's New with IIAB Maps?
 
-Please see the [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
+Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
 
 ## For IIAB 7.2 and later Maps, How do I Select and Install Tiles for my region?
 
 1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
-2. When the one-line installer runs to completion, a page will declare success, and the instructions will be to "hit return to reboot".
+   - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized so you get a **Maps Preview**, which installs quickly (but only zooms in about 7 times).
+   - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
+   - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-3. The default one line versions of local_vars.yml for small, medium, or large install installs a **Maps Preview** version which installs quickly but only zooms about seven times. 
+2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically http://box/osm-vector-maps/installer/) to begin downloading/installing Map and Satellite content.
 
-4. The data-tiles can be downloaded by associating to the wifi, and taking the **Maps Installer** option on the home page menu.
+3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
 
-5. To install additional Map Regions you need to get a terminal session on the server. Do one of the following:
-    1. Get a remote wifi ssh session on the server using "ssh iiab-admin@box.lan" and the default password [See the FAQ](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_default_passwords.3F).
-    2. On your IIAB server, use a keyboard, mouse, and monitor, and browse to http://localhost/osm-vector-maps/installer. (This assumes that you have a "Desktop" version of the server, and a browser installed).
+   - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
+     1. Attach a screen and keyboard to your IIAB.
+     2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as [provided by your home router](https://www.raspberrypi.org/documentation/remote-access/ip-address.md)).
+   - Log in as user `iiab-admin` !
+   - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
-6. The regional detail tiles can be added by copying the command line displayed in #4 above.    - You can choose among each of the ~7 major continents, Central America (5.7 GB), the Middle East (10.4 GB) or the World (80.5 GB).
+4. Following the visual instructions, copy and paste the command into your IIAB Terminal, and hit [Enter].
 
-7. After making your choice, double click on the window that starts with "sudo iiab-install-map-region", copy the selected line (ctr-C), and paste it into the terminal mentioned in #5 above.
+   - If necessary, enter `iiab-admin`'s password again (for sudo).
 
-   - Please be patient as this can sometimes take a few hours, depending on your Internet connection etc!  You can monitor the progress by watching the output on the terminal screen.
+5. Keep an eye on the downloading progress at the command-line there, every now and then, to make sure it's moving along.
 
-   - Here's a working example of IIAB maps in action, so you know how they'll appear after your chosen Map Pack unpacks and installs itself, including fully-zoomable details of all continents in this example: http://iiab.me/maps
+   - Please be patient as this can sometimes take Many Hours, depending on your Internet connection etc.
+
+6. Finally here's a working example of IIAB Maps in action, in this case including all continents: http://iiab.me/maps
+
+   - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s)!
 
 ## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
 
