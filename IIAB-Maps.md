@@ -91,7 +91,7 @@ After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) 
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
-In the past (e.g. IIAB 7.1) Map Packs were unzipped into a subdirectory of:
+In the past (e.g. up to IIAB 7.1) Map Packs contain both program and data, and were unzipped into a subdirectory of:
 
 - `/library/www/osm-vector-maps`
 
@@ -99,7 +99,7 @@ An example (generally containing many gigabytes!) would have been:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!
+_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
 
 ## Known Issues ##
 
