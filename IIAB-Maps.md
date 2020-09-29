@@ -38,7 +38,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
      2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as [provided by your home router](https://www.raspberrypi.org/documentation/remote-access/ip-address.md)).
-   - Log in as user `iiab-admin` !
+   - Either way, log in as user `iiab-admin`
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
 4. Following the visual instructions, copy and paste the command into your IIAB Terminal, and hit [Enter].
@@ -49,7 +49,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 
    - Please be patient as this can sometimes take Many Hours, depending on your Internet connection etc.
 
-6. Finally here's a working example of IIAB Maps in action, in this case including all continents: http://iiab.me/maps
+6. Finally here's a working example of IIAB Maps in action, so you know roughly what to look forward to, in this case including all continents: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s)!
 
