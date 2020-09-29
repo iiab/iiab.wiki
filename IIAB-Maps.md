@@ -23,7 +23,7 @@ This represents the state-of-the-art as of July 2020, for [IIAB 7.1](https://git
 
 Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
 
-## For IIAB 7.2 and later Maps, How do I Select and Install Tiles for my region?
+## How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?
 
 1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
@@ -31,14 +31,19 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically http://box/osm-vector-maps/installer/) to begin downloading/installing Map and Satellite content.
+2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically http://box/osm-vector-maps/installer/) to choose the Map Pack you want, and then later the Satellite Photos most useful for your local region(s).
+
+   - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
+     - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
+     - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
+   - Pick custom region(s) where you want Hi-Res Satellite Photos (zoom levels 0-13).  This gives you 4 more zoom levels of zoom.
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
 
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
      2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as [provided by your home router](https://www.raspberrypi.org/documentation/remote-access/ip-address.md)).
-   - Either way, log in as user `iiab-admin`
+   - Either way, log in as user: `iiab-admin`
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
 4. Following the visual instructions, copy and paste the command into your IIAB Terminal, and hit [Enter].
@@ -49,13 +54,13 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 
    - Please be patient as this can sometimes take Many Hours, depending on your Internet connection etc.
 
-6. Finally here's a working example of IIAB Maps in action, so you know roughly what to look forward to, in this case including all continents: http://iiab.me/maps
+6. Finally here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out your IIAB Map Pack(s) and Satellite Photo Region(s) !
 
-## How do I install an IIAB Map Pack for my region -- version IIAB 7.1 and Earlier?
+## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
-1. For IIAB 7.1, and earlier, regions are downloaded as a single zip file, including programs and data.
+1. For IIAB 7.1 and earlier, regions are downloaded as a single zip file, including programs and data.
 
 2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Region` (on the left).
 
