@@ -13,7 +13,7 @@
 
    Every IIAB Map Pack includes:
 
-   - Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) with detailed resolution to about 1 m, in the bounding box focus area (typically a continent!)  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
+   - Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) with detailed resolution to about 1 m, in the bounding box focus area (typically a continent!)  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in [September 2019](https://archive.org/details/osm-vector-mbtiles).
    - Worldwide vector maps (11 levels of zoom, from 0-10).
    - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering pixel resolution of approximately [305 x 305 m](https://wiki.openstreetmap.org/wiki/Zoom_levels).
 
