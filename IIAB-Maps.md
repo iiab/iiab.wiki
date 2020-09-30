@@ -2,7 +2,7 @@
 
 [Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising:
 
-1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar region: (most are 6-to-30 GB)
+1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB)
 
    - 7 Major "Continents"
    - The Middle East
@@ -42,7 +42,8 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
    - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
      - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
-   - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing.
+   - You must install at least 1 Map Pack to begin!  After that's complete, you can later...
+     - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing.
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
 
