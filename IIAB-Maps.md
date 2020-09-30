@@ -45,7 +45,7 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
    - You must install at least 1 Map Pack to begin!  After that's complete, you can later...
      - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing.
 
-3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94351352-d7d85100-0025-11eb-94a5-5c34cb2fb002.png))
+3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94739957-cce03200-033f-11eb-9f4d-6255fc1fc9c1.png))
 
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
