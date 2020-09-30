@@ -23,7 +23,7 @@
 
 3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
 
-That's the state-of-the-art as of September 2020, for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
+That's the state-of-the-art as of September 2020, for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [How do I upgrade an IIAB Map Pack?](#how-do-i-upgrade-an-iiab-map-pack), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## What's New with IIAB Maps?
 
