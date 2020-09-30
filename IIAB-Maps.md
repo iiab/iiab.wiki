@@ -33,7 +33,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 
 1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
-   - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized so you get a **Maps Preview**, which installs quickly (but only zooms in about 7 times).
+   - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized so you get a **Maps Preview**, which installs quickly (including 7 levels of zoom).
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
