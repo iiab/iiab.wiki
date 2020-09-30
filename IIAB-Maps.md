@@ -2,7 +2,7 @@
 
 [Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising:
 
-1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB)
+1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB, older Map Packs at [[1](http://iiab.me/maps/maplist/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)])
 
    - 7 Major "Continents"
    - The Middle East
@@ -11,7 +11,7 @@
    - World to Zoom 10 &mdash; 2.73 GB
    - The Entire World &mdash; 80.48 GB ([Live Demo Coming Soon!](http://iiab.me/maps))
 
-   Every IIAB Map Pack includes: [[1](http://iiab.me/maps/maplist/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)]
+   Every IIAB Map Pack includes:
 
    - Zoomable vector maps (15 levels of zoom from 0-14, scaling beautifully to level 18) with detailed resolution to about 1 m, in the bounding box focus area (typically a continent!)  This [OpenStreetMap](https://www.openstreetmap.org/) content is updated quasi-annually, in 2017 thanks to [OpenMapTiles.org](https://OpenMapTiles.org) and in 2019 thanks to [INSERT ATTRIBUTION HERE].
    - Worldwide vector maps (11 levels of zoom, from 0-10).
