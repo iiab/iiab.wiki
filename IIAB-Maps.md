@@ -49,7 +49,7 @@ Please see the IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles
 
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
-     2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as provided by your home router, so here are some tips for finding your IP Address on [Raspberry Pi OS](https://www.raspberrypi.org/documentation/remote-access/ip-address.md) and [Ubuntu](https://www.raspberrypi.org/documentation/remote-access/ip-address.md)).
+     2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as provided by your home router, so here are some tips for finding your IIAB IP Address thanks to [Raspberry Pi OS](https://www.raspberrypi.org/documentation/remote-access/ip-address.md) and [Ubuntu](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server)).
    - Either way, log in as user: `iiab-admin`
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
