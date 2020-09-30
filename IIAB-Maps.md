@@ -1,6 +1,8 @@
 # Internet-in-a-Box (IIAB) Maps
 
-[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising:
+[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising.
+
+INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, please get in touch below!
 
 1) Our **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB, older Map Packs at [[1](http://iiab.me/maps/maplist/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)])
 
