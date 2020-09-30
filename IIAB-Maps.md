@@ -17,7 +17,7 @@
    - Worldwide vector maps (11 levels of zoom, from 0-10).
    - Worldwide satellite photos (10 levels of zoom, from 0-9) from [Sentinel](https://s2maps.eu/), offering pixel resolution of approximately [305 x 305 m](https://wiki.openstreetmap.org/wiki/Zoom_levels).
 
-2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, also from Sentinel, letting you add 4 more levels of zoom (up to zoom level 13, offering pixel resolution of approximately [19 x 19 m](https://wiki.openstreetmap.org/wiki/Zoom_levels)) within as many square regions (100x100 km, 300x300 km, or 1000x1000 km) as your community finds useful.
+2) IIAB Maps also brings you **High Resolution Satellite Photo Regions**, letting you add 4 more levels of zoom (up to zoom level 13, offering pixel resolution of approximately [19 x 19 m](https://wiki.openstreetmap.org/wiki/Zoom_levels)) within as many square regions (100x100 km, 300x300 km, or 1000x1000 km) as your community finds useful.  Also from Sentinel.
 
    That's a 16X improvement in linear resolution &mdash; which is a 256X improvement in photographic information density!
 
