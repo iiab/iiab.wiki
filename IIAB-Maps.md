@@ -41,11 +41,11 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 
 2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want, and then later the Satellite Photos most useful for your local region(s).
 
-   - A Map Pack provide Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
+   - A Map Pack provides Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
      - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
-   - You must install at least 1 Map Pack to begin!  After that's complete, you can later...
-     - Pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing.
+   - **You must install at least 1 Map Pack to begin!**
+     - _Later (after your Map Pack is downloaded and installed) you can return to this page to...pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing._
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png))
 
@@ -69,7 +69,7 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Satellite Photo Region(s) you've downloaded !
-   - Consider [beautifying your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using http://box.lan/admin > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`) as an invitation to your local community, helping them explore the maps and satellite photos you've arranged, and how to search for cities etc!
+   - Consider [beautifying your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using http://box.lan/admin > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`) as an invitation to your local community, helping them explore the Map Pack (s) and Hi-Res Satellite Photos Region(s) you've arranged, and how to search for cities etc!
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
