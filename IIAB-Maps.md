@@ -75,8 +75,8 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 
    1. Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged.
    2. Learn how to search for any city or town worldwide.
-   3. *Drag-and-Drop Map Overlays* (any relevant GeoJSON file) onto the map in your browser.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
-   4. Ask students to take photos that matter to them in their community, then _Right Click_ on the map (http://box/maps) to *add those photos and descriptions* to the map !
+   3. **Drag-and-Drop Map Overlays** (any relevant GeoJSON file) onto the map in your browser.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
+   4. Ask students to take photos that matter to them in their community, then _Right Click_ on the map (http://box/maps) to **add those photos and descriptions** to the map !
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
