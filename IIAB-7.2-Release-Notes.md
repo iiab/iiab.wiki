@@ -75,6 +75,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
     2. IIAB Apps "Registry" (might correspond to the above?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
     3. Content Packs (peer catalogs, might relate to torrenting/mirroring below?)
   - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!
+  - Integrate [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) with [Admin Console](https://github.com/iiab/iiab-admin-console)  <sub><sub>[iiab/iiab-admin-console#340](https://github.com/iiab/iiab-admin-console/issues/340)</sub></sub>
   - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
   - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
   - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
