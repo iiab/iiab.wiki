@@ -105,7 +105,7 @@ IIAB Map Packs are published to the Internet Archive for download, in places lik
 
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate
 
-After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-72-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 1.8G osm-planet_z0-z10_2019.mbtiles, lo-res satellite photos = 939M low-res satellite_z0-z9_v3.mbtiles) will be stored in this directory:
+After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-72-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 1.74 GB osm-planet_z0-z10_2019.mbtiles, lo-res satellite photos = 932 MB satellite_z0-z9_v3.mbtiles) will be stored in this directory:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
