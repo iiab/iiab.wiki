@@ -35,17 +35,17 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 
 1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
 
-   - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized so you get a **Maps Preview**, which installs quickly (including 7 levels of zoom).
+   - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized — these will install the IIAB Maps software, including 7 levels of zoom (OSM vector maps) just to get things started.
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want, and then later the Satellite Photos most useful for your local region(s).
+2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want — and then later any Hi-Res Satellite Photos Region(s) needed by local communities.
 
    - A Map Pack provides Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
-     - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10)
+     - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10).
      - Each Map Pack also provides Lo-Res satellite photos worldwide (zoom levels 0-9).
    - **You must install at least 1 Map Pack to begin!**
-     - _Later (after your Map Pack is downloaded and installed) you can return to this page to...pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) in any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing._
+     - _Later (after your Map Pack is downloaded and installed) you can return to this page to...pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) for any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing._
 
 3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png))
 
@@ -69,12 +69,13 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
-   - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`).
+   - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
+   - Click on **Content Item List** to reorder the Content Pack and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
 
 7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
 
-   1. Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged.
-   2. Learn how to search for any city or town worldwide.
+   1. Sit down with them to explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged.
+   2. Learn together how to search for any city or town worldwide.
    3. **Drag-and-Drop Map Overlays** (any relevant GeoJSON file) onto the map in your browser.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
    4. Ask students to take photos that matter to them in their community — then _Right Click_ on the map (http://box/maps) to **add those photos and descriptions** to the map !
 
