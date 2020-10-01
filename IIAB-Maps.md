@@ -71,12 +71,12 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
    - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console (http://box.lan/admin) > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`)
 
-7. Help your local community, students and teachers to geographically:
+7. Help your local community, students and teachers put geography (http://box/maps) to work — for their environment and their lives:
 
-   - Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged
+   - Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged for them
    - Learn how to search for any city or town worldwide
    - Drag and Drop map overlays (any relevant GeoJSON file) onto the map
-   - Right Click on the map to save "map point" descriptions and photos of local points-of-interest
+   - Right Click on the map to save "map point" descriptions and photos of local points-of-interest !
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
