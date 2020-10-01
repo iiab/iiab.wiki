@@ -69,14 +69,14 @@ Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/r
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
-   - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console (http://box.lan/admin) > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`)
+   - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** > **Content Item List** (which corresponds to `/library/www/html/home/menu.json`).
 
-7. Help your local community, students and teachers put geography (http://box/maps) to work — for their environment and their lives:
+7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
 
-   - Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged for them
-   - Learn how to search for any city or town worldwide
-   - _Drag and Drop_ map overlays (any relevant GeoJSON file) onto the map.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
-   - _Right Click_ on the map to save "map point" descriptions and photos of local points-of-interest !
+   1. Explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged.
+   2. Learn how to search for any city or town worldwide.
+   3. *Drag-and-Drop Map Overlays* (any relevant GeoJSON file) onto the map in your browser.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
+   4. Ask students to take photos that matter to them in their community, then _Right Click_ on the map (http://box/maps) to *add those photos and descriptions* to the map !
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
