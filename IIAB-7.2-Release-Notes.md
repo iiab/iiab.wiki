@@ -28,7 +28,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub>
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) — allowing you to see schools, city parks, sports fields and farm details.
   - 10 levels of zoom are also included, for the entire world — allowing you to see urban, industrial and ecological patterns at a high level — observing glaciers, lakes, forests, deserts, cities and agriculture.
-  - Students can **add map overlays, photos and descriptions** for local points-of-interest.  Please see [What's New with IIAB Maps in IIAB 7.2?](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) for more details.
+  - Students can **add map overlays, photos and descriptions** for local points-of-interest.  Please see [What's New with IIAB Maps in IIAB 7.2?](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md#whats-new-with-iiab-maps-for-the-iiab-72-release) for more details.
 - Connect 5X more WiFi clients devices than Raspberry Pi OS (which limits you to 6 student WiFi devices on recent Raspberry Pis, or 10 on older Raspberry Pis).  <sub><sub>[#823](https://github.com/iiab/iiab/issues/823#issuecomment-662285202)</sub></sub>
   - IIAB 7.2 increases this to [30-32 simultaneous students' WiFi devices](https://github.com/iiab/iiab/blob/master/roles/firmware/tasks/main.yml) — in support of full classrooms.
   - Use this so your student devices and teacher/librarian smartphones don't get locked out!
