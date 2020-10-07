@@ -1,8 +1,8 @@
 # Internet-in-a-Box (IIAB) Maps
 
-[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline and avoid all the advertising.
+[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline (including satellite photos!) and avoid all the advertising.
 
-INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, please get in touch below!
+INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, please get in touch below.
 
 1) IIAB **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB, older Map Packs at [[1](http://iiab.me/maps/maplist/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)])
 
@@ -158,6 +158,8 @@ Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodrígue
 ## Software (Source Code)
 
 - https://github.com/iiab/maps
+  - e.g. [/usr/bin/iiab-install-map-region](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-install-map-region)
+  - e.g. [/usr/bin/iiab-extend-sat.py](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-extend-sat.py)
   - e.g. [/usr/bin/iiab-update-map](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-update-map)
 - https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps
 
