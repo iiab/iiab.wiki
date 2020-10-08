@@ -168,8 +168,10 @@ Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodrígue
 In reverse chronological order:
 
 - [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["How do I add zoomable maps for my region?"](http://FAQ.IIAB.IO#How_do_I_add_zoomable_maps_for_my_region.3F)
+- What's New with IIAB Maps in IIAB 7.2? https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
 - Living Docs for IIAB 7.0 Maps, June 2019: https://github.com/iiab/iiab/issues/1710
 - History And Architecture, June 2019: https://github.com/iiab/maps/blob/master/docs/README.md#history-and-architecture
+- Design Notes, May 2019: https://github.com/iiab/maps/blob/ebcb43e54979023b33720f51dc3b07c6673c7e42/docs/readme.md
 - "Make your own IIAB Map Pack" draft notes, May 2019: https://github.com/georgejhunt/maps/blob/simple/generate-regions/readme.md
 - IIAB 6.6 Guide, September 2018: https://github.com/iiab/iiab-factory/blob/master/content/vector-tiles/README.md
 - George Hunt Design Doc 2, July 2018: https://github.com/iiab/iiab-factory/blob/master/content/vector-tiles/Design-Decisions.md
