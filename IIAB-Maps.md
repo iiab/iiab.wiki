@@ -70,7 +70,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
    - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
-   - Click on **Content Item List** to reorder the Content Pack and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
+   - Click on **Content Item List** to reorder the Content Packs and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
 
 7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
 
