@@ -64,7 +64,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 5. Keep an eye on the downloading progress at the command-line there, every now and then, to make sure it's moving along.
 
    - Please be patient as this can sometimes take many hours, depending on your Internet connection etc.
-   - Very large Map Packs should be left to download overnight (and possibly beyond).
+   - Very large Map Packs might need to download overnight.
 
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
