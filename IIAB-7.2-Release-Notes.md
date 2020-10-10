@@ -56,8 +56,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - [Node-RED 1.1.3+](https://nodered.org/blog/2020/06/30/version-1-1-released) ([changelog](https://github.com/node-red/node-red/blob/master/CHANGELOG.md), [docs](https://nodered.org/docs/)) with URL _box/nodered_
 - [Gitea 1.12.5](https://github.com/iiab/iiab/tree/master/roles/gitea#gitea-readme) ([changelog](https://github.com/go-gitea/gitea/releases)) lightweight self-hosted "GitHub" version control system, to learn to code collaboratively, with URL _box/gitea_
 - [Elgg 2.3.15 LTS](https://elgg.org/) ([changelog](https://github.com/Elgg/Elgg/blob/2.3.15/CHANGELOG.md)) with URL _box/elgg_  <sub><sub>[PR #2459](https://github.com/iiab/iiab/pull/2459)</sub></sub>
-- [phpMyAdmin 5.0.2](https://www.phpmyadmin.net/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL 
- (same version as IIAB 7.1)
+- [phpMyAdmin 5.0.3](https://www.phpmyadmin.net/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL
 - [Node.js 12 LTS](https://medium.com/@nodejs/introducing-node-js-12-76c41a1b3f3f) ([changelog](https://nodejs.org/en/blog/release/)), now across all apps  <sub><sub>[PR #2489](https://github.com/iiab/iiab/pull/2489)</sub></sub>
 - usbmount 0.0.22 to automount USB sticks/drives ([containing teacher content, "instantly" displayed at http://box/usb](http://faq.iiab.io/#Can_teachers_display_their_own_content.3F))  <sub><sub>[#2491](https://github.com/iiab/iiab/issues/2491)</sub></sub>
 - [MySQL (MariaDB) security](https://mariadb.com/kb/en/securing-mariadb/) enhanced  <sub><sub>[PR #2488](https://github.com/iiab/iiab/pull/2488)</sub></sub>
