@@ -101,7 +101,7 @@ IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.
 
 Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
 
-_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
+_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
 
 ## Where are IIAB Maps stored?
 
