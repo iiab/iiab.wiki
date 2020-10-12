@@ -93,9 +93,9 @@ In the weeks/months after installing your IIAB Map Pack, you might notice that a
 
 - http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
 
-See also recent timestamped copies of our map catalog like:
+See also recent copies of our map catalog (map-catalog.son) within subdirectories like 2020-08-10 here:
 
-- https://github.com/iiab/maps/blob/master/public/2020-08-10/map-catalog.json
+- https://github.com/iiab/maps/blob/master/public/
 
 IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB) to allow you to upgrade Map Packs more automagically in future.
 
