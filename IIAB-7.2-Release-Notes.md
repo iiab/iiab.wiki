@@ -46,6 +46,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 
 ### What's Upgraded?
 
+- IIAB's ability to set up Wi-Fi for offline community learning (as well as an optional Internet connection, using the very same Wi-Fi hardware inside your IIAB) is better than ever.  Thanks especially to [Jerry Vonau](https://www.linkedin.com/in/jerry-vonau-6279055b/).  Please see the IIAB Networking [README](https://github.com/iiab/iiab/tree/master/roles/network).
 - [Nextcloud 20.0.0](https://nextcloud.com/blog/nextcloud-hub-20-debuts-dashboard-unifies-search-and-notifications-integrates-with-other-technologies/) ([changelog](https://nextcloud.com/changelog/#latest20)) with URL _box/nextcloud_
 - [Moodle 3.9.2+](https://docs.moodle.org/dev/Moodle_3.9.2_release_notes) based on [3.9 LTS](https://docs.moodle.org/dev/Moodle_3.9_release_notes), with URL _box/moodle_
 - [WordPress 5.5.1+](https://wordpress.org/support/wordpress-version/version-5-5-1/) based on [5.5](https://wordpress.org/news/2020/08/eckstine/), with URL _box/wordpress_
