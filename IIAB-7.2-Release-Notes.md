@@ -25,7 +25,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub>
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[PR iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub>
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) — allowing you to see schools, city parks, sports fields and farm details.
   - 10 levels of zoom are also included, for the entire world — allowing you to see urban, industrial and ecological patterns at a high level — observing glaciers, lakes, forests, deserts, cities and agriculture.
   - Students can **add map overlays, photos and descriptions** for local points-of-interest.
