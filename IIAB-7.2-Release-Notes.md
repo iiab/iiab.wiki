@@ -74,7 +74,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 ### What might future versions bring?
 
 - "Fieldback" Community Analytics
-  - "Friendly for villages, thorough for larger NGO's/governments"
+  - "Friendly for villages, thorough for larger NGO's/governments"  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
   - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
   - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
 - IIAB out-of-box guided discovery
@@ -82,8 +82,8 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
   - Updating & Versioning Infra for:
     1. IIAB software (effectively point releases like 7.2.1?)
     2. IIAB Apps "Registry" (might correspond to the above?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
-    3. Content Packs (peer catalogs, might relate to torrenting/mirroring below?)
-  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    3. Content Packs (peer catalogs, might relate to torrenting/mirroring below?)  <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>
   - Integrate [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) with [Admin Console](https://github.com/iiab/iiab-admin-console)  <sub><sub>[iiab/iiab-admin-console#340](https://github.com/iiab/iiab-admin-console/issues/340)</sub></sub>
   - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
   - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
