@@ -38,7 +38,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
-2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
+2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L46-L71) Lines 46-71 if necessary)_
 
    * [Ubuntu Server 20.10 (Groovy Gorilla)](http://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/) pre-releases for Raspberry Pi generally work ("Hard-Float" version or "64-bit ARM" version of the OS) but if you need Node.js prior to the OS release ETA 2020-10-22 (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) you'll need to install this manually: (running these 2 lines as root)
      * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
@@ -62,7 +62,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
      * Turn aufs (UnionFS) back on.
      * Consider building a USB stick to install everything at once onto other laptops/desktops, reading "Rebuilding the Base Image" in http://www.ubermix.org/customization.html ("5. Expert Options", then "1. Update the image on the key using this machine as a model")
 
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L24-L45) Lines 24-45 if necessary)_
+3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L46-L71) Lines 46-71 if necessary)_
 
    * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
    * [Ubuntu 19.10](http://releases.ubuntu.com/19.10/) Eoan Ermine:
