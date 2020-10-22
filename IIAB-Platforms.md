@@ -44,6 +44,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
      * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
      * echo 'nodejs_installed: Yes' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.  Both generally work.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
+   * [Debian 11 Bullseye](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64, with install tips at PR [#2582](https://github.com/iiab/iiab/pull/2582).
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](http://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
