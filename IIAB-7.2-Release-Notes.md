@@ -74,7 +74,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 ### What might future versions bring?
 
 - "Fieldback" Community Analytics
-  - (1) Friendly for village librarians, (2) Actionable for IT implementers, (3) Thorough for (m)educational researchers  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
+  - (1) Friendly for village librarians, (2) Actionable for IT implementers, (3) Thorough for meducational researchers  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
   - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
   - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
 - IIAB out-of-box guided discovery
