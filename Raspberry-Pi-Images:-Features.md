@@ -10,16 +10,16 @@
  
 #### Pros
 
-1. Runs best on low-powered hardware like the RPi Zero W.
+1. Best for low-powered hardware like the RPi Zero W.
 2. Small Size.  Allows more content to be installed on your microSD card.
-3. Does not compete for memory that might otherwise be used by a Graphical User Interface (GUI).
+3. IIAB does not compete for memory that might otherwise be used by a Graphical User Interface (GUI).
 4. Raspberry Pi OS supplies a text mode configuration utility (raspi-config) which simplifies many tasks.
 5. If used on a RPi Zero W, the lower hardware performance limits the number of clients.
 
 #### Cons
 
-1. Configuration requires more knowledge, and more text editing, to set up some of the services.
-2. No GUI.  Most computer users are familiar with the GUI supplied by Windows, Mac, or Linux operating systems.
+1. Configuration of operating system requires more knowledge, and more text editing, to set up some of the services.
+2. No Desktop.  Most computer users are familiar with the Desktop supplied by Windows, Mac, or Linux operating systems.
 3. New users will find it more difficult to explore what Raspberry Pi OS offers without a GUI and menus. 
 
 ### Raspberry Pi OS with Desktop
