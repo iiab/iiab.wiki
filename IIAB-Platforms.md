@@ -40,9 +40,11 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L46-L71) Lines 46-71 if necessary)_
 
-   * [Ubuntu Server 20.10 (Groovy Gorilla)](https://ubuntu.com/download/raspberry-pi) for Raspberry Pi.  Prior to its 2020-10-22 release, Node.js (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to install this manually: (running these 2 lines as root)
-     * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
-     * echo 'nodejs_installed: Yes' >> /etc/iiab/iiab_state.yml
+   * [Ubuntu Server 20.10 (Groovy Gorilla)](https://ubuntu.com/download/raspberry-pi) for Raspberry Pi.
+     * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: [#2585](https://github.com/iiab/iiab/issues/2585)
+     * Prior to Ubuntu 20.10's 2020-10-22 release, Node.js (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to install this manually: (running these 2 lines as root)
+       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
+       * echo 'nodejs_installed: Yes' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.  Both generally work.  See the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64, with install tips at [PR #2582](https://github.com/iiab/iiab/pull/2582) beginning 2020-10-21.
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
