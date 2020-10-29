@@ -1,4 +1,4 @@
-<!--TBA: Expected in Q4 2020.
+<!--TBA: Expected in Q1 2021.
 
 For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).-->
 
