@@ -54,7 +54,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
   4. **Separately:** get to know the `sudo ./iiab-network` command (if needed, run it in `/opt/iiab/iiab`) and also take a look at the IIAB Networking [README](https://github.com/iiab/iiab/tree/master/roles/network).
 - [Nextcloud 20.0.1+](https://nextcloud.com/blog/nextcloud-hub-20-debuts-dashboard-unifies-search-and-notifications-integrates-with-other-technologies/) ([changelog](https://nextcloud.com/changelog/#latest20)) with URL _box/nextcloud_
 - [Moodle 3.9.2+](https://docs.moodle.org/dev/Moodle_3.9.2_release_notes) based on [3.9 LTS](https://docs.moodle.org/dev/Moodle_3.9_release_notes), with URL _box/moodle_
-- [WordPress 5.5.1+](https://wordpress.org/support/wordpress-version/version-5-5-1/) based on [5.5](https://wordpress.org/news/2020/08/eckstine/), with URL _box/wordpress_
+- [WordPress 5.5.3+](https://wordpress.org/support/wordpress-version/version-5-5-3/) based on [5.5](https://wordpress.org/news/2020/08/eckstine/), with URL _box/wordpress_
 - [Kolibri 0.14.3+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Kiwix 3.1.2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
 - [Calibre-Web 0.6.9](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_  <sub><sub>[#2534](https://github.com/iiab/iiab/issues/2534)</sub></sub>
