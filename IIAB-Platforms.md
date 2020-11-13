@@ -34,7 +34,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
                    password: ACTUAL-PASSWORD
          ```
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
-       * Further details within https://github.com/iiab/iiab/issues/2379#issuecomment-630512598
+       * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
@@ -42,13 +42,13 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
    * [Ubuntu Server 20.10 (Groovy Gorilla)](https://ubuntu.com/download/raspberry-pi) (64-bit, Server or Desktop) for Raspberry Pi:
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
- [#2585](https://github.com/iiab/iiab/issues/2585)
-     * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: [#2585](https://github.com/iiab/iiab/issues/2585)
+ _[#2585](https://github.com/iiab/iiab/issues/2585)_
+     * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * Prior to Ubuntu 20.10's 2020-10-22 release, Node.js (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
        * echo 'nodejs_installed: Yes' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.
-     * Known Issue: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but web pages will then load 10X or 100X more slowly (if at all) when using firmware 7.45.18.0 (for 32 Wi-Fi client devices).  If you do not need more than 6 Wi-Fi client devices, a workaround is to instead use firmware 7.45.206: _[#823](https://github.com/iiab/iiab/issues/823#issuecomment-662285202)_
+     * Known Issue: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but web pages will then load 10X or 100X more slowly (if at all) when using firmware 7.45.18.0 for 32 Wi-Fi client devices.  If you do not need more than 6 Wi-Fi client devices, a workaround is set `wifi_hotspot_capacity_rpi_fix: False` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F), to instead use firmware 7.45.206  _[#2422 (comment)](https://github.com/iiab/iiab/issues/2422#issuecomment-723350403)_ _[#823 (comment)](https://github.com/iiab/iiab/issues/823#issuecomment-662285202)_
      * See also the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to the add line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582), beginning 2020-10-21.
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
