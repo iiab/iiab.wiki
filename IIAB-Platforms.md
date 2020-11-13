@@ -38,7 +38,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
    * [Linux Mint 20](https://linuxmint.com/rel_ulyana_cinnamon.php) appears to work well, as of 2020-09-02: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console should work too, thanks to: _[PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
 
-2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L46-L71) Lines 46-71 if necessary)_
+2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L72) Lines 46-71 if necessary)_
 
    * [Ubuntu Server 20.10 (Groovy Gorilla)](https://ubuntu.com/download/raspberry-pi) (64-bit, Server or Desktop) for Raspberry Pi:
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, the temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` [#2585](https://github.com/iiab/iiab/issues/2585)
