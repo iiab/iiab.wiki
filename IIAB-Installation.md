@@ -197,7 +197,7 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
 
 #### Raspberry Pi 3, or 3 B+ or 4
 
-We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) (Lite version, or with desktop).
+We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.org/software/operating-systems/) (Lite version, or with desktop).
 
 WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
