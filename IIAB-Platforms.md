@@ -41,21 +41,21 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
 
    * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to the add line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582), beginning 2020-10-21.
-   * [Ubuntu Server 20.10 (Groovy Gorilla)](https://ubuntu.com/download/raspberry-pi) (64-bit, Server or Desktop) for Raspberry Pi:
+   * [Ubuntu Server 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
-     * Prior to Ubuntu 20.10's 2020-10-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to be installed manually: (running these 2 lines as root)
-       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
-       * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
-   * Ubuntu 21.04 (Groovy Gorilla) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
+   * Ubuntu 21.04 (Hirsute Hippo) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
      * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
-       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
+       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x (for now) and npm 6.14.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.
      * Known Issue: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but web pages will then load 10X or 100X more slowly (if at all) when using [firmware 7.45.18.0](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) for 32 Wi-Fi client devices.  If you do not need more than 6 Wi-Fi client devices, a workaround is to set `wifi_hotspot_capacity_rpi_fix: False` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F), to instead use firmware 7.45.206  _[#2422 (comment)](https://github.com/iiab/iiab/issues/2422#issuecomment-723350403)_
      * See also the [forum](https://www.raspberrypi.org/forums/viewtopic.php?f=117&t=275370) [discussion](https://www.raspberrypi.org/forums/viewtopic.php?f=63&t=275372) and IIAB install tips evolving off: _[#2422](https://github.com/iiab/iiab/issues/2422)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
+
+3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
+
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](http://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
@@ -72,9 +72,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
      * Run IIAB's 1-line installer: http://d.iiab.io
      * Turn aufs (UnionFS) back on.
      * Consider building a USB stick to install everything at once onto other laptops/desktops, reading "Rebuilding the Base Image" in http://www.ubermix.org/customization.html ("5. Expert Options", then "1. Update the image on the key using this machine as a model")
-
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L46-L71) Lines 46-71 if necessary)_
-
    * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
    * [Ubuntu 19.10](http://releases.ubuntu.com/19.10/) Eoan Ermine:
      * [Server & Desktop editions for AMD64](http://cdimage.ubuntu.com/releases/19.10/release/), released 2019-10-17 <!--([server](http://cdimage.ubuntu.com/ubuntu-server/daily/current/) or [desktop](http://cdimage.ubuntu.com/daily-live/current/))-->
