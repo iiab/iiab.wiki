@@ -44,7 +44,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
    * [Ubuntu Server 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
-     * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
+       * See also possible issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
    * Ubuntu 21.04 (Hirsute Hippo) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
      * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x (for now) and npm 6.14.y (for now)
