@@ -45,11 +45,11 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * See possible issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
-     * Prior to Ubuntu 20.10's 2020-10-22 release, Node.js (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to be installed manually: (running these 2 lines as root)
+     * Prior to Ubuntu 20.10's 2020-10-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) needed to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * Ubuntu 21.04 (Groovy Gorilla) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
-     * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
+     * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.18.x and npm 6.14.y
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.
