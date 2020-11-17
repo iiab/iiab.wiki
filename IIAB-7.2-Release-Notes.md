@@ -84,9 +84,9 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 - IIAB out-of-box guided discovery
   - Automatic installation of "Content Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
   - Updating & Versioning Infra for:
-    1. IIAB software (effectively point releases like 7.2.1?)
-    2. IIAB Apps "Registry" (might correspond to the above?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
-    3. Content Packs (peer catalogs, might relate to torrenting/mirroring below?)  <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    1. Content Packs, Kolibri Channels, Student Portfolios? (peer catalogs, might relate to torrenting/mirroring below?)  <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
+    3. IIAB software (effectively point releases like 7.2.1?)
   - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>
   - Integrate [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) with [Admin Console](https://github.com/iiab/iiab-admin-console)  <sub><sub>[iiab/iiab-admin-console#340](https://github.com/iiab/iiab-admin-console/issues/340)</sub></sub>
   - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
