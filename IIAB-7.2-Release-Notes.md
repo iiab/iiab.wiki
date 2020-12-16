@@ -25,7 +25,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 
 ### What's New?
 
-- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[PR iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub>
+- Satellite Photos for any 100x100 km, 300x300 km, or 1000x1000 km region(s) of the world needed by your community!  <sub><sub>[PR iiab/maps#29](https://github.com/iiab/maps/pull/29)</sub></sub> <sub><sub>[iiab/iiab-admin-console#340](https://github.com/iiab/iiab-admin-console/issues/340)</sub></sub>
   - These include [14 levels of zoom](https://github.com/iiab/iiab/wiki/IIAB-Maps) — allowing you to see schools, city parks, sports fields and farm details.
   - 10 levels of zoom are also included, for the entire world — allowing you to see urban, industrial and ecological patterns at a high level — observing glaciers, lakes, forests, deserts, cities and agriculture.
   - IIAB Map Packs (for your favorite continent, based on OpenStreetMap) now download up to 100X faster.  <sub><sub>[PR iiab/maps#38](https://github.com/iiab/maps/pull/38)</sub></sub>
@@ -87,8 +87,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
     1. Content Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
     2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
     3. IIAB software (effectively point releases like 7.2.1?)
-  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>
-  - Integrate [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) with [Admin Console](https://github.com/iiab/iiab-admin-console)  <sub><sub>[iiab/iiab-admin-console#340](https://github.com/iiab/iiab-admin-console/issues/340)</sub></sub>
+  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>  
   - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
   - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
   - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
