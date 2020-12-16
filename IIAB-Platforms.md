@@ -40,7 +40,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
 
-   * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to the add line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582), beginning 2020-10-21.
+   * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582), beginning 2020-10-21.
    * [Ubuntu 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
