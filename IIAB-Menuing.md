@@ -112,4 +112,4 @@ https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/
 
 Please put the following in /etc/iiab/local_vars.yml so edits do not go into the production repository:
 
-menu_files_repo : iiab-share/js-menu-files-test/
+menu_files_repo: iiab-share/js-menu-files-test/
