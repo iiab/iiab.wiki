@@ -24,6 +24,10 @@ Bonus: if users prefer http://box.lan, http://172.18.96.1, http://box.local or [
 
 As of 2019 the source for the menuing system is part of the git repo for the Admin Console, named [iiab-admin-console](https://github.com/iiab/iiab-admin-console) and is installed when the install script for Admin Console is run. There are several sample menus that can be copied as is to /library/www/html/home if you are using the /home home page redirect selection.
 
+## Nested Menus
+
+Because a menu only requires a copy of the standard index.html and menu.json that holds a list of the menu definitions that constitute the menu you can create multiple directories in the web root that have these files. This allows you to nest menus by using an **info **type menu item to point to other menus. You could also add a home link to go back to the top menu. These submenus can be edited with the Admin Console by entering the name of the directory, loading the menu, editing, and saving it.
+
 ## Menu Item Definitions
 
 A menu item definition consists of a json and an optional html fragment file, which more or less follow the RACHEL conventions on naming modules:
