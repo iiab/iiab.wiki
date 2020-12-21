@@ -26,7 +26,7 @@ As of 2019 the source for the menuing system is part of the git repo for the Adm
 
 ## Nested Menus
 
-Because a menu only requires a copy of the standard index.html and menu.json that holds a list of the menu definitions that constitute the menu you can create multiple directories in the web root that have these files. This allows you to nest menus by using an **info **type menu item to point to other menus. You could also add a home link to go back to the top menu. These submenus can be edited with the Admin Console by entering the name of the directory, loading the menu, editing, and saving it.
+Because a menu only requires a copy of the standard index.html and menu.json that holds a list of the menu definitions that constitute the menu you can create multiple directories in the web root that have these files. This allows you to nest menus by using a menu item with type (intended_use) **info** to point to other menus. You could also add a home link to go back to the top menu. These submenus can be edited with the Admin Console by entering the name of the directory, loading the menu, editing, and saving it.
 
 See Also: [#2110](https://github.com/iiab/iiab/issues/2110)
 
