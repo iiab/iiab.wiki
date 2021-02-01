@@ -56,7 +56,8 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
   3. Run `sudo iiab-hotspot-on` then Reboot, to verify that "student" WiFi devices can once again connect to your IIAB!  _Note: "student" WiFi devices (i.e. your IIAB's WiFi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/master/vars/local_vars_medium.yml#L102-L103)._
   4. **Separately:** get to know the `sudo ./iiab-network` command (if needed, run it in `/opt/iiab/iiab`) and also take a look at the IIAB Networking [README](https://github.com/iiab/iiab/tree/master/roles/network).
 - [Nextcloud 20.0.5+](https://nextcloud.com/blog/nextcloud-hub-20-debuts-dashboard-unifies-search-and-notifications-integrates-with-other-technologies/) ([changelog](https://nextcloud.com/changelog/#latest20)), Nextcloud 21 ETA [2021-02-22](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule#nextcloud-21), with URL _box/nextcloud_
-- [Moodle 3.10+](https://docs.moodle.org/310/en/New_features) ([changelog](https://docs.moodle.org/dev/Moodle_3.10_release_notes)) with URL _box/moodle_
+- [Moodle 3.10+](https://docs.moodle.org/310/en/New_features) ([changelog](https://docs.moodle.org/dev/Moodle_3.10_release_notes)) with URL _box/moodle_ 
+ <sub><sub>[PR #2674](https://github.com/iiab/iiab/pull/2674)</sub></sub>
 - [WordPress 5.6+](https://wordpress.org/news/2020/12/simone/) ([field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_
 - [Kolibri 0.14.6+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Kiwix 3.1.2-4](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
