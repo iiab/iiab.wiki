@@ -58,7 +58,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 - [Nextcloud 20.0.7+](https://nextcloud.com/blog/nextcloud-hub-20-debuts-dashboard-unifies-search-and-notifications-integrates-with-other-technologies/) ([changelog](https://nextcloud.com/changelog/#latest20)), Nextcloud 21 ETA [2021-02-22](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule#nextcloud-21), with URL _box/nextcloud_
 - [Moodle 3.10+](https://docs.moodle.org/310/en/New_features) ([changelog](https://docs.moodle.org/dev/Moodle_3.10_release_notes)) with URL _box/moodle_ 
  <sub><sub>[PR #2674](https://github.com/iiab/iiab/pull/2674)</sub></sub>
-- [WordPress 5.6+](https://wordpress.org/news/2020/12/simone/) ([field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_
+- [WordPress 5.6.1+](https://wordpress.org/news/2020/12/simone/) ([field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_
 - [Kolibri 0.14.6+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
 - [Kiwix 3.1.2-4](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
 - [Calibre-Web 0.6.11+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_  <sub><sub>[PR #2666](https://github.com/iiab/iiab/pull/2666)</sub></sub>
