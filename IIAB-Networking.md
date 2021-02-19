@@ -124,10 +124,12 @@ OUTSIDE OF APPLIANCE MODE:
 This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  2021-02-19: Please see ongoing work at [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138) and PR [#2682](https://github.com/iiab/iiab/pull/2682).
 
 If "./iiab-install" has already completed, run the following commands to (re)configure networking:
+
 ```
 cd /opt/iiab/iiab
-./iiab-network     (or "./runrole network")
+./iiab-network    # Or "./runrole network"
 ```
+
 Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case "reserved_wifi: wlan0" just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 
 You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN-side &mdash; i.e. under the bridge (br0) &mdash; as shown by running `brctl show`.  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
