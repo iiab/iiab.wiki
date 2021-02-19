@@ -121,7 +121,7 @@ OUTSIDE OF APPLIANCE MODE:
 
     reserved_device: wlan0
 
-This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  See PR [#2682](https://github.com/iiab/iiab/pull/2682).
+This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  2021-02-19: Please see ongoing work at [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138) and PR [#2682](https://github.com/iiab/iiab/pull/2682).
 
 If "./iiab-install" has already completed, run the following commands to (re)configure networking:
 ```
