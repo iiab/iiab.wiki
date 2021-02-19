@@ -119,11 +119,13 @@ OUTSIDE OF APPLIANCE MODE:
 
 (2) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) to ask IIAB not to create a LAN-side access point on the wlan0 interface:
 
-    reserved_wifi: wlan0
+    reserved_device: wlan0
 
-If "./iiab-install" has already completed, then run the following commands to (re)configure networking:
+This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  See PR [#2682](https://github.com/iiab/iiab/pull/2682).
+
+If "./iiab-install" has already completed, run the following commands to (re)configure networking:
 ```
-cd /opt/iiab/iiab/
+cd /opt/iiab/iiab
 ./iiab-network     (or "./runrole network")
 ```
 Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case "reserved_wifi: wlan0" just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
