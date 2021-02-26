@@ -55,14 +55,16 @@ At runtime (to build up your Internet-in-a-Box server) Ansible gathers system in
 
 Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
 
-Take a look inside IIAB's script that installs the very latest Ansible, dirmngr, ~7 associated python3-* packages and virtualenv: https://github.com/iiab/iiab/blob/master/scripts/ansible
+Please read "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
+
+Take a look inside IIAB's script that installs the very latest Ansible release, dirmngr, ~7 associated python3-* packages and virtualenv: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
 For more of the nitty-gritty on those ~7 python3-* apt packages, see: https://github.com/iiab/iiab/blob/master/scripts/ansible.md
 
 Installation
 ============
 
-Before you start the installation please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage and network requirements for your platform.  Also note that downloading content might take a long time on slower Internet connections.
+Before you install IIAB, please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage and network requirements for your platform.  Also note that downloading content might take a long time on slower Internet connections.
 
 Most all implementers should use IIAB's 1-line installer at http://download.iiab.io <!--where you can click on the version number, e.g. [7.0](http://download.iiab.io/7.0/).-->
 
