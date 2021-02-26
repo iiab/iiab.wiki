@@ -57,6 +57,9 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 
 For the nitty-gritty of how IIAB installs the most recent Ansible and associated python3-* apt packages, see:  https://github.com/iiab/iiab/blob/master/scripts/ansible.md
 
+Also take a look inside IIAB's script that installs the very latest Ansible and associated packages:
+https://github.com/iiab/iiab/blob/master/scripts/ansible
+
 Installation
 ============
 
