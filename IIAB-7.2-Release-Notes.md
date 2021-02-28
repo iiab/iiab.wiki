@@ -59,7 +59,7 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
 - [Moodle 3.10+](https://docs.moodle.org/310/en/New_features) ([changelog](https://docs.moodle.org/dev/Moodle_3.10_release_notes)) with URL _box/moodle_ 
  <sub><sub>[PR #2674](https://github.com/iiab/iiab/pull/2674)</sub></sub>
 - [WordPress 5.6.2+](https://wordpress.org/news/2020/12/simone/) ([field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)), WordPress 5.7 ETA [2021-03-09](https://make.wordpress.org/core/5-7/), with URL _box/wordpress_
-- [Kolibri 0.14.6+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)) with URL _box/kolibri_
+- [Kolibri 0.14.6+](https://blog.learningequality.org/drumroll-please-kolibri-v0-14-has-taken-flight-f6cd4f7b2282) ([changelog](https://github.com/learningequality/kolibri/releases)), 0.14.7 ETA [2021-03-31](https://github.com/learningequality/kolibri/releases), with URL _box/kolibri_
 - [Kiwix 3.1.2-4](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)) with URL _box/kiwix_
 - [Calibre-Web 0.6.11+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases)) with customizable URL's _box/books, box/libros, box/livres_  <sub><sub>[PR #2666](https://github.com/iiab/iiab/pull/2666)</sub></sub>
 - [Calibre](https://calibre-ebook.com/whats-new) (4.12+ on Ubuntu and 3.39.1+ on Raspberry Pi OS/Debian) with URL _box:8080_  (same versions as IIAB 7.1)
