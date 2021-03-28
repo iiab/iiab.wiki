@@ -46,7 +46,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
      * See possible residual issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
-   * Ubuntu 21.04 (Hirsute Hippo) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
+   * [Ubuntu 21.04 (Hirsute Hippo)](https://www.omgubuntu.co.uk/2021/01/ubuntu-21-04-release-features) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
      * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.19.x (for now, 14.15.x later?) and npm 7.3.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
