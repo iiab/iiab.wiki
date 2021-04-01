@@ -43,6 +43,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 4244                              | internetarchive                          |
 | TCP      | 4369, 5222, 5223, 5280, 47893     | ejabberd OR ejabberd-xs                  |
 | UDP      | 5353                              | avahi, mDNS, bonjour                     |
+| TCP      | 8000                              | jupyterhub                                  |
 | TCP      | 8006                              | kalite-serve-fr                          |
 | TCP      | 8007                              | kalite-serve-es                          |
 | TCP      | 8008                              | kalite-serve (English & others)          |
