@@ -79,7 +79,7 @@ If necessary, you can further customize your iptables firewall by modifying [/op
 
 To see your current firewall rules, run `iptables -L -v -t nat` and/or look at file `/etc/iptables/rules.v4`
 
-April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2727](https://github.com/iiab/iiab/pull/2727) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (gateway behavior) on-or-off for student/client devices:
+April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2727](https://github.com/iiab/iiab/pull/2727) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (IIAB's gateway behavior) on-or-off for student/client devices:
 
 * /usr/bin/iiab-internet-on
 * /usr/bin/iiab-internet-off
