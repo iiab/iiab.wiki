@@ -77,7 +77,7 @@ If your IIAB is already installed, run `cd /opt/iiab/iiab` followed by either [.
 
 If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `cd /opt/iiab/iiab ; ./iiab-network` &mdash; to put your firewall changes into effect.
 
-To see your current firewall rules, run `iptables -L -v -t nat` and/or look at file `/etc/iptables/rules.v4`
+To see your current firewall rules, look at file `/etc/iptables/rules.v4` and use commands like `iptables -L` &mdash; running `iptables -L -v -t nat` and `lsmod` command can also be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized below).
 
 April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2727](https://github.com/iiab/iiab/pull/2727) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (IIAB's gateway behavior) on-or-off for student/client devices:
 
