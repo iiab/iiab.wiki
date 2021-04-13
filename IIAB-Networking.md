@@ -79,7 +79,7 @@ If necessary, you can further customize your iptables firewall by modifying [/op
 
 To see your current firewall rules, run `iptables -L -v -t nat` and/or look at file `/etc/iptables/rules.v4`
 
-April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, several improvements were introduced: [PR #2727](https://github.com/iiab/iiab/pull/2727)
+April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, several improvements were introduced as part of [PR #2727](https://github.com/iiab/iiab/pull/2727).
 
 ### DNS
 
