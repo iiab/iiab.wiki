@@ -77,7 +77,9 @@ If your IIAB is already installed, run `cd /opt/iiab/iiab` followed by either [.
 
 If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `cd /opt/iiab/iiab` followed by either [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network) or `./runrole network` &mdash; to put your firewall changes into effect.
 
-If you're heavily customizing your iptables firewall, see also these April 2021 engineering details: [PR #2727](https://github.com/iiab/iiab/pull/2727)
+To see your current firewall rules, run `iptables -L -v -t nat` and/or look at file `/etc/iptables/rules.v4`
+
+April 2021 FYI: With iptables (nf-tables) evolving, several improvements were introduced: [PR #2727](https://github.com/iiab/iiab/pull/2727)
 
 ### DNS
 
