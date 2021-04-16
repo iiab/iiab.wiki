@@ -84,7 +84,7 @@ April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://g
 * /usr/bin/iiab-internet-on
 * /usr/bin/iiab-internet-off
 
-WARNING: The change will persist (as part of the firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
+WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
 
 If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) and then run `cd /opt/iiab/iiab ; ./iiab-network`
 
