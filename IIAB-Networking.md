@@ -79,7 +79,7 @@ If necessary, you can further customize your iptables firewall by modifying [/op
 
 To see your current firewall rules, look at file `/etc/iptables/rules.v4` and use commands like `iptables -L` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized below).
 
-April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2727](https://github.com/iiab/iiab/pull/2727) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (IIAB's gateway behavior) on-or-off for student/client devices:
+April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (IIAB's gateway behavior) on-or-off for student/client devices:
 
 * /usr/bin/iiab-internet-on
 * /usr/bin/iiab-internet-off
