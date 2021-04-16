@@ -18,7 +18,7 @@ The IP address of the WAN device will normally be assigned by whatever device ma
 
 WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
 
-EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.  ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [#1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
+EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.  ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
 
 ### List of Ports / Services
 
