@@ -41,14 +41,13 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
 
    * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582), beginning 2020-10-21.
-   * [Ubuntu 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
-     * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
- _[#2585](https://github.com/iiab/iiab/issues/2585)_
-     * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
-     * See possible residual issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
-   * [Ubuntu 21.04 (Hirsute Hippo)](https://www.omgubuntu.co.uk/2021/01/ubuntu-21-04-release-features) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips are at [PR #2635](https://github.com/iiab/iiab/pull/2635), beginning 2020-11-14:
-     * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
-       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.21.x (for now, 14.16.x later?) and npm 7.5.x (for now)
+   * [Ubuntu 21.04 (Hirsute Hippo)](https://releases.ubuntu.com/21.04/) also includes [Raspberry Pi installers](https://ubuntu.com/download/raspberry-pi).  Install tips are growing off of [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744).
+     * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) had to be installed manually: (running these 2 lines as root)
+       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.21.x and npm 7.5.x
+       * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
+   * [Ubuntu 21.10 (Impish Indri)](https://wiki.ubuntu.com/Releases) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips might be found off of [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744) &mdash; if earlier lessons from from Ubuntu 21.04 prove useful?
+     * Prior to Ubuntu 21.10's 2021-10-14 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
+       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * [Raspberry Pi OS (64-bit, with desktop)](https://downloads.raspberrypi.org/raspios_arm64/images/) began as an early beta release  on 2020-05-28.  Also, a [64-bit "Lite" (headless) version](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) became available on 2020-08-24.
      * Known Issue: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but web pages will then load 10X or 100X more slowly (if at all) when using [firmware 7.45.18.0](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) for 32 Wi-Fi client devices.  If you do not need more than ~6 Wi-Fi client devices, a workaround is to set `wifi_hotspot_capacity_rpi_fix: False` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F), to instead use firmware 7.45.206 -> 7.45.229  _[#2422 (comment)](https://github.com/iiab/iiab/issues/2422#issuecomment-723350403)_
@@ -57,6 +56,11 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
 3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
 
+   * [Ubuntu 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
+     * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
+ _[#2585](https://github.com/iiab/iiab/issues/2585)_
+     * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
+     * See possible residual issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](http://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
