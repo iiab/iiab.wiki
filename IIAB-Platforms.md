@@ -42,9 +42,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
 
    * [Debian 11 (Bullseye) daily builds](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64: (1) Prior to the OS's final release, you need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582) beginning 2020-10-21, and [#2749](https://github.com/iiab/iiab/issues/2749) starting 2021-04-23.
    * [Ubuntu 21.04 (Hirsute Hippo)](https://releases.ubuntu.com/21.04/) also includes [Raspberry Pi installers](https://ubuntu.com/download/raspberry-pi).  Install tips are growing off of [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744).
-     * Prior to Ubuntu 21.04's 2021-04-22 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) had to be installed manually: (running these 2 lines as root)
-       * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.21.x and npm 7.5.x
-       * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * [Ubuntu 21.10 (Impish Indri)](https://wiki.ubuntu.com/Releases) pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Install tips might be found off of [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744) &mdash; if earlier lessons from from Ubuntu 21.04 prove useful?
      * Prior to Ubuntu 21.10's 2021-10-14 release, Node.js and npm (e.g. for Asterisk/FreePBX, Node-RED or Sugarizer) need to be installed manually: (running these 2 lines as root)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
