@@ -92,13 +92,13 @@ Theoretically [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) should ru
 
 In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
 
-#### Raspberry Pi 3, 3 B+ or 4
+#### Raspberry Pi 3, 3 B+, 4 or 400
 
 2GB RAM (or higher) is preferred, but 1 GB RAM (or even 512 MB RAM) can still work on a Raspberry Pi if you carefully build your IIAB without too many apps/services, right-sized for a small community's needs.
 
 Typically a microSD card of 32, 64, 128 or 256 GB will be used, though SSD's have been tested experimentally.  Also the Raspberry Pi's 4 USB ports can allow for Ethernet dongles, external Wi-Fi, and possibly additional storage.
 
-(And after building your Internet-in-a-Box microSD inside a Raspberry Pi 3, 3 B+ or 4, also consider testing it within the amazing/tiny 512MB Raspberry Pi Zero W, available for [as little as $3.14 at Micro Center](http://www.microcenter.com/product/486575/zero_w) stores in the USA.)
+(And after building your Internet-in-a-Box microSD in a Raspberry Pi 3, 3 B+, 4 or 400, also consider testing it within the amazing/tiny 512MB Raspberry Pi Zero W, available for [as little as $3.14 at Micro Center](http://www.microcenter.com/product/486575/zero_w) stores in the USA.)
 
 #### Intel NUC and Gigabyte BRIX
 
