@@ -75,7 +75,7 @@ _For more info, see [IIAB Installation](https://github.com/iiab/iiab/wiki/IIAB-I
 Setting up a development environment
 ====================================
 
-(This section uses an experimental development environment for Internet-in-a-Box.  It is being developed in the [iiab-dev-mode repository](https://github.com/arky/iiab-dev-mode).)
+(This section uses an experimental development environment for Internet-in-a-Box.  It was formerly being developed in the [iiab-dev-mode repository](https://github.com/arky/iiab-dev-mode).)
 
 This section provide a quick setup of Internet-in-a-Box (IIAB) development environment using [Vagrant](https://www.vagrantup.com/).  You will need a computer with [virtualization enabled](https://www.virtualbox.org/manual/UserManual.html) and git, Vagrant (2.0 or later) and [VirtualBox](https://www.virtualbox.org/) installed.
 
