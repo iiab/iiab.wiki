@@ -1,4 +1,4 @@
-_To contribute to less-technical efforts, please see "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" at http://FAQ.IIAB.IO_
+**_Please see "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider writing us directly, Thanks!_**
 
 Getting started
 ===============
