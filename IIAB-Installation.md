@@ -195,13 +195,13 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
 
 <!--Naturally, while the ["Do Everything from Scratch"](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch) steps (above) are generic and apply to any platform, short cuts apply only to specific platforms (below, when pre-built images exist).-->
 
-#### Raspberry Pi 3, or 3 B+ or 4
+#### Raspberry Pi 3, 3 B+, 4 or 400
 
 We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.org/software/operating-systems/) (Lite version, or with desktop).
 
 WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
-As of May 2020, IIAB can also be installed on Ubuntu 20.04 LTS on Raspberry Pi.
+As of May 2021, IIAB can also be (experimentally) installed on Ubuntu 21.04 on Raspberry Pi.
 
 Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from http://download.iiab.io
 
@@ -231,7 +231,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of late September 2020, [Ansible 2.9.6+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
+  _As of late May 2021, [ansible-core 2.11.1+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
