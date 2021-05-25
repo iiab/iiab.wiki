@@ -112,7 +112,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
    cd /opt/iiab/iiab/scripts/
    ./ansible
-   # Installs latest Ansible from PPA
+   # Installs latest Ansible, Ansible Collections, and Python 3 / venv apt packages
 
    cd /opt/iiab/iiab/
    ./iiab-install
@@ -130,7 +130,7 @@ STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-
    curl d.iiab.io/install.txt | sudo bash
 ```
 
-_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10 (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
+_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
