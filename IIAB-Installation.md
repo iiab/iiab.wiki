@@ -24,7 +24,7 @@
 
 ## Overview
 
-Our 1-line installer at http://download.iiab.io is all you need to get started!
+### Our 1-line installer at http://download.iiab.io is all you need to get started!
 
 Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
