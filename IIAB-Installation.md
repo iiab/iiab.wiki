@@ -112,7 +112,8 @@ Here is the complete list of the steps required.  Some may already be done.
 
    cd /opt/iiab/iiab/scripts/
    ./ansible
-   # Installs latest Ansible, Ansible Collections, and Python 3 / venv apt packages
+   # Installs latest Ansible, Ansible Collections, and Python 3 / venv apt
+   # packages: https://github.com/iiab/iiab/blob/master/scripts/ansible.md
 
    cd /opt/iiab/iiab/
    ./iiab-install
