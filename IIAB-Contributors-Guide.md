@@ -5,7 +5,7 @@ Getting started
 
 [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also on CentOS, Fedora, Ubermix and DietPi if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
 
-You can install Internet-in-a-Box on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+ or 4.  Example PC's include Intel NUC and Gigabyte BRIX.  Partial support is also available on OLPC laptops like the XO-1.5, XO-1.75 and XO-4.  A VirtualBox VM can also be used for testing purposes.  Using Docker containers however is not recommended as our [Ansible](https://www.ansible.com/) provisioning system requires low-level access to the operating system.
+You can install Internet-in-a-Box on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Example PCs include Intel NUC and Gigabyte BRIX.  A VirtualBox VM can also be used for testing purposes.  Partial support is also available on OLPC laptops like the XO-1.5, XO-1.75 and XO-4.  Using Docker containers however is not recommended as our [Ansible](https://www.ansible.com/) provisioning system requires low-level access to the operating system.
 
 Finally, running Internet-in-a-Box on the Raspberry Pi Zero W is also possible, if you transfer a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+ or 4.
 
