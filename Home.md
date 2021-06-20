@@ -1,6 +1,6 @@
 ## Welcome to the Internet-in-a-Box (IIAB) Tech Docs Wiki!
 
-To install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) use http://download.iiab.io — or the older manual approach at [IIAB Installation](https://github.com/iiab/iiab/wiki/IIAB-Installation).  See also the [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
+To install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) use http://download.iiab.io — or the older [manual approach](https://github.com/iiab/iiab/wiki/IIAB-Installation).  See also the [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
 
 An IIAB can be built using an old laptop or PC, but more commonly is built using a "$35" [Raspberry Pi](https://www.raspberrypi.org/) computer:
 
