@@ -151,15 +151,19 @@ You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Inte
 * ports_externally_visible: 3 &nbsp; &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
 * iiab_gateway_enabled: False &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
 
-If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, please consider one of these options:
+If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, consider one of these options — _each of which can take many minutes to complete:_
 
-(a) "cd /opt/iiab/iiab" followed by "sudo ./runrole <SOME ROLE>"
+(a) Use Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button.  Then monitor the progress in Utilities menu -> Display Job Status.  The idea is to run [Stage 0, then Stages 4-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml), rather than all stages.
 
-(b) "cd /opt/iiab/iiab" followed by "sudo ./iiab-configure"
+(b) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-configure' to run [Stage 0, followed by Stages 4-9](https://github.com/iiab/iiab/blob/master/iiab-from-cmdline.yml), WITHOUT running the 'network' role.
 
-(c) The more essential [1+6 "post-install" roles](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) of Ansible's 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (can be 20 min on RPi3) in Utilities menu -> Display Job Status.  This is similar to "./iiab-install --debug".
+(c) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-install --reinstall' to force running [all Stages 0-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-stages.yml). DANGER: You may first want to delete /opt/iiab/iiab/iiab_state.yml (to apply more force, At Your Own Risk!)
 
-(d) In the past, the general rule was run "cd /opt/iiab/iiab" followed by "./iiab-install --reinstall" (formerly "./runansible") &mdash; which can sometimes take one or more hours.
+(d) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-install --debug' to run Stage 0, followed by Stages 3-9, and then the 'network' role.
+
+(e) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-network' to run the 'network' role.
+
+(f) Run 'cd /opt/iiab/iiab' followed by 'sudo ./runrole <ROLE NAME>' (formerly ./runtags) to run a single IIAB Stage or Ansible role.  _Try './runrole' (without parameters) to see its options._
 
 Read more about `local_vars.yml` within [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and our [Frequently Asked Questions](http://FAQ.IIAB.IO) under ["What is local_vars.yml and how do I customize it?"](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
 
