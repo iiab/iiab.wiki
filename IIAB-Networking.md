@@ -151,9 +151,15 @@ You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Inte
 * ports_externally_visible: 3 &nbsp; &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
 * iiab_gateway_enabled: False &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
 
-If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F), remember the general rule is to then run "cd /opt/iiab/iiab" followed by "./iiab-install --reinstall" (formerly "./runansible") &mdash; which can take one or more hours on Raspberry Pi 3 &mdash; if IIAB's (Ansible-based) install process wasn't yet run.
+If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, please consider one of these options:
 
-Or, the essential [1+6 "post-install" roles](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) of Ansible's 9 overall roles can be run **far faster** from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (~20 min on RPi3) in Utilities menu -> Display Job Status.  This is very similar to "./iiab-install --debug".
+(a) "cd /opt/iiab/iiab" followed by "sudo ./runrole <SOME ROLE>"
+
+(b) "cd /opt/iiab/iiab" followed by "sudo ./iiab-configure"
+
+(c) The more essential [1+6 "post-install" roles](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) of Ansible's 9 overall roles can be run from Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button. Then monitor the progress (can be 20 min on RPi3) in Utilities menu -> Display Job Status.  This is similar to "./iiab-install --debug".
+
+(d) In the past, the general rule was run "cd /opt/iiab/iiab" followed by "./iiab-install --reinstall" (formerly "./runansible") &mdash; which can sometimes take one or more hours.
 
 Read more about `local_vars.yml` within [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and our [Frequently Asked Questions](http://FAQ.IIAB.IO) under ["What is local_vars.yml and how do I customize it?"](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
 
