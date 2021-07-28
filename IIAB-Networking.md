@@ -153,17 +153,17 @@ You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Inte
 
 If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, consider one of these options — _each of which can take many minutes to complete:_
 
-(a) Use Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button.  Then monitor the progress in Utilities menu -> Display Job Status.  The idea is to run [Stage 0, then Stages 4-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml), rather than all stages.
+(a) Use Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button.  Then monitor the progress in Utilities menu -> Display Job Status.  The idea is to run [Stage 0, then Stages 4-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) — rather than running all stages.
 
-(b) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-configure' to run [Stage 0, followed by Stages 4-9](https://github.com/iiab/iiab/blob/master/iiab-from-cmdline.yml), WITHOUT running the 'network' role.
+(b) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-configure' to run [Stage 0, followed by Stages 4-9](https://github.com/iiab/iiab/blob/master/iiab-from-cmdline.yml) — WITHOUT running the 'network' role.
 
 (c) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-install --reinstall' to force running [all Stages 0-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-stages.yml). DANGER: You may first want to delete /opt/iiab/iiab/iiab_state.yml (to apply more force, At Your Own Risk!)
 
 (d) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-install --debug' to run Stage 0, followed by Stages 3-9, and then the 'network' role.
 
-(e) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-network' to run the 'network' role.
+(e) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-network' to run the 'network' role alone.
 
-(f) Run 'cd /opt/iiab/iiab' followed by 'sudo ./runrole <ROLE NAME>' (formerly ./runtags) to run a single IIAB Stage or Ansible role.  _Try './runrole' (without parameters) to see its options._
+(f) Run 'cd /opt/iiab/iiab' followed by 'sudo ./runrole [ROLE NAME]' (formerly ./runtags) to run a single IIAB Stage or Ansible role.  _Try 'sudo ./runrole' (without parameters) to see its options._
 
 Read more about `local_vars.yml` within [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and our [Frequently Asked Questions](http://FAQ.IIAB.IO) under ["What is local_vars.yml and how do I customize it?"](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
 
