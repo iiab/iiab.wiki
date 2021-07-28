@@ -151,7 +151,7 @@ You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Inte
 * ports_externally_visible: 3 &nbsp; &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
 * iiab_gateway_enabled: False &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
 
-If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, there are risks.  Consider one of these options — _each of which can take many minutes to complete:_
+**If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) after IIAB is installed, there are risks.  Consider one of these options — each of which can take many minutes to complete:**
 
 (a) Use Admin Console ([http://box/admin](http://box/admin)) -> Configure menu -> Install Configured Options button.  Then monitor the progress in Utilities menu -> Display Job Status.  The idea is to run [Stage 0, then Stages 4-9, and then the 'network' role](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) — rather than running all stages.
 
@@ -161,7 +161,7 @@ If making changes to [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local
 
 (d) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-install --debug' to run Stage 0, followed by Stages 3-9, and then the 'network' role.
 
-(e) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-network' to run the 'network' role alone.
+(e) Run 'cd /opt/iiab/iiab' followed by 'sudo ./iiab-network' to run the ['network'](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role alone.
 
 (f) Run 'cd /opt/iiab/iiab' followed by 'sudo ./runrole [ROLE NAME]' (formerly ./runtags) to run a single IIAB Stage or Ansible role.  _Try 'sudo ./runrole' (without parameters) to see its options._
 
