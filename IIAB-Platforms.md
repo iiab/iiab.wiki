@@ -56,7 +56,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers
 
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L76) Lines 47-76 if necessary)_
+3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L47-L78) Lines 47-78 if necessary)_
 
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
    * [Ubuntu 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
