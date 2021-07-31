@@ -4,7 +4,7 @@ For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_
 
-[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) version 7.2 will build upon [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes), and is expected July 2021 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/7), [Wiki](http://wiki.laptop.org/go/IIAB/7.2)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
+[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) version 7.2 will build upon [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes), and is expected August 2021 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/7), [Wiki](http://wiki.laptop.org/go/IIAB/7.2)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
 
 See our Frequently Asked Questions ([FAQ.IIAB.IO](http://wiki.laptop.org/go/IIAB/FAQ)) and consider installing a pre-release today:
 
