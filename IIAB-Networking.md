@@ -27,21 +27,21 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 |Protocol  | Port                              |Service                                         |
 |:--------:|:---------------------------------:|------------------------------------------------|
 | TCP      | 22                                | sshd                                           |
-| TCP      | 80                                | [main web server: nginx](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md) (was apache2)     |
+| TCP      | 80                                | [nginx (was apache2)](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md)                            |
 | TCP      | 83, 5060, 5160, 5161, 10000-20000 | pbx (Asterisk & FreePBX)                       |
 | UDP      | 137, 138                          | samba                                          |
 | TCP      | 139, 445                          | samba                                          |
 | TCP      | 631                               | cups (printing)                                |
-| TCP      | 873                               | xinetd (xs-rsync, for legacy XOs) [DEPRECATED] |
+| TCP      | 873                               | xinetd (xs-rsync, for legacy XOs) [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/0-DEPRECATED-ROLES/idmgr) |
 | UDP      | 1194                              | openvpn outgoing and not in iptables           |
 | TCP      | 1705                              | openvpn outgoing handle announcements          |        
 | TCP      | 1880                              | nodered                                        |
 | TCP      | 1883                              | mosquitto                                      |
 | TCP      | 3000                              | kiwix-serve                                    |
-| TCP      | 3128                              | squid / dansguardian [DEPRECATED]              |
+| TCP      | 3128                              | squid / dansguardian [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/network/tasks/dansguardian.yml.unused)              |
 | TCP      | 3130                              | squid                                          |
 | TCP      | 4244                              | internetarchive                                |
-| TCP      | 4369, 5222, 5223, 5280, 47893     | ejabberd OR ejabberd-xs [DEPRECATED]           |
+| TCP      | 4369, 5222, 5223, 5280, 47893     | ejabberd OR ejabberd-xs [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/0-DEPRECATED-ROLES/ejabberd)           |
 | UDP      | 5353                              | avahi, mDNS, bonjour                           |
 | TCP      | 8000                              | jupyterhub                                     |
 | TCP      | 8006                              | kalite-serve-fr                                |
@@ -50,10 +50,10 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 8009                              | kolibri                                        |
 | TCP      | 8010                              | calibre-serve (if avoiding idmgr/8080)         |
 | TCP      | 8080                              | calibre-serve OR idmgr (for legacy XOs)        |
-| TCP      | 1935, 8081                        | cham video streaming server (nginx,rtmp) [[PROPOSED](https://github.com/iiab/iiab/pull/1743)] |
+| TCP      | 1935, 8081                        | cham video streaming server (nginx,rtmp) [[PROPOSED]](https://github.com/iiab/iiab/pull/1743) |
 | TCP      | 8083                              | calibre-web                                    |
 | TCP      | 8089                              | sugarizer                                      |
-| TCP      | 8090                              | apache2 [(NGINX proxying to legacy svcs)](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md) [DEPRECATED] |
+| TCP      | 8090                              | apache2 (NGINX proxying to legacy svcs) [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md) |
 | TCP      | 9090                              | captiveportal                                  |
 | TCP      | 9091, 51413                       | transmission (BitTorrent downloader)           |
 | TCP      | 10000-10100, 10080 (main), 10443  | azuracast                                      |
