@@ -38,8 +38,8 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 1880                              | nodered                                        |
 | TCP      | 1883                              | mosquitto                                      |
 | TCP      | 3000                              | kiwix-serve                                    |
-| TCP      | 3128                              | squid / dansguardian [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/network/tasks/dansguardian.yml.unused)              |
-| TCP      | 3130                              | squid                                          |
+| TCP      | 3128, 3129                        | squid                                          |
+| TCP      | 3130                              | squid / dansguardian [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/network/tasks/dansguardian.yml.unused)              |
 | TCP      | 4244                              | internetarchive                                |
 | TCP      | 4369, 5222, 5223, 5280, 47893     | ejabberd OR ejabberd-xs [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/0-DEPRECATED-ROLES/ejabberd)           |
 | UDP      | 5353                              | avahi, mDNS, bonjour                           |
