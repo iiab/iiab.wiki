@@ -4,7 +4,7 @@
 
 Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning) below.
 
-Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://download.iiab.io) will add the packages you need.
+Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://download.iiab.io) will add the packages you need.
 
 1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["What OS should I use?"](http://FAQ.IIAB.IO#What_OS_should_I_use.3F))_
 
@@ -68,7 +68,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](http://dow
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
      * See possible residual issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
-   * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](http://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
+   * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](https://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
    * [Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog) based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
      * Read the "Customization Overview" section here: http://ubermix.org/customization.html. This is important information to understand.
