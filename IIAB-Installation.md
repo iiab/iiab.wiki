@@ -24,7 +24,7 @@
 
 ## Overview
 
-### Our 1-line installer at http://download.iiab.io is all you need to get started!
+### Our 1-line installer at [download.iiab.io](http://download.iiab.io) is all you need to get started!
 
 Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
@@ -47,7 +47,7 @@ This is for people who already know how to do everything in these instructions a
 
 There are basically three ways to install IIAB software:
 
-   1. **_Strongly Recommended in 2021: use our new [1-line installer script](http://download.iiab.io/) which does essentially everything!_**
+   1. **_Strongly Recommended in 2021: use our new [1-line installer script](https://download.iiab.io/) which does essentially everything!_**
    2. Do everything from scratch, manually, following the instructions below.
    3. Take a short cut if you have access to an "image" files from someone else who did everything from scratch, or at least some of the steps.  Here are some [older suggestions](http://tinyurl.com/iiabimages) on how to create short cut image files, towards helping others.
 
@@ -125,7 +125,7 @@ Here is the complete list of the steps required.  Some may already be done.
    # Installs Dynamic Menuing for /library/www/html/home/index.html
 ```
 
-STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](http://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](http://wiki.laptop.org/go/IIAB/local_vars_min.yml), [~12 server apps](http://wiki.laptop.org/go/IIAB/local_vars.yml), or [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml))
+STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](http://wiki.laptop.org/go/IIAB/local_vars_min.yml), [~12 server apps](http://wiki.laptop.org/go/IIAB/local_vars.yml), or [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml))
 
 ```
    curl d.iiab.io/install.txt | sudo bash
@@ -142,7 +142,7 @@ Finally, please browse our [install script](https://github.com/iiab/iiab-factory
 Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
 
 ```
-   http://download.iiab.io/6.2/x86/centos-load.txt
+   https://download.iiab.io/6.2/x86/centos-load.txt
    https://github.com/iiab/iiab-factory/blob/master/curl-me
 ```
 
@@ -204,7 +204,7 @@ WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
 As of May 2021, IIAB can also be (experimentally) installed on Ubuntu 21.04 on Raspberry Pi.
 
-Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from http://download.iiab.io
+Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
 
 #### Mini PC's like Intel NUC and Gigabyte BRIX
 
@@ -313,7 +313,7 @@ _If you're new to the Admin Console, please read "What are the default passwords
 
 ## Add Content
 
-**Please see "[How do I customize my Internet-in-a-Box home page?](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](http://d.iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
+**Please see "[How do I customize my Internet-in-a-Box home page?](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://d.iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
 
 Since IIAB/XSCE 6.0, many kinds of content can be downloaded and installed through your IIAB server's Admin Console (http://box.lan/admin).
 
@@ -369,7 +369,7 @@ To download the Khan Academy videos of your choosing, in various languages, use 
 
 Username/password is Admin/changeme [upon installation](http://FAQ.IIAB.IO#What_are_the_default_passwords.3F).
 
-KA Lite's English exercises and subtitles (about 1 GB) MUST be downloaded and installed, even if you are not using English videos, starting with KA Lite 0.17.0 early in 2017.  Thankfully IIAB's [1-line install script](http://download.iiab.io/) installs this essential piece for you.
+KA Lite's English exercises and subtitles (about 1 GB) MUST be downloaded and installed, even if you are not using English videos, starting with KA Lite 0.17.0 early in 2017.  Thankfully IIAB's [1-line install script](https://download.iiab.io/) installs this essential piece for you.
 
 _See also ["KA Lite Administration: What tips & tricks exist?"](http://FAQ.IIAB.IO#KA_Lite_Administration:_What_tips_.26_tricks_exist.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)._
 
@@ -398,9 +398,9 @@ Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offl
 
 NEW WAY 2018: Please read "How do I add zoomable maps for my region?" at http://FAQ.IIAB.IO to install compact vector-based maps that include the full detail for your region.
 
-NEW WAY 2017 / SIMPLE ALTERNATIVE: Consider downloading the 10-layer http://oer2go.org/viewmod/en-worldmap-10 (10.7GB) to /library/www/html/modules in a pinch, if you're running our of time, as the download is all you need to make basic maps happen.  The Catch: this download can take hours, as it includes a huge number of small files.
+OLD WAY 2017 / SIMPLE ALTERNATIVE: Consider downloading the 10-layer http://oer2go.org/viewmod/en-worldmap-10 (10.7GB) to /library/www/html/modules in a pinch, if you're running our of time, as the download is all you need to make basic maps happen.  The Catch: this download can take hours, as it includes a huge number of small files.
 
-OLD WAY: 16 levels of zoom are possible, from level 0 to 15 using the bitmap (raster) tiles generating by IIAB starting in 2013.  This is about 110GB total, so you may need to [obtain a physical drive](http://FAQ.IIAB.IO#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) by working with volunteers at [unleashkids.org](http://unleashkids.org) e.g. if the levels posted to [download.iiab.io/content](http://download.iiab.io/content) are insufficient for your needs.
+OLD WAY: 16 levels of zoom are possible, from level 0 to 15 using the bitmap (raster) tiles generating by IIAB starting in 2013.  This is about 110GB total, so you may need to [obtain a physical drive](http://FAQ.IIAB.IO#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) by working with volunteers at [unleashkids.org](https://unleashkids.org) e.g. if the levels posted to [download.iiab.io/content](https://download.iiab.io/content) are insufficient for your needs.
 
 Either way, the following directories and their contents are needed:
 
@@ -411,7 +411,7 @@ Implementers can reduce OSM's storage needs by eliminating high-zoom levels with
 
 Example 1: newer install images typically include layers 0 to 8 (140MB) fully working out-of-the-box, even prior to your customizing your own Internet-in-a-Box server.
 
-Example 2: osm12.tar.gz from [download.iiab.io/content](http://download.iiab.io/content) includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
+Example 2: osm12.tar.gz from [download.iiab.io/content](https://download.iiab.io/content) includes layers 0 to 12 (8.2GB) showing many towns/rivers/parks worldwide, not just cities/countries/seas.
 
 As you can see, each increasing zoom level generally requires exponentially ever larger amounts of storage!
 
