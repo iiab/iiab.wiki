@@ -19,7 +19,7 @@ Please [join us in making this major release happen!](https://internet-in-a-box.
 
 Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and the very best of the World’s Free Knowledge (Wikipedia, Khan Academy, OpenStreetMap, E-Books, etc) to those who are burning for learning — but just happen to be offline.
 
-Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
+Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local gems too — tailored to the needs of your school, your library, your clinic, your prison, your region and/or your very own family!
 
 **_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?_**
 
