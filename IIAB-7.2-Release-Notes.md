@@ -91,9 +91,9 @@ Use <b>drag-and-drop</b> to craft your very own "learning hotspot" with local ge
   - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
   - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
 - IIAB out-of-box guided discovery
-  - Automatic installation of "Content Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
+  - Automatic installation of "Learning Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
   - Updating & Versioning Infra for:
-    1. Content Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    1. Learning Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
     2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
     3. IIAB software (effectively point releases like 7.2.1?)
   - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>  
