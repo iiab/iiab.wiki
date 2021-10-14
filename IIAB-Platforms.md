@@ -41,7 +41,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L54-L85) Lines 54-85 if necessary)_
 
-   * [Ubuntu 21.10 (Impish Indri)](https://www.omgubuntu.co.uk/2021/07/ubuntu-21-10-release-features) ([download](https://releases.ubuntu.com/21.10/)).  Install tips are at [#2818](https://github.com/iiab/iiab/issues/2818).  _If you're installing this OS on Raspberry Pi, see Section 1. above!_
+   * [Ubuntu 21.10 (Impish Indri)](https://www.omgubuntu.co.uk/2021/07/ubuntu-21-10-release-features) ([download](https://releases.ubuntu.com/21.10/)).  Install tips are at [#2818](https://github.com/iiab/iiab/issues/2818).  _If you're installing this OS on Raspberry Pi, see also Section 1. further above!_
      * As of 2021-10-14, you still need to manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer &mdash; until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now) and npm 7.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
