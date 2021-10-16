@@ -41,7 +41,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L54-L85) Lines 54-85 if necessary)_
 
-   * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) release 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Install tips are at [#2818](https://github.com/iiab/iiab/issues/2818).
+   * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Install tips are at [#2818](https://github.com/iiab/iiab/issues/2818).
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
    * [Ubuntu 22.04 (JJ)](https://wiki.ubuntu.com/Releases#Future) <!--https://releases.ubuntu.com/22.04/--> pre-release daily builds ([Server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [Desktop](https://cdimage.ubuntu.com/daily-live/current/)).  Prior to Ubuntu 22.04's [2022-04-21](https://wiki.ubuntu.com/Releases#Future) official release:
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer &mdash; until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS)
