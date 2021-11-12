@@ -129,8 +129,7 @@ Please also review "What is Ansible and what version should I use?" at http://FA
 Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
 
-Reporting Bugs
-==============
+## Reporting Bugs
 
 You can file bug reports on [GitHub](https://github.com/):
 
@@ -141,8 +140,7 @@ You can file bug reports on [GitHub](https://github.com/):
 
 Please consider providing a descriptive title, your operating system information, error messages and steps to reproduce the issue.
 
-Get in touch
-============
+## Get in touch
 
 * Join our [technology](http://lists.laptop.org/listinfo/server-devel) and [learning/design](https://groups.google.com/group/unleashkids) mailing lists
 * Join our [weekly calls](http://minutes.iiab.io) which are typically held 10AM to Noon NYC Time, most every Thursday<!--* Join us on IRC live chat: [#schoolserver](https://webchat.freenode.net/?channels=#schoolserver) on [freenode]( https://www.freenode.net/)--><!--* Post an idea or question to our [community forums](http://iiab.io/)-->
