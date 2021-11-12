@@ -65,8 +65,7 @@ This section provide a quick setup of Internet-in-a-Box (IIAB) development envir
 
 8. Once you are done, you can stop your vagrant machine with `vagrant halt` or remove it completely with `vagrant destroy`.
 
-Debugging
-=========
+## Debugging
 
 Here are few strategies for debugging problems during the Internet-in-a-Box installation.
 
@@ -81,21 +80,6 @@ Here are few strategies for debugging problems during the Internet-in-a-Box inst
 * Talk to us or report a bug using the information below.
 
  Please refer to [Ansible playbook documentation](http://docs.ansible.com/ansible/latest/playbooks.html) for more information.
-
-Testing your code with Travis CI
-================================
-
-To maintain the quality of the Internet-in-a-Box (IIAB) code, we use the [Travis Continuous Integration (CI)](https://travis-ci.com) build infrastructure.  Travis CI uses the Ansible syntax checker to ensure that the code has valid syntax and proper formatting.
-
-Every pull request is automatically tested by Travis CI.  The results of these tests are added to the pull request.  This aids Internet-in-a-Box (IIAB) developers in reviewing the quality of the code in a pull request. You can see information about every Travis CI build pipeline for the IIAB main repository on [this page](https://travis-ci.com/iiab/iiab).
-
-To test your forked repository of Internet-in-a-Box (IIAB) code.  You have to enable automatic build tests in your [Travis-CI.com](https://travis-ci.com) profile page.
-
-* Login to [Travis-CI.com](https://travis-ci.com) using your GitHub account.
-* Go to your Travis CI profile page and enable the repository you want to build.
-* The builds will start whenever a new commit is pushed to your repository.
-
-Please refer to [Travis CI documentation](https://docs.travis-ci.com/user/getting-started/) for more information.
 
 ### Ansible
 
