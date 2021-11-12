@@ -65,22 +65,6 @@ This section provide a quick setup of Internet-in-a-Box (IIAB) development envir
 
 8. Once you are done, you can stop your vagrant machine with `vagrant halt` or remove it completely with `vagrant destroy`.
 
-## Debugging
-
-Here are few strategies for debugging problems during the Internet-in-a-Box installation.
-
-* When a installation task fails, Ansible halts printing out a descriptive error message to the screen.  This error information is also written to `iiab-install.log` file within `/opt/iiab/iiab`.  (Look through logs to check if any preceding line contains the error).
-* When an installation succeeds, the last lines printed on the screen will look like the following (failed=0):
-```
-   PLAY RECAP *********************************************************************
-   127.0.0.1                  : ok=405  changed=125  unreachable=0    failed=0
-```
-* Search through the Ansible playbooks using `egrep -rn <string from the failing step> /opt/iiab/iiab/roles` to find the failed task.
-* You can add additional [debug print statements](http://docs.ansible.com/ansible/latest/debug_module.html) to Ansible playbooks for debugging the problem.
-* Talk to us or report a bug using the information below.
-
- Please refer to [Ansible playbook documentation](http://docs.ansible.com/ansible/latest/playbooks.html) for more information.
-
 ### Ansible
 
 Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) as human-readable instruction files in [YAML](http://www.yaml.org/start.html) format.  Playbooks are divided into hosts, roles and tasks.
@@ -128,6 +112,21 @@ Please also review "What is Ansible and what version should I use?" at http://FA
 
 Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
+## Debugging
+
+Here are few strategies for debugging problems during the Internet-in-a-Box installation.
+
+* When a installation task fails, Ansible halts printing out a descriptive error message to the screen.  This error information is also written to `iiab-install.log` file within `/opt/iiab/iiab`.  (Look through logs to check if any preceding line contains the error).
+* When an installation succeeds, the last lines printed on the screen will look like the following (failed=0):
+```
+   PLAY RECAP *********************************************************************
+   127.0.0.1                  : ok=405  changed=125  unreachable=0    failed=0
+```
+* Search through the Ansible playbooks using `egrep -rn <string from the failing step> /opt/iiab/iiab/roles` to find the failed task.
+* You can add additional [debug print statements](http://docs.ansible.com/ansible/latest/debug_module.html) to Ansible playbooks for debugging the problem.
+* Talk to us or report a bug using the information below.
+
+ Please refer to [Ansible playbook documentation](http://docs.ansible.com/ansible/latest/playbooks.html) for more information.
 
 ## Reporting Bugs
 
