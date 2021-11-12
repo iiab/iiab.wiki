@@ -57,9 +57,7 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 
 Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
 
-Take a look inside IIAB's script that installs the very latest Ansible release: <strike>dirmngr if necessary, ~7 associated python3-* packages and virtualenv:</strike> https://github.com/iiab/iiab/blob/master/scripts/ansible
-
-<strike>For more of the nitty-gritty on those ~7 python3-* apt packages, see: https://github.com/iiab/iiab/blob/master/scripts/ansible.md</strike>
+Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
 Installation
 ============
