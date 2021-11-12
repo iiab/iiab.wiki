@@ -29,7 +29,6 @@ This section provide a quick setup of Internet-in-a-Box (IIAB) development envir
 ## Requirements
 
  * git
- * [Vagrant (2.0 or later)](https://www.vagrantup.com/)
  * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
  * Editor ([Atom](https://www.atom.io), Emacs, vi, etc)
 
