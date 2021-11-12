@@ -1,7 +1,6 @@
 ## "A small compassionate act enlarges the scope of community" -  _Mary Anne Radmacher_ -
 
-Getting started
-===============
+## About IIAB
 
 [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also on CentOS, Fedora, Ubermix and DietPi if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
 
@@ -11,56 +10,7 @@ Finally, running Internet-in-a-Box on the Raspberry Pi Zero W is also possible, 
 
 Please see ["What hardware should I use?"](http://wiki.laptop.org/go/IIAB/FAQ#What_hardware_should_I_use.3F) at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  You might also want to review Internet-in-a-Box's [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
-Ansible
-=======
-
-Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) as human-readable instruction files in [YAML](http://www.yaml.org/start.html) format.  Playbooks are divided into hosts, roles and tasks.
-```
-├── roles
-│   ├── 1-prep
-│   │   ├─ defaults
-|   |   |    ├──main.yml (variables defined at /opt/iiab/iiab/vars/default_vars.yml can be overridden by /etc/iiab/iiab/local_vars.yml)
-│   │   ├── README.rst
-│   │   ├── tasks
-|   |   |    ├──main.yml (actions that install this role)
-│   │   └── templates
-|   |   |    ├──<text files where Ansible variables are substituted, using jinja2 templating e.g. {% <variable> %}>
-│   ├── 2-common
-│   │   ├── README.rst
-│   │   ├── tasks
-│   │   └── templates
-```
-Specifically, Ansible installs Internet-in-a-Box starting with 0-init, followed by Stages 1 to 9, and finally runs the network stage:
-- [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
-- [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
-- [2-common](https://github.com/iiab/iiab/tree/master/roles/2-common)
-- [3-base-server](https://github.com/iiab/iiab/tree/master/roles/3-base-server)
-- [4-server-options](https://github.com/iiab/iiab/tree/master/roles/4-server-options)
-- [5-xo-services](https://github.com/iiab/iiab/tree/master/roles/5-xo-services)
-- [6-generic-apps](https://github.com/iiab/iiab/tree/master/roles/6-generic-apps)
-- [7-edu-apps](https://github.com/iiab/iiab/tree/master/roles/7-edu-apps)
-- [8-mgmt-tools](https://github.com/iiab/iiab/tree/master/roles/8-mgmt-tools)
-- [9-local-addons](https://github.com/iiab/iiab/tree/master/roles/9-local-addons)
-- [network](https://github.com/iiab/iiab/tree/master/roles/network)
-
-Click on Stages 1 to 9 above for descriptions of their specific purposes.
-
-At runtime (to build up your Internet-in-a-Box server) Ansible gathers system information making it available (as 'facts') and combines this with Ansible 'variables' to guide the installation process. The execution follows a sequence of cascading steps:
-
-1. Bash script `./iiab-install` uses Ansible to run `/opt/iiab/iiab/iiab-stages.yml`
-
-2. `iiab-stages.yml` calls 9+ aggregate roles (AKA stages, these are the numbered directories above, in /opt/iiab/iiab/roles) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the network role can also later be run using `./iiab-network`)
-
-3. Each aggregate role AKA stage has a `<role>/tasks/main.yml` (formerly `<role>/meta/main.yml`) to invoke all needed roles and tasks.
-
-Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
-
-Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
-
-Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
-
-Installation
-============
+## Installation
 
 Before you install IIAB, please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage and network requirements for your platform.  Also note that downloading content might take a long time on slower Internet connections.
 
@@ -147,6 +97,54 @@ To test your forked repository of Internet-in-a-Box (IIAB) code.  You have to en
 * The builds will start whenever a new commit is pushed to your repository.
 
 Please refer to [Travis CI documentation](https://docs.travis-ci.com/user/getting-started/) for more information.
+
+### Ansible
+
+Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) as human-readable instruction files in [YAML](http://www.yaml.org/start.html) format.  Playbooks are divided into hosts, roles and tasks.
+```
+├── roles
+│   ├── 1-prep
+│   │   ├─ defaults
+|   |   |    ├──main.yml (variables defined at /opt/iiab/iiab/vars/default_vars.yml can be overridden by /etc/iiab/iiab/local_vars.yml)
+│   │   ├── README.rst
+│   │   ├── tasks
+|   |   |    ├──main.yml (actions that install this role)
+│   │   └── templates
+|   |   |    ├──<text files where Ansible variables are substituted, using jinja2 templating e.g. {% <variable> %}>
+│   ├── 2-common
+│   │   ├── README.rst
+│   │   ├── tasks
+│   │   └── templates
+```
+Specifically, Ansible installs Internet-in-a-Box starting with 0-init, followed by Stages 1 to 9, and finally runs the network stage:
+- [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
+- [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
+- [2-common](https://github.com/iiab/iiab/tree/master/roles/2-common)
+- [3-base-server](https://github.com/iiab/iiab/tree/master/roles/3-base-server)
+- [4-server-options](https://github.com/iiab/iiab/tree/master/roles/4-server-options)
+- [5-xo-services](https://github.com/iiab/iiab/tree/master/roles/5-xo-services)
+- [6-generic-apps](https://github.com/iiab/iiab/tree/master/roles/6-generic-apps)
+- [7-edu-apps](https://github.com/iiab/iiab/tree/master/roles/7-edu-apps)
+- [8-mgmt-tools](https://github.com/iiab/iiab/tree/master/roles/8-mgmt-tools)
+- [9-local-addons](https://github.com/iiab/iiab/tree/master/roles/9-local-addons)
+- [network](https://github.com/iiab/iiab/tree/master/roles/network)
+
+Click on Stages 1 to 9 above for descriptions of their specific purposes.
+
+At runtime (to build up your Internet-in-a-Box server) Ansible gathers system information making it available (as 'facts') and combines this with Ansible 'variables' to guide the installation process. The execution follows a sequence of cascading steps:
+
+1. Bash script `./iiab-install` uses Ansible to run `/opt/iiab/iiab/iiab-stages.yml`
+
+2. `iiab-stages.yml` calls 9+ aggregate roles (AKA stages, these are the numbered directories above, in /opt/iiab/iiab/roles) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the network role can also later be run using `./iiab-network`)
+
+3. Each aggregate role AKA stage has a `<role>/tasks/main.yml` (formerly `<role>/meta/main.yml`) to invoke all needed roles and tasks.
+
+Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
+
+Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
+
+Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
+
 
 Reporting Bugs
 ==============
