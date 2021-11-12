@@ -20,8 +20,7 @@ If you are a developer, consider [building Internet-in-a-Box from scratch](https
 
 _For more info, see also the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](http://d.iiab.io/content/videos))._
 
-Setting up a development environment
-====================================
+## Setting up a development environment
 
 (This section uses an experimental development environment for Internet-in-a-Box.  It was formerly being developed in the [iiab-dev-mode repository](https://github.com/arky/iiab-dev-mode).)
 
