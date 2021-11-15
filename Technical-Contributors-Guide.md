@@ -27,7 +27,7 @@ _For more info, see also the HOW-TO videos on Internet-in-a-Box's [YouTube chann
 ##  :hammer: Requirements
 
 * Git
-* Virtual Machine
+* Virtual Machine (VirtualBox or VMware) preferably VirtualBox
 * Terminal
 * Code Editor (optional)
 
@@ -40,7 +40,7 @@ Whether on Windows or Mac the steps are identicals, you will only need to downlo
 1. Download and install Git [git-smc.com](https://git-scm.com/downloads)
 2. Download and install VirtualBox [VirtualBox Official Website](https://www.virtualbox.org/wiki/Downloads)
 3. Download and install VirtualBox Extension Pack [VirtualBox Official Website](https://www.virtualbox.org/wiki/Downloads)
-4. Download and install one of the Linux distributions of your choice preferably the latest stable release (Ubuntu, Debian, Mint)
+4. Download and install one of the Linux distributions of your choice preferably the latest stable release (Ubuntu, Debian, Mint) [Linux Virtual Images Website](https://www.linuxvmimages.com/)
 5. Open a terminal and run that one line command `curl d.iiab.io\install.txt | sudo bash`. If for some reason curl is not installed in your distro, please run `sudo apt install curl` after the installation re-run the previous command. 
 6. Once the installation is done run `sudo iiab` it will prompt you for a new password. If you want to keep the default password run `sudo iiab -f`
 
