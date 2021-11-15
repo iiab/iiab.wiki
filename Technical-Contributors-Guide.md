@@ -23,3 +23,10 @@ Most all implementers should use IIAB's 1-line installer at http://download.iiab
 If you are a developer, consider [building Internet-in-a-Box from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
 _For more info, see also the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](http://d.iiab.io/content/videos))._
+
+##  :hammer: Requirements
+
+* Git
+* Virtual Machine
+* Terminal
+* Code Editor (optional)
