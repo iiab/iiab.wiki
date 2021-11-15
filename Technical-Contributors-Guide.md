@@ -99,11 +99,13 @@ Take a look inside IIAB's script that installs the very latest Ansible release: 
 
 ## Debugging
 
+You can file bug reports on [GitHub](https://github.com/)
+
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome!
 
-Feel free to check the [issue page](https://github.com/iiab/iiab/issues).
+Feel free to check the [issue page](https://github.com/iiab/iiab/issues). Please consider providing a descriptive title, your operating system information, error messages and steps to reproduce the issue.
 
 * Read "[What are the best places for community support?](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F)" and "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" within our Frequently Asked Questions  ([FAQ.IIAB.IO](http://FAQ.IIAB.IO))
 
