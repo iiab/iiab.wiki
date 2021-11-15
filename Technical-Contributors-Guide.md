@@ -96,3 +96,17 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
 
 Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
+
+## Debugging
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome!
+
+Feel free to check the [issue page](https://github.com/iiab/iiab/issues).
+
+## Show your support
+
+Give a ⭐️ if you like this project!
+
+### Acknowledgements
