@@ -105,8 +105,13 @@ Contributions, issues, and feature requests are welcome!
 
 Feel free to check the [issue page](https://github.com/iiab/iiab/issues).
 
+* Read "[What are the best places for community support?](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F)" and "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" within our Frequently Asked Questions  ([FAQ.IIAB.IO](http://FAQ.IIAB.IO))
+
+**_For more information on how to contribute, please see "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider [contacting us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
+
 ## Show your support
 
 Give a ⭐️ if you like this project!
+
 
 ### Acknowledgements
