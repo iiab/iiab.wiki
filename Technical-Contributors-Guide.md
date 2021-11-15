@@ -50,7 +50,11 @@ Whether on Windows or Mac the steps are identicals, you will only need to downlo
 
 1. Open a terminal  and run `ssh pi@192.x.x.x`
 2. Enter the default password  `raspberry`
-2. change the password with the `passwd` command for more security 
+3. change the password with the `passwd` command for more security 
+4. Open a terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`. If for some reason curl is not installed in your distro, please run `sudo apt install curl` after the installation re-run the previous command. 
+5. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
+6. If you want to customize your IIAB you can run the following commande `sudo nano /etc/iiab/local_vars.yml`
+7. Once completely done open a web browser and type `localhost` to access your IIAB
 
 ### Notes on Ansible
 
