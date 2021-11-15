@@ -48,7 +48,9 @@ Whether on Windows or Mac the steps are identicals, you will only need to downlo
 
 ### Installing on Raspberry Pi
 
-1. 
+1. Open a terminal  and run `ssh pi@192.x.x.x`
+2. Enter the default password  `raspberry`
+2. change the password with the `passwd` command for more security 
 
 ### Notes on Ansible
 
