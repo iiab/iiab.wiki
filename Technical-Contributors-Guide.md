@@ -54,7 +54,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 1. IF you don't know your ip address, feel free to consult [Raspberry Guide](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) or [Other useful guide](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/) 
 2. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
 3. Verify if curl is installed by running that command in the terminal `sudo list "curl" `
-4. If curl is already installed proceed to the next step otherwise run `sudo apt install curl` to install it
+4. If curl is already installed proceed to the next step, otherwise run `sudo apt install curl` to install it
 5. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
 6. Follow the on-screen instructions carefully!
 7. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes
