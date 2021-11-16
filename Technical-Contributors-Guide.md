@@ -33,30 +33,33 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ### Install IIAB on a Virtual Machine
 
-1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).  Whether your host OS is Windows, Mac or Linux, the steps are nearly identical.
+1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).  Whether your host OS is Windows, Mac or Linux, the steps are nearly identical
 2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you've created your own VM by freshly install an appropriate OS:
-   - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
-   - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
-3. Use VirtualBox to turn on (boot up) the VM.
-4. Open a Terminal in the running VM, to run all the commands below.
+   - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below)
+   - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably
+3. Use VirtualBox to turn on (boot up) the VM
+4. Open a Terminal in the running VM, to run all the commands below
    1. Make sure the VM in online.  To verify, run: `ping mit.edu`
    2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
    3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
    4. Follow the on-screen instructions carefully!
    5. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
-   6. You might need to run `sudo iiab` several times, until it completes.
+   6. You might need to run `sudo iiab` several times, until it completes
    7. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", read the instructions to obtain your IIAB's IP address.
    8. Reboot the VM by running: `sudo reboot`
 5. Browse to your VM's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Installing on Raspberry Pi
 
-1. Open a terminal and run `ssh pi@192.x.x.x`
-2. Enter the default password  `raspberry`
-3. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`.
-4. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
-5. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
-6. Once completely done open a web browser and type `localhost` to access your IIAB
+1. IF you don't know your ip address, feel free to consult [Raspberry Guide](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) or [Other useful guide](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/) 
+2. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
+3. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
+4. Follow the on-screen instructions carefully!
+5. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes
+6. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
+7. Once completely done open a web browser and type `localhost` to access your IIAB
+
+
 
 ### Notes on Ansible
 
