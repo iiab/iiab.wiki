@@ -42,7 +42,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
    1. Make sure the VM in online.  To verify, run: `ping mit.edu`
    2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
    3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-4. Choose what type of IIAB you want to install 1- Minimal, 2- Medium, 3- BIG. For more information see [What services (IIAB apps) are suggested during installation?](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)
+   4. Choose what type of IIAB you want to install 1- Minimal, 2- Medium, 3- BIG. For more information see [What services (IIAB apps) are suggested during installation?](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)
    5. Follow the on-screen instructions carefully!
    6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    6. You might need to run `sudo iiab` several times, until it completes
