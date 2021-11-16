@@ -1,4 +1,4 @@
-## **_A small compassionate act enlarges the scope of community - Mary Anne Radmacher_**
+### **_A small compassionate act enlarges the scope of community - Mary Anne Radmacher_**
 <!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
 
 # Technical Contributors Guide
