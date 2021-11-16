@@ -42,8 +42,9 @@ If you're a more advanced developer, you can also consider [building Internet-in
    1. Make sure the VM in online.  To verify, run: `ping mit.edu`
    2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
    3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   4. Follow the on-screen instructions carefully!
-   5. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+4. Choose what type of IIAB you want to install 1- Minimal, 2- Medium, 3- BIG. For more information see [What services (IIAB apps) are suggested during installation?](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)
+   5. Follow the on-screen instructions carefully!
+   6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    6. You might need to run `sudo iiab` several times, until it completes
    7. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", read the instructions to obtain your IIAB's IP address.
    8. Reboot the VM by running: `sudo reboot`
@@ -54,8 +55,9 @@ If you're a more advanced developer, you can also consider [building Internet-in
 1. IF you don't know your ip address, feel free to consult [Raspberry Guide](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) or [Other useful guide](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/) 
 2. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
 3. Verify if curl is installed by running that command in the terminal `sudo list "curl" `
-4. If curl is already installed proceed to the next step, otherwise run `sudo apt install curl` to install it
+4. If curl is already installed, proceed to the next step, otherwise run `sudo apt install curl` to install it
 5. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
+6. Choose what type of IIAB you want to install 1- Minimal, 2- Medium, 3- BIG. For more information see [What services (IIAB apps) are suggested during installation?](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F)
 6. Follow the on-screen instructions carefully!
 7. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes
 8. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
