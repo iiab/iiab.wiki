@@ -57,7 +57,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 4. Follow the on-screen instructions carefully!
 5. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes
 6. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
-7. Once completely done open a web browser and type `localhost` to access your IIAB
+7. Once completely done open a web browser and type `localhost` to access your IIAB. Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 
 
