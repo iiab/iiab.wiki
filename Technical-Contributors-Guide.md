@@ -3,7 +3,7 @@
 
 # Technical Contributors Guide
 
-This document is a step-by-step guide on how to install and operate Internet-in-a-Box, which involves downloading packages, installing software, and so on. We encourage all potential contributors to try this out, following this guide.
+This document is a step-by-step guide on how to install and operate Internet-in-a-Box (IIAB). The guide describes how to download packages, install software, and so on. We encourage all potential contributors to use the guide to try out IIAB!
 
 Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
