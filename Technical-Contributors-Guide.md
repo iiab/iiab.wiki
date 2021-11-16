@@ -1,60 +1,62 @@
-## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**
+## **_A small compassionate act enlarges the scope of community - Mary Anne Radmacher_**
+<!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
 
-# Docs Technical Contributor Guide
+# Technical Contributors Guide
 
-This document is a step-by-step guide on how to install and operate Internet in a Box locally, which involves downloading packages, installing software, and so on. We encourage all potential contributors to try to work locally, following this guide.
+This document is a step-by-step guide on how to install and operate Internet-in-a-Box, which involves downloading packages, installing software, and so on. We encourage all potential contributors to try this out, following this guide.
 
-Some parts of this document are taken from the previous IIAB Contributors Guide. Feel free to consult it at [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide)
+Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
-## Before you begin
+## Before You Begin
 
-[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also on CentOS, Fedora, Ubermix and DietPi if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
+[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
 
 You can install Internet-in-a-Box on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Example PCs include Intel NUC and Gigabyte BRIX.  A VirtualBox VM can also be used for testing purposes.  Partial support is also available on OLPC laptops like the XO-1.5, XO-1.75, and XO-4.  Using Docker containers, however, is not recommended as our [Ansible](https://www.ansible.com/) provisioning system requires low-level access to the operating system.
 
-Finally, running Internet-in-a-Box on the Raspberry Pi Zero W is also possible, if you transfer a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+ or 4.
+Finally, running Internet-in-a-Box on the Raspberry Pi Zero W is also possible, if you transfer a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
-Please see ["What hardware should I use?"](http://wiki.laptop.org/go/IIAB/FAQ#What_hardware_should_I_use.3F) at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  You might also want to review Internet-in-a-Box's [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
+Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  You might also want to review Internet-in-a-Box's [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
-Before you install IIAB, please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage, and network requirements for your platform.  Also, note that downloading content might take a long time on slower Internet connections.
+Before you install IIAB: please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage, and network requirements for your platform.  Also, note that downloading content might take a long time on slower Internet connections.
 
-Most all implementers should use IIAB's 1-line installer at http://download.iiab.io <!--where you can click on the version number, e.g. [7.0](http://download.iiab.io/7.0/).-->
+Most all implementers should use IIAB's 1-line installer at: http://download.iiab.io
 
-If you are a developer, consider [building Internet-in-a-Box from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
+If you're a more advanced developer, you can also consider [building Internet-in-a-Box from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
-_For more info, see also the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](http://d.iiab.io/content/videos))._
+## :hammer: Requirements
 
-##  :hammer: Requirements
-
-* Git
-* Virtual Machine (VirtualBox or VMware) preferably VirtualBox
 * Terminal
-* Code Editor (optional)
+* Text Editor (e.g. nano)
+* Virtual Machine (e.g VirtualBox) or a PC or a recent $35+ Raspberry Pi
 
 ## :construction_worker: Getting Started
 
-### Installing on Virtual Machine 
+### Install IIAB on a Virtual Machine
 
-Whether on Windows or Mac the steps are identicals, you will only need to download the correct version according to your operating system.
-
-1. Download and install Git [git-smc.com](https://git-scm.com/downloads)
-2. Download and install VirtualBox [VirtualBox Official Website](https://www.virtualbox.org/wiki/Downloads)
-3. Download and install VirtualBox Extension Pack [VirtualBox Official Website](https://www.virtualbox.org/wiki/Downloads)
-4. Download and install one of the Linux distributions of your choice preferably the latest stable release (Ubuntu, Debian, Mint) [Linux Virtual Images Website](https://www.linuxvmimages.com/)
-5. Open a terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`. If for some reason curl is not installed in your distro, please run `sudo apt install curl` after the installation re-run the previous command. 
-6. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
-7. If you want to customize your IIAB you can run the following commande `sudo nano /etc/iiab/local_vars.yml`
-8. Once completely done open a web browser and type `localhost` to access your IIAB
+1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).  Whether your host OS is Windows, Mac or Linux, the steps are nearly identical.
+2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you've created your own VM by freshly install an appropriate OS:
+   - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
+   - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
+3. Use VirtualBox to turn on (boot up) the VM.
+4. Open a Terminal in the running VM, to run all the commands below.
+   1. Make sure the VM in online.  To verify, run: `ping mit.edu`
+   2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
+   3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
+   4. Follow the on-screen instructions carefully!
+   5. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   6. You might need to run `sudo iiab` several times, until it completes.
+   7. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", read the instructions to obtain your IIAB's IP address.
+   8. Reboot the VM by running: `sudo reboot`
+5. Browse to your VM's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Installing on Raspberry Pi
 
-1. Open a terminal  and run `ssh pi@192.x.x.x`
+1. Open a terminal and run `ssh pi@192.x.x.x`
 2. Enter the default password  `raspberry`
-3. change the password with the `passwd` command for more security 
-4. Open a terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`. If for some reason curl is not installed in your distro, please run `sudo apt install curl` after the installation re-run the previous command. 
-5. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
-6. If you want to customize your IIAB you can run the following commande `sudo nano /etc/iiab/local_vars.yml`
-7. Once completely done open a web browser and type `localhost` to access your IIAB
+3. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`.
+4. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
+5. If you want to customize your IIAB you can run the following commande `sudo nano /etc/iiab/local_vars.yml`
+6. Once completely done open a web browser and type `localhost` to access your IIAB
 
 ### Notes on Ansible
 
