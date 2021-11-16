@@ -55,7 +55,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 2. Enter the default password  `raspberry`
 3. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`.
 4. Once the installation is done run `sudo iiab` it will prompt you for a new password. 
-5. If you want to customize your IIAB you can run the following commande `sudo nano /etc/iiab/local_vars.yml`
+5. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
 6. Once completely done open a web browser and type `localhost` to access your IIAB
 
 ### Notes on Ansible
