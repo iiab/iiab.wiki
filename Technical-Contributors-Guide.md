@@ -15,7 +15,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
    2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint-or-another-linux-os-with-a-graphical-desktop-)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine-headless-mode)
    4. [Notes on Ansible](#ansible)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+4. [Debugging](#debugging)
 
 ## Before You Begin
 
