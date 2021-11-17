@@ -32,7 +32,35 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :construction_worker: Getting Started
 
-### Install IIAB on a Virtual Machine
+### Install IIAB on Raspberry Pi
+
+1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
+2. Connect your Raspberry Pi to your home network, using Ethernet or WiFi.
+3. Figure out your Raspberry Pi's IP Address (on your home network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official [https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address "How to Find your IP Address"] instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
+3. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
+4. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
+5. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
+6. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes.
+7. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
+8. Once completely done open a web browser and type `localhost` to access your IIAB. Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+
+
+### Install IIAB on Linux Mint (or another Linux OS with a graphical interface) <needs to be edited>
+
+1. Start with a computer with the OS of your choice [recent version of Ubuntu, Debian, or Mint)] installed.
+2. Open a Terminal to run all the commands below.
+   1. Make sure you are online.  To verify, run: `ping mit.edu`
+   2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
+   3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
+   4. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
+   6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   7. You might need to run `sudo iiab` several times, until it completes.
+   8. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534 great tricks).  Raspberry Pi's official [https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address "How to Find your IP Address"] instructions can also be extremely useful.
+   9. Reboot the VM by running: `sudo reboot`
+3. Browse to your OS's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+
+
+### Install IIAB on a Virtual Machine (headless mode)
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).  Whether your host OS is Windows, Mac or Linux, the steps are nearly identical.
 2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you've created your own VM by freshly install an appropriate OS:
@@ -50,17 +78,6 @@ If you're a more advanced developer, you can also consider [building Internet-in
    9. Reboot the VM by running: `sudo reboot`
 5. Browse to your VM's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
-### Install IIAB on Raspberry Pi
-
-1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
-2. Connect your Raspberry Pi to your home network, using Ethernet or WiFi.
-3. Figure out your Raspberry Pi's IP Address (on your home network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official [https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address "How to Find your IP Address"] instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
-3. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
-4. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
-5. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
-6. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes.
-7. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
-8. Once completely done open a web browser and type `localhost` to access your IIAB. Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Ansible
 
