@@ -11,6 +11,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
 1. [Before You Begin](#technical-contributors-guide)
 2. [Requirements](#hammer-requirements)
 3. [Getting started](#construction_worker-getting-started)
+   1. [Install IIAB on Raspberry Pi](install-iiab-on-raspberry-pi)
 4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
 ## Before You Begin
