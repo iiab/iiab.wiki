@@ -45,7 +45,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
 2. Connect your Raspberry Pi to your home network, using Ethernet or WiFi.
-3. Figure out your Raspberry Pi's IP Address (on your home network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official [https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address "How to Find your IP Address"] instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
+3. Figure out your Raspberry Pi's IP Address (on your home network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
 3. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
 4. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
 5. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
