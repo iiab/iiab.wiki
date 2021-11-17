@@ -7,8 +7,8 @@ This document is a step-by-step guide on how to install and get to know Internet
 
 Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
-# Table of Contents
-1. [Before your Begin](#technical-contributors-guide)
+# Table of Contents <needs to be edited>
+1. [Before You Begin](#technical-contributors-guide)
 2. [Requirements](#hammer-requirements)
 3. [Third Example](#third-example)
 4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
