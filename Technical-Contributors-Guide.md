@@ -12,7 +12,8 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
 2. [Requirements](#hammer-requirements)
 3. [Getting started](#construction_worker-getting-started)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
-   2. [Install IIAB on a Virtual Machine (headless mode)](#)
+   2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint-or-another-linux-os-with-a-graphical-desktop-)
+   3. [Install IIAB on a Virtual Machine](#)
 4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
 ## Before You Begin
