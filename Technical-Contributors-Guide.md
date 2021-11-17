@@ -7,6 +7,12 @@ This document is a step-by-step guide on how to install and get to know Internet
 
 Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
+# Table of Contents
+1. [Before your Begin](#technical-contributors-guide)
+2. [Requirements](#hammer-requirements)
+3. [Third Example](#third-example)
+4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+
 ## Before You Begin
 
 [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
@@ -25,7 +31,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :hammer: Requirements
 
-* A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM (Virtual Machine)
+* A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Virtual Machine (VM)
 * A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
 * Any Text Editor (e.g. [nano](https://www.nano-editor.org/))
 <!--* Linux Terminal-->
