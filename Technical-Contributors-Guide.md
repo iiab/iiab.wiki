@@ -63,9 +63,8 @@ If you're a more advanced developer, you can also consider [building Internet-in
 1. Start with a computer with the OS of your choice [recent version of Ubuntu, Debian, or Mint)] installed.
 2. Open a Terminal to run all the commands below.
    1. Make sure you are online.  To verify, run: `ping mit.edu`
-   2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
-   3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   4. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
+   2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
    6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    7. You might need to run `sudo iiab` several times, until it completes.
    8. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534) great tricks.  Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions can also be extremely useful.
