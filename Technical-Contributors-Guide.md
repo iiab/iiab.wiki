@@ -12,6 +12,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
 2. [Requirements](#hammer-requirements)
 3. [Getting started](#construction_worker-getting-started)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
+   2. [Install IIAB on a Virtual Machine (headless mode)](#)
 4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
 ## Before You Begin
@@ -52,7 +53,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 8. Once completely done open a web browser and type `localhost` to access your IIAB. Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 
-### Install IIAB on Linux Mint (or another Linux OS with a graphical interface) <needs to be edited>
+### Install IIAB on Linux Mint (or another Linux OS with a graphical desktop) <needs to be edited>
 
 1. Start with a computer with the OS of your choice [recent version of Ubuntu, Debian, or Mint)] installed.
 2. Open a Terminal to run all the commands below.
