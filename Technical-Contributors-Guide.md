@@ -16,6 +16,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine-headless-mode)
    4. [Notes on Ansible](#ansible)
 4. [Debugging](#debugging)
+5. [Contributing](#contributing)
 
 ## Before You Begin
 
