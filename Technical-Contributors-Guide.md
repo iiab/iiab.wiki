@@ -18,6 +18,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
 4. [Debugging](#debugging)
 5. [Contributing](#contributing)
 6. [Show Support](#show-your-support)
+7. [Acknowledgements](#acknowledgements)
 
 ## Before You Begin
 
