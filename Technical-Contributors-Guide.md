@@ -17,6 +17,7 @@ Some parts of this document are taken from the previous [IIAB Contributors Guide
    4. [Notes on Ansible](#ansible)
 4. [Debugging](#debugging)
 5. [Contributing](#contributing)
+6. [Show Support](#show-your-support)
 
 ## Before You Begin
 
