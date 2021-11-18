@@ -1,30 +1,30 @@
-### **_A small compassionate act enlarges the scope of community - Mary Anne Radmacher_**
+### **_A small compassionate act enlarges the scope of community ~ Mary Anne Radmacher_**
 <!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
 
 # Technical Contributors Guide
 
-This document is a step-by-step guide on how to install and get to know Internet-in-a-Box (IIAB) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
+This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
 
 Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
 # Table of Contents <needs to be edited>
 1. [Before You Begin](#technical-contributors-guide)
 2. [Requirements](#hammer-requirements)
-3. [Getting started](#construction_worker-getting-started)
+3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
-   2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint-or-another-linux-os-with-a-graphical-desktop-)
-   3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine-headless-mode)
-   4. [Notes on Ansible](#ansible)
-4. [Debugging](#debugging)
-5. [Contributing](#contributing)
-6. [Show Support](#show-your-support)
-7. [Acknowledgements](#acknowledgements)
+   2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint)
+   3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
+4. [Understanding Ansible](#understanding-ansible)
+5. [Debugging](#debugging)
+6. [Contributing](#contributing)
+7. [Show Your Support](#show-your-support)
+8. [Acknowledgements](#acknowledgements)
 
 ## Before You Begin
 
 [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
 
-You can install IIAB on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Or you can use a VirtualBox VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#ansible) provisioning requires low-level access to the operating system.
+You can install IIAB on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Or you can use a VirtualBox VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
 Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you transfer a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
@@ -40,60 +40,61 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 * A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Virtual Machine (VM)
 * A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
-* Any Text Editor (e.g. [nano](https://www.nano-editor.org/))
+* A Text Editor like [nano](https://www.nano-editor.org/)
 <!--* Linux Terminal-->
 
-## :construction_worker: Getting Started
+## :construction_worker: Getting Started Examples
+
+To help new people understand IIAB, here are three example install paths to choose from: (more advanced implementers can look over [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms))
 
 ### Install IIAB on Raspberry Pi
 
-1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
-2. Connect your Raspberry Pi to your home network, using Ethernet or WiFi.
-3. Figure out your Raspberry Pi's IP Address (on your home network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
-3. To connect remotely, open a terminal and run `ssh pi@192.168.your.ip`
-4. Open a Terminal and run that one line command `curl d.iiab.io/install.txt | sudo bash`
-5. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
-6. Once the installation is done run `sudo iiab` it will prompt you for a new password. You Might nned to run that command several times, until it completes.
-7. If you want to customize your IIAB you can run the following command `sudo nano /etc/iiab/local_vars.yml`
-8. Once completely done open a web browser and type `localhost` to access your IIAB. Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
-
-
-### Install IIAB on Linux Mint (or another Linux OS with a graphical desktop) <needs to be edited>
-
-1. Start with a computer with the OS of your choice [recent version of Ubuntu, Debian, or Mint)] installed.
-2. Open a Terminal to run all the commands below.
-   1. Make sure you are online.  To verify, run: `ping mit.edu`
+1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
+2. Insert the microSD card into the Raspberry Pi and turn it on.
+3. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
+4. Figure out your Raspberry Pi's IP Address (e.g. on your home's network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
+5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
+   1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
    3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
-   6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
-   7. You might need to run `sudo iiab` several times, until it completes.
-   8. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534) great tricks.  Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions can also be extremely useful.
-   9. Reboot the VM by running: `sudo reboot`
-3. Browse to your OS's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).
+   6. Reboot by running: `sudo reboot`
+6. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
+### Install IIAB on Linux Mint
+<!--(or another Linux OS with a graphical desktop)-->
 
-### Install IIAB on a Virtual Machine (headless mode)
+1. Install a fresh copy of the latest [Linux Mint](https://linuxmint.com/) OS onto your PC.
+2. Open a Terminal on this PC, to run these commands:
+   1. Make sure you're online.  To verify, run: `ping mit.edu`
+   2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions can also be extremely useful.
+   6. Reboot by running: `sudo reboot`
+3. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+
+### Install IIAB on a Virtual Machine
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads).  Whether your host OS is Windows, Mac or Linux, the steps are nearly identical.
 2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you've created your own VM by freshly install an appropriate OS:
    - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
    - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
 3. Use VirtualBox to turn on (boot up) the VM.
-4. Open a Terminal in the running VM, to run all the commands below.
-   1. Make sure the VM in online.  To verify, run: `ping mit.edu`
-   2. If `curl` is not installed in the VM (e.g. if you chose the Debian OS) then run: `sudo apt install curl`
-   3. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   4. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
-   6. It might take 10 minutes, or it might take 100 minutes, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
-   7. You might need to run `sudo iiab` several times, until it completes.
-   8. When you eventually see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534) great tricks.  Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions can also be extremely useful.
-   9. Reboot the VM by running: `sudo reboot`
-5. Browse to your VM's IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+4. Open a Terminal in the running VM, to run these commands:
+   1. Make sure you're online.  To verify, run: `ping mit.edu`
+   2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) MIN-sized, (2) MEDIUM-sized and (3) BIG-sized IIAB installs.
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the instructions to obtain your [IIAB's IP Address](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  Raspberry Pi's official ["How to Find your IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions can also be extremely useful.
+   6. Reboot by running: `sudo reboot`
+5. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
-
-### Ansible
+## Understanding Ansible
 
 Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) as human-readable instruction files in [YAML](http://www.yaml.org/start.html) format.  Playbooks are divided into hosts, roles, and tasks.
+
 ```
 ├── roles
 │   ├── 1-prep
@@ -109,6 +110,7 @@ Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansi
 │   │   ├── tasks
 │   │   └── templates
 ```
+
 Specifically, Ansible installs Internet-in-a-Box starting with 0-init, followed by Stages 1 to 9, and finally runs the network stage:
 - [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
 - [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
@@ -140,7 +142,7 @@ Take a look inside IIAB's script that installs the very latest Ansible release: 
 
 ## Debugging
 
-You can file bug reports on [GitHub](https://github.com/).
+Please file bug reports on GitHub at: https://github.com/iiab/iiab
 
 ## Contributing
 
@@ -152,8 +154,8 @@ Feel free to check the [issue page](https://github.com/iiab/iiab/issues). Please
 
 **_For more information on how to contribute, please see "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider [contacting us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
 
-## Show your support
+## Show Your Support
 
 Give a ⭐️ if you like this project!
 
-### Acknowledgements
+## Acknowledgements
