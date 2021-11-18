@@ -5,7 +5,6 @@
 
 This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
 
-Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
 
 # Table of Contents <needs to be edited>
 1. [Before You Begin](#technical-contributors-guide)
@@ -159,3 +158,5 @@ Feel free to check the [issue page](https://github.com/iiab/iiab/issues). Please
 Give a ⭐️ if you like this project!
 
 ## Acknowledgements
+
+Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
