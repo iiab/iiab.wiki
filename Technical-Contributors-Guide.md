@@ -6,7 +6,7 @@
 This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
 
 
-# Table of Contents <needs to be edited>
+# Table of Contents 
 1. [Before You Begin](#technical-contributors-guide)
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
@@ -37,7 +37,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :hammer: Requirements
 
-* A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Virtual Machine (VM)
+* A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Mac/Virtual Machine (VM)
 * A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
 * A Text Editor like [nano](https://www.nano-editor.org/)
 <!--* Linux Terminal-->
