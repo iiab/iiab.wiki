@@ -38,5 +38,5 @@ Additional tips below, if this is your first time!
 5. Use a laptop to look for the WiFi SSID "Internet in a Box" and connect to it.
 6. Browse to: http://box.lan
 7. On a Mac or Linux, you can ssh into the Raspberry Pi with `ssh iiab-admin@box.lan` (using username/password iiab-admin/g0adm1n).  On a Windows machine, download and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to do the same.
-8. Use ```sudo su -``` to become root.
+8. Run ```sudo su -``` to become root.
 9. Then change the iiab-admin password with the command ```passwd iiab-admin``` &mdash; likewise you can create a root password with ```passwd root```.
