@@ -14,9 +14,9 @@ Additional tips below, if this is your first time!
 
 ### Steps to Install an Image on a Raspberry Pi
 
-1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on your working laptop or desktop (needs about 50GB of free space).  [See detailed installation instructions for each Operating System](./Raspberry-Pi-Images:-Installation)
+1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on your working laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
-2. Image Choices -- [For more information -- Which Image is for Me?](./Raspberry-Pi-Images:-Features).
+2. Image Choices: [For more information — Which Image is for Me?](./Raspberry-Pi-Images:-Features).
 
 | Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS. ] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
