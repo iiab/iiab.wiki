@@ -7,16 +7,16 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 * Start by installing [rpi-imager](https://www.raspberrypi.com/software/) onto your favorite Windows, macOS, or Linux machine.
 * [Run it with `--repo http://iiab.me/images.json`](./Raspberry-Pi-Images:-Installation)
 * Remove the completed microSD card from your Windows, macOS, or Linux machine.
-* Insert the microSD card into a Raspberry Pi 3 or higher, then turn it on.
+* Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 * Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
 
 Additional tips below, if this is your first time!
 
 ### Steps to Install an Image on a Raspberry Pi
 
-1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on your working laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
+1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
-2. Image Choices: [For more information — Which Image is for Me?](./Raspberry-Pi-Images:-Features).
+2. Image Choices: [For more information — Which Image is for Me?](./Raspberry-Pi-Images:-Features)
 
 | Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS. ] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -25,13 +25,12 @@ Additional tips below, if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | Medical | 3.6 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Medical Edition, designed for RPi Zero W |
 | Experimental | Ubuntu 20.04 | Server | 64 | Min | 7.3 GB | 15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_ | No | USED TO BE ~10% Faster (64-bit) | 
 
-3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.)  It is very easy to use:
+3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command-line parameter, that puts installable IIAB images in the top-level **"CHOOSE OS"** selection list.)  It is very easy to use:
 
     1. In most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and finally "WRITE".
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
 
-        1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).
-    (https://www.raspberrypi.org/downloads/raspberry-pi-os/) page.
+        1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).  <!--(https://www.raspberrypi.com/software/operating-systems/) page.-->
         2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 
 4. Put the microSD card in your Raspberry Pi, then turn it on.
