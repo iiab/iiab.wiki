@@ -27,7 +27,7 @@ Additional tips below, if this is your first time!
 
 3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.)  It is very easy to use:
 
-    1. For most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and "WRITE".
+    1. In most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and finally "WRITE".
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
 
         1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).
