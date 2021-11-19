@@ -34,9 +34,9 @@ Additional tips below, if this is your first time!
     (https://www.raspberrypi.org/downloads/raspberry-pi-os/) page.
         2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
 
-4. Put the microSD card in your Raspberry Pi, and apply power.
-5. Look for the WiFi SSID "Internet in a Box", and connect to it.
-6. If it does not automatically open a browser, open your browser and browse to: http://box.lan
+4. Put the microSD card in your Raspberry Pi, then turn it on.
+5. Use a laptop to look for the WiFi SSID "Internet in a Box" and connect to it.
+6. Browse to: http://box.lan
 7. On a Mac or Linux, you can ssh into the Raspberry Pi with `ssh iiab-admin@box.lan` (using username/password iiab-admin/g0adm1n).  On a Windows machine, download and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to do the same.
 8. Use ```sudo su -``` to become root.
 9. Then change the iiab-admin password with the command ```passwd iiab-admin``` &mdash; likewise you can create a root password with ```passwd root```.
