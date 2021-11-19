@@ -25,7 +25,7 @@ Additional tips below, if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | Medical | 3.6 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Medical Edition, designed for RPi Zero W |
 | Experimental | Ubuntu 20.04 | Server | 64 | Min | 7.3 GB | 15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_ | No | USED TO BE ~10% Faster (64-bit) | 
 
-3. Run **iiab-imager** to start ```rpi-imager```.  The **"iiab-imager"** script calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.  It is very easy to use:
+3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command line parameter that puts the IIAB images into the top level of the **"CHOOSE OS"** selection list.)  It is very easy to use:
 
     1. For most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and "WRITE".
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
