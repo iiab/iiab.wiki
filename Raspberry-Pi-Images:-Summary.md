@@ -5,8 +5,8 @@
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy:_
 
 * Start by installing [rpi-imager](https://www.raspberrypi.com/software/) onto your favorite Windows, macOS, or Linux machine.
-* [Run it with `--repo http://iiab.me/images.json`](./Raspberry-Pi-Images:-Installation)
-* Remove the completed microSD card from your Windows, macOS, or Linux machine.
+* Run: [rpi-imager --repo http://iiab.me/images.json](./Raspberry-Pi-Images:-Installation)
+* After the image has been burned onto the microSD card, eject and remove the card from your Windows, macOS, or Linux machine.
 * Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 * Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
 
