@@ -141,7 +141,7 @@ Take a look inside IIAB's script that installs the very latest Ansible release: 
 
 ## Debugging
 
-Please file bug reports on GitHub at: https://github.com/iiab/iiab
+Please file bug reports on GitHub at: https://github.com/iiab/iiab/issues (Click "New Issue" to create an issue).
 
 ## Contributing
 
