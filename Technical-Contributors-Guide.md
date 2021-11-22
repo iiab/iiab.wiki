@@ -14,10 +14,11 @@ This document is a step-by-step guide on how to install and get to know [Interne
    2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
-5. [Debugging](#debugging)
-6. [Contributing](#contributing)
-7. [Show Your Support](#show-your-support)
-8. [Acknowledgements](#acknowledgements)
+5. [Screen Sharing]()
+6. [Debugging](#debugging)
+7. [Contributing](#contributing)
+8. [Show Your Support](#show-your-support)
+9. [Acknowledgements](#acknowledgements)
 
 ## Before You Begin
 
@@ -138,6 +139,8 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
 
 Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
+
+## Console Screen Sharing 
 
 ## Debugging
 
