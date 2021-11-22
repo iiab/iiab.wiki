@@ -143,8 +143,8 @@ Take a look inside IIAB's script that installs the very latest Ansible release: 
 ## Console Screen Sharing 
 
 1. Open a Terminal on this PC, to run these commands:
-   1. To install screen `sudo apt install screen`
-   2. To start a screen `screen`
+   1. To install screen run `sudo apt install screen`
+   2. To start a screen run `screen`
 2. To verify if there is a screen attached run `screen -ls`
 3. To join a screen sharing session run `screen -x`
 4. Type `exit` to exit a screen sharing session
