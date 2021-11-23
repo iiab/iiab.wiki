@@ -24,7 +24,7 @@ Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.I
 **_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](http://internet-in-a-box.org/pages/contributing.html) from all corners of the planet._**
 
 
-## Our Evolution
+## Past Releases
 
 * [Release Notes 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) - DRAFT
 * [Release Notes 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) - June 6, 2020
