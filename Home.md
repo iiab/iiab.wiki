@@ -4,7 +4,7 @@ To install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) use [downloa
 
 An IIAB can be built using an old laptop or PC, but more commonly is built using a "$35" [Raspberry Pi](https://www.raspberrypi.org/) computer:
 
-* [Raspberry Pi Beginner's Guide](https://www.raspberrypi.org/magpi-issues/Beginners_Guide_v1.pdf) (1st Edition, 2018, 244 pages, 19 MB)
+* [Raspberry Pi Beginner's Guide](https://magpi.raspberrypi.com/books/beginners-guide-4th-ed) (4th Edition, 2020, 248 pages, 34 MB)
 * [Raspberry Pi User Guide](https://archive.org/15/items/other_doc/other_doc.pdf) (4th Edition, 2016, 315 pages, 29 MB)
 
 Read about [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) for a high-level system view.
