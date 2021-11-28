@@ -78,7 +78,7 @@ To help new contributors understand how to get started with IIAB, we provide thr
 ### Install IIAB on a Virtual Machine
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) onto Windows, Mac* or Linux. 
-   - * WARNING: Content such as Wikipedia (all ZIM files) does not work on M1 Macs as of November 2021: [#3039](https://github.com/iiab/iiab/issues/3039)
+   - * WARNING: As of November 2021, VirtualBox does not run on M1 Macs. Additionally, content such as Wikipedia (all ZIM files) does not work on M1 Macs, no matter what virtualization product you use (Parallels, UTM or Multipass): [#3039](https://github.com/iiab/iiab/issues/3039)
 2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you have created your own VM by freshly installing an appropriate OS:
    - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
    - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
