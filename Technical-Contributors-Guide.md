@@ -38,14 +38,14 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :hammer: Requirements
 
-* A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Mac/Virtual Machine (VM)
-* A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
+* Hardware: A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Mac (Intel chip)/Virtual Machine (VM)
+* OS: A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
 * A Text Editor like [nano](https://www.nano-editor.org/)
 <!--* Linux Terminal-->
 
 ## :construction_worker: Getting Started Examples
 
-To help new people understand IIAB, here are three example install paths to choose from: (more advanced implementers can look over [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms))
+To help new contributors understand how to get started with IIAB, we provide three example install paths to choose from in this guide. More advanced implementers can look over [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms).
 
 ### Install IIAB on Raspberry Pi
 
