@@ -45,7 +45,9 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :construction_worker: Getting Started Examples
 
-To help new contributors understand how to get started with IIAB, we provide three example install paths to choose from in this guide. More advanced implementers can look over [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms).
+To help new contributors get started with IIAB, we provide 3 example install paths below.
+
+(More advanced implementers can look over [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms).)
 
 ### Install IIAB on Raspberry Pi
 
