@@ -14,7 +14,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
    2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
-5. [Console Screen Sharing](#console-screen-sharing)
+5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
 6. [Debugging](#debugging)
 7. [Contributing](#contributing)
 8. [Show Your Support](#show-your-support)
@@ -142,14 +142,24 @@ Please also review "What is Ansible and what version should I use?" at http://FA
 
 Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
-## Console Screen Sharing 
+## Low-Bandwidth Screen Sharing
 
-1. Open a Terminal on this PC, to run these commands:
-   1. To install screen run `sudo apt install screen`
-   2. To start a screen run `screen`
-2. To verify if there is a screen attached run `screen -ls`
-3. To join a screen sharing session run `screen -x`
-4. Type `exit` to exit a screen sharing session
+Live collaboration over low-bandwidth connections is possible!
+
+Everyone will be able to type simultaneously in the same [Linux Terminal (command-line interface)](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide).
+
+Instructions:
+
+1. Invite people to [ssh](https://www.baeldung.com/cs/ssh-intro) to your Internet-in-a-Box (IIAB).
+   1. To simplify, ask each person to log into the same account, e.g. username [iiab-admin](https://github.com/iiab/iiab/tree/master/roles/iiab-admin#iiab-admin-readme).
+   2. You can remind everyone who's already logged into your IIAB, by running: `sudo wall "Hi everyone! Remember to log in as username iiab-admin"`
+2. The `screen` command should already be installed.  But if not, run: `sudo apt install screen`
+3. Run `screen -ls` to see if somebody else has already started a screen session:
+   - If you DO see "There is a screen on:" then run `screen -x` to join a pre-existing screen session.
+   - If you DON'T see "There is a screen on:" then you are the 1st person to arrive — so run `screen` to start a screen session for everyone.
+4. _Everybody who's connected can now type and run commands together!_
+5. Type **Ctrl-a ?** for help.
+6. If you want to end the screen sharing session for everyone, run: `exit`
 
 ## Debugging
 
