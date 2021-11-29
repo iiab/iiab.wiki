@@ -165,7 +165,7 @@ Instructions:
 
 ## Bug Reports
 
-Please post bug reports and feature requests on GitHub at:
+Please post bug reports and feature requests to GitHub at:
 
 https://github.com/iiab/iiab/issues (Click "New issue" to create an issue.)
 
