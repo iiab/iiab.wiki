@@ -84,7 +84,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 2. Download and install a Virtual Machine (VM) that contains a [recent version of Ubuntu, Debian, or Mint)](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you have created your own VM by freshly installing an appropriate OS:
    - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
    - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
-   - Mac: You may have to open System Preferences -> Security & Privacy -> click on the padlock to allow VirtualBox to be installed. Follow the on screen instructions to update the app privileges while installing.
+   - Mac: You may have to open System Preferences -> Security & Privacy -> click on the padlock to allow VirtualBox to be installed. Follow the on-screen instructions to update the app privileges while installing.
 3. Use VirtualBox to turn on (boot up) the VM.
 4. Open a Terminal in the running VM, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
