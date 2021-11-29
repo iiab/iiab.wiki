@@ -174,7 +174,7 @@ https://github.com/iiab/iiab/issues (Click "New issue" to create an issue.)
 
 Contributions, field reports, and feature requests are welcome!
 
-**_Please also see "[How can I help?](http://FAQ.IIAB.IO#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider [contacting us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
+**_Please also see "[How can I help?](http://FAQ.IIAB.IO#How_can_I_help.3F)" at [FAQ.IIAB.IO](http://[FAQ.IIAB.IO) and consider [contacting us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
 
 ## Show Your Support
 
