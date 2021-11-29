@@ -22,7 +22,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 ## Before You Begin
 
-[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)!
+[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 You can install IIAB on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Or you can use a VirtualBox VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
