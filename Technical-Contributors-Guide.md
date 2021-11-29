@@ -40,7 +40,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 * Hardware: A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM
 * OS: A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
-* A Text Editor like [nano](https://www.nano-editor.org/)
+* A Text Editor like [nano](https://www.nano-editor.org/docs.php)
 <!--* Linux Terminal-->
 
 ## :construction_worker: Getting Started Examples
