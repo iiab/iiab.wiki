@@ -147,7 +147,7 @@ For details on how IIAB installs the very latest Ansible, take a look in: https:
 
 ## Low-Bandwidth Screen Sharing
 
-Live collaboration over low-bandwidth connections is possible!
+Live collaboration with developing countries over low-bandwidth connections is possible!
 
 Everyone will be able to type simultaneously in the same [Linux Terminal (command-line interface)](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide).
 
