@@ -1,6 +1,6 @@
 ## Welcome to the Internet-in-a-Box (IIAB) Tech Docs Wiki!
 
-To install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) use [download.iiab.io](https://download.iiab.io) — or the older [manual approach](https://github.com/iiab/iiab/wiki/IIAB-Installation).  Consider also the [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
+To install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) use [download.iiab.io](https://download.iiab.io) — or the older [manual approach](https://github.com/iiab/iiab/wiki/IIAB-Installation).  Consider also the [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
 
 An IIAB can be built using an old laptop or PC, but more commonly is built using a "$35" [Raspberry Pi](https://www.raspberrypi.org/) computer:
 
@@ -21,7 +21,7 @@ If you use [Lokole](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole
 
 Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
 
-**_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](http://internet-in-a-box.org/pages/contributing.html) from all corners of the planet._**
+**_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](https://internet-in-a-box.org/pages/contributing.html) from all corners of the planet._**
 
 
 ## Past Releases
