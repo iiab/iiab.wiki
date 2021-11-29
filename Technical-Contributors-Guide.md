@@ -15,7 +15,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
 5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
-6. [Debugging](#debugging)
+6. [Bug Reports](#bug-reports)
 7. [Contributing](#contributing)
 8. [Show Your Support](#show-your-support)
 9. [Acknowledgements](#acknowledgements)
@@ -163,19 +163,17 @@ Instructions:
 5. Type **Ctrl-a ?** for help.
 6. If you want to end the screen sharing session for everyone, run: `exit`
 
-## Debugging
+## Bug Reports
 
-Please file bug reports on GitHub at: https://github.com/iiab/iiab/issues (Click "New Issue" to create an issue).
+Please post bug reports and feature requests on GitHub at:
+
+https://github.com/iiab/iiab/issues (Click "New issue" to create an issue.)
 
 ## Contributing
 
-Contributions, issues, and feature requests are welcome!
+Contributions, field reports, and feature requests are welcome!
 
-Feel free to check the [issue page](https://github.com/iiab/iiab/issues). Please consider providing a descriptive title, your operating system information, error messages and steps to reproduce the issue.
-
-* Read "[What are the best places for community support?](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F)" and "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" within our Frequently Asked Questions  ([FAQ.IIAB.IO](http://FAQ.IIAB.IO))
-
-**_For more information on how to contribute, please see "[How can I help?](http://wiki.laptop.org/go/IIAB/FAQ#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider [contacting us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
+**_Please also see "[How can I help?](http://FAQ.IIAB.IO#How_can_I_help.3F)" at http://FAQ.IIAB.IO and consider [contacting us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
 
 ## Show Your Support
 
