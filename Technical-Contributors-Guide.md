@@ -5,8 +5,8 @@
 
 This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
 
+# Table of Contents
 
-# Table of Contents 
 1. [Before You Begin](#technical-contributors-guide)
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
@@ -22,9 +22,9 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 ## Before You Begin
 
-[Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
-You can install IIAB on x86-64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Or you can use a VirtualBox VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
+You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86-64 PC/laptop.  Also consider installing IIAB on an x86-64 VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
 Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
@@ -32,7 +32,7 @@ Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Inte
 
 Before you install IIAB: please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage, and network requirements for your platform.  Also, note that downloading content might take a long time on slower Internet connections.
 
-To begin, most all implementers should use IIAB's 1-line installer at: http://download.iiab.io
+_To begin, most all implementers should use IIAB's 1-line installer at: https://download.iiab.io_
 
 If you're a more advanced developer, you can also consider [building Internet-in-a-Box from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
@@ -97,7 +97,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ## Understanding Ansible
 
-Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) as human-readable instruction files in [YAML](https://yaml.org/) format.  Playbooks are divided into hosts, roles, and tasks.
+IIAB uses [Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here:
 
 ```
 ├── roles
@@ -115,7 +115,8 @@ Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansi
 │   │   └── templates
 ```
 
-Specifically, Ansible installs Internet-in-a-Box starting with 0-init, followed by Stages 1 to 9, and finally runs the network stage:
+Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 to 9, and finally runs the network role:
+
 - [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
 - [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
 - [2-common](https://github.com/iiab/iiab/tree/master/roles/2-common)
@@ -130,19 +131,19 @@ Specifically, Ansible installs Internet-in-a-Box starting with 0-init, followed 
 
 Click on Stages 1 to 9 above for descriptions of their specific purposes.
 
-At runtime (to build up your Internet-in-a-Box server) Ansible gathers system information making it available (as 'facts') and combines this with Ansible 'variables' to guide the installation process. The execution follows a sequence of cascading steps:
+In summary, Ansible gathers system info (making it available as Ansible 'facts'), and combines this with Ansible 'variables', to guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
 
-1. Bash script `./iiab-install` uses Ansible to run `/opt/iiab/iiab/iiab-stages.yml`
+1. Bash script [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab) uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
 
-2. `iiab-stages.yml` calls 9+ aggregate roles (AKA stages, these are the numbered directories above, in /opt/iiab/iiab/roles) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the network role can also later be run using `./iiab-network`)
+2. `iiab-stages.yml` calls 9+ stages (these are the numbered directories above, in /opt/iiab/iiab/roles) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the [network](https://github.com/iiab/iiab/tree/master/roles/network) role can also later be run using [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
 
-3. Each aggregate role AKA stage has a `<role>/tasks/main.yml` (formerly `<role>/meta/main.yml`) to invoke all needed roles and tasks.
+3. Each stage has a `<role>/tasks/main.yml` (formerly &lt;role&gt;/meta/main.yml) to invoke all needed roles and tasks.
 
 Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
 
-Please also review "What is Ansible and what version should I use?" at http://FAQ.IIAB.IO
+Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
 
-Take a look inside IIAB's script that installs the very latest Ansible release: https://github.com/iiab/iiab/blob/master/scripts/ansible
+For details on how IIAB installs the very latest Ansible, take a look inside: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
 ## Low-Bandwidth Screen Sharing
 
