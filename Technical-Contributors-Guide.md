@@ -38,7 +38,7 @@ If you're a more advanced developer, you can also consider [building Internet-in
 
 ## :hammer: Requirements
 
-* Hardware: A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/Mac (Intel chip)/Virtual Machine (VM)
+* Hardware: A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM
 * OS: A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
 * A Text Editor like [nano](https://www.nano-editor.org/)
 <!--* Linux Terminal-->
