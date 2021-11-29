@@ -26,7 +26,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 You can install IIAB on x86_64 PCs/laptops and Raspberry Pi 3, 3 B+, 4 or 400.  Or you can use a VirtualBox VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
-Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you transfer a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
+Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
 Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  You might also want to review Internet-in-a-Box's [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
