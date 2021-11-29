@@ -143,7 +143,7 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 
 Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
 
-For details on how IIAB installs the very latest Ansible, take a look in: https://github.com/iiab/iiab/blob/master/scripts/ansible
+For details on how IIAB installs the very latest Ansible, take a look in: [/opt/iiab/iiab/scripts/iiab](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 
 ## Low-Bandwidth Screen Sharing
 
