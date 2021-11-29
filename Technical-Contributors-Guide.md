@@ -135,7 +135,7 @@ In summary, Ansible gathers system info (making it available as Ansible 'facts')
 
 1. Bash script [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab) uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
 
-2. `iiab-stages.yml` calls 9+ stages (these are the numbered directories above, in /opt/iiab/iiab/roles) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the [network](https://github.com/iiab/iiab/tree/master/roles/network) role can also later be run using [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
+2. `iiab-stages.yml` calls 9+ stages (these are the numbered directories above, in [/opt/iiab/iiab/roles](https://github.com/iiab/iiab/tree/master/roles)) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the [network](https://github.com/iiab/iiab/tree/master/roles/network) role can also later be run using [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
 
 3. Each stage has a `<role>/tasks/main.yml` (formerly &lt;role&gt;/meta/main.yml) to invoke all needed roles and tasks.
 
@@ -143,7 +143,7 @@ Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-A
 
 Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
 
-For details on how IIAB installs the very latest Ansible, take a look inside: https://github.com/iiab/iiab/blob/master/scripts/ansible
+For details on how IIAB installs the very latest Ansible, take a look in: https://github.com/iiab/iiab/blob/master/scripts/ansible
 
 ## Low-Bandwidth Screen Sharing
 
