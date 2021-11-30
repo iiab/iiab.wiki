@@ -1,9 +1,11 @@
-### **_A small compassionate act enlarges the scope of community ~ Mary Anne Radmacher_**
-<!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
-
 # Technical Contributors Guide
 
 This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
+
+<img style="float: right;" src="https://download.iiab.io/content/axim-ghana-2015m.jpg">
+
+### **_A small compassionate act enlarges the scope of community ~ Mary Anne Radmacher_**
+<!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
 
 # Table of Contents
 
