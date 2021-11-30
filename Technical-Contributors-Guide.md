@@ -182,4 +182,4 @@ Give a ⭐️ if you like this project!
 
 ## Acknowledgements
 
-Some parts of this document are taken from the previous [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide).
+Profound thanks to [Arky](https://github.com/arky) who inspired and wrote the original [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide) in 2017.
