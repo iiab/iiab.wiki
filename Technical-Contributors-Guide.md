@@ -97,7 +97,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ## Understanding Ansible
 
-IIAB uses [Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) (similar to Puppet, but acquired by Red Hat in October 2015) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format. An example IIAB role is `1-prep` (Stage 1) here: 
+IIAB uses [Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
 
 ```
 ├── roles
@@ -131,13 +131,13 @@ Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 t
 
 Click on Stages 1 to 9 above for descriptions of their specific purposes.
 
-In summary, Ansible gathers system info (making it available as Ansible 'facts'), and combines this with Ansible 'variables', to guide IIAB's software installation process. Execution follows a sequence of cascading steps:
+In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (using Ansible [facts](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html)) to set Ansible variables, which guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
 
-1. The bash script, [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab), uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
+1. The bash script [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab) uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
 
 2. `iiab-stages.yml` calls 9+ stages (these are the numbered directories above, in [/opt/iiab/iiab/roles](https://github.com/iiab/iiab/tree/master/roles)) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the [network](https://github.com/iiab/iiab/tree/master/roles/network) role can also later be run using [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
 
-3. Each stage has a `<role>/tasks/main.yml` (formerly &lt;role&gt;/meta/main.yml) to invoke all needed roles and tasks.
+3. Each stage has a `<role>/tasks/main.yml` <!--(formerly &lt;role&gt;/meta/main.yml)--> to invoke all needed roles and tasks.
 
 Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
 
