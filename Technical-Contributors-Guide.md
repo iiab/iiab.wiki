@@ -34,9 +34,9 @@ Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Inte
 
 Before you install IIAB: please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage, and network requirements for your platform.  Also, note that downloading content might take a long time on slower Internet connections.
 
-_To begin, most implementers should use IIAB's 1-line installer at: https://download.iiab.io_
+_To begin, most people should use IIAB's 1-line installer at: https://download.iiab.io_
 
-If you're a more advanced developer, you can also consider [building Internet-in-a-Box from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
+If you're an advanced developer, you can also consider [building IIAB from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
 ## :hammer: Requirements
 
