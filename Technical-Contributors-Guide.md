@@ -13,7 +13,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
-   2. [Install IIAB on Linux Mint](#install-iiab-on-linux-mint)
+   2. [Install IIAB on an old PC](#install-iiab-on-an-old-pc)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
 5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
@@ -67,10 +67,10 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    6. Reboot by running: `sudo reboot`
 7. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
-### Install IIAB on Linux Mint
+### Install IIAB on an old PC
 <!--(or another Linux OS with a graphical desktop)-->
 
-1. Install a fresh copy of the latest [Linux Mint](https://linuxmint.com/) OS onto your PC.
+1. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [amd64 Debian](https://www.debian.org/distrib/netinst) onto any 64-bit PC.
 2. Open a Terminal on this PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
