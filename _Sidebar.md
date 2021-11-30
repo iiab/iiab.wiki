@@ -7,7 +7,7 @@
   * [Menuing](./IIAB-Menuing)
   * [Maps](./IIAB-Maps)
   * [Architecture](./IIAB-Architecture)
-  * [Contributors Guide](./IIAB-Contributors-Guide)
+  * [Contributors Guide](./Technical-Contributors-Guide)
 * Raspberry Pi Images
   * [Summary](./Raspberry-Pi-Images:-Summary)
   * [Features](./Raspberry-Pi-Images:-Features)
