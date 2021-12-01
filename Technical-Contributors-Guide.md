@@ -1,4 +1,4 @@
-# Technical Contributors Guide
+<!--# Technical Contributors Guide-->
 
 This document is a step-by-step guide on how to install and get to know [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) software.  <!--The guide describes how to download packages, install software, and so on.-->  We encourage all potential contributors to use this guide to try out IIAB!
 
