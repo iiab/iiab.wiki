@@ -40,9 +40,10 @@ If you're an advanced developer, you can also consider [building IIAB from scrat
 
 ## :hammer: Requirements
 
-* Hardware: A recent $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM
-* OS: A recent version of Ubuntu, Debian, Linux Mint or Raspberry Pi OS
-* A Text Editor like [nano](https://www.nano-editor.org/docs.php)
+* Hardware: A $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM
+* OS: A very recent version of Raspberry Pi OS, Ubuntu, Linux Mint or Debian
+* A [very basic understanding of Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) will help!
+<!--* A Text Editor like [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
 
 ## :construction_worker: Getting Started Examples
