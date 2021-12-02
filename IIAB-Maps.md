@@ -1,6 +1,6 @@
 # Internet-in-a-Box (IIAB) Maps
 
-[Internet-in-a-Box](http://Internet-in-a-Box.org) (IIAB) Maps are like Google Maps but better, for schools especially, as they work offline (including satellite photos!) and avoid all the advertising.
+[Internet-in-a-Box (IIAB)](https://Internet-in-a-Box.org) Maps are like Google Maps but better, for schools especially, as they work offline (including satellite photos!) and avoid all the advertising.
 
 INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, please get in touch below.
 
