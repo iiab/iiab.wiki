@@ -69,7 +69,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
-   - [Beautify your IIAB home page](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
+   - [Beautify your IIAB home page](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
    - Click on **Content Item List** to reorder the Content Packs and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
 
 7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
@@ -101,7 +101,7 @@ IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.
 
 Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
 
-_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F), so we can explain more!_
 
 ## Where are IIAB Maps stored?
 
@@ -121,7 +121,7 @@ An example (generally containing many gigabytes!) would have been:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-_If you too are a map hacker interested in contributing, please [contact us](http://wiki.laptop.org/go/IIAB/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
+_If you too are a map hacker interested in contributing, please [contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F), so we can explain more._
 
 ## Known Issues ##
 
