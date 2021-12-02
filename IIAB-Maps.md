@@ -11,7 +11,7 @@ INVITATION: If you can help ongoing efforts to polish maps for children in offli
    - Central America & the Caribbean
    - Spanish-speaking Regions
    - World to Zoom 10 &mdash; 2.73 GB
-   - The Entire World &mdash; 80.48 GB ([Live Demo Coming Soon!](http://iiab.me/maps))
+   - The Entire World &mdash; 80.48 GB ([Live Demo!](http://iiab.me/maps))
 
    Every IIAB Map Pack includes:
 
