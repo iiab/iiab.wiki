@@ -13,7 +13,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
-   2. [Install IIAB on an old PC](#install-iiab-on-an-old-pc)
+   2. [Install IIAB on an old laptop/PC](#install-iiab-on-an-old-laptoppc)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
 5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
@@ -68,18 +68,19 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    6. Reboot by running: `sudo reboot`
 7. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
-### Install IIAB on an old PC
+### Install IIAB on an old laptop/PC
 <!--(or another Linux OS with a graphical desktop)-->
 
-1. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [amd64 Debian](https://www.debian.org/distrib/netinst) onto any 64-bit PC.
-2. Open a Terminal on this PC, to run these commands:
+1. Most any laptop or PC from the past decade should work (verify that its CPU is x86-64, also known as amd64).
+2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [amd64 Debian](https://www.debian.org/distrib/netinst) onto the laptop/PC.
+3. Open a Terminal on the laptop/PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
    3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
    4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  See also: [How to Find your [IIAB's] IP Address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
    6. Reboot by running: `sudo reboot`
-3. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+4. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Install IIAB on a Virtual Machine
 
