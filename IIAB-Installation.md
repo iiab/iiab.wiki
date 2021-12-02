@@ -28,9 +28,9 @@
 
 Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
-1. Configure [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) (choose apps/services, etc)<!--the Server - Set Parameters and Enable Apps/Services-->
+1. Configure [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) (choose apps/services, etc)<!--the Server - Set Parameters and Enable Apps/Services-->
 2. [Install the Software](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch)
-3. [Add Content](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)
+3. [Add Content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)
 
 We've come a long way since our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14.
 <!--For more customized IIAB installs however, please watch our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14, and continue reading below.-->
@@ -100,9 +100,9 @@ Here is the complete list of the steps required.  Some may already be done.
 
    mkdir -p /etc/iiab/
    cd /opt/iiab/iiab/vars/
-   # cp local_vars_min.yml /etc/iiab/local_vars.yml
+   # cp local_vars_small.yml /etc/iiab/local_vars.yml
    cp local_vars_medium.yml /etc/iiab/local_vars.yml
-   # cp local_vars_big.yml /etc/iiab/local_vars.yml
+   # cp local_vars_large.yml /etc/iiab/local_vars.yml
 
    # PLEASE EXAMINE local_vars.yml CAREFULLY (AND MODIFY AS NEC) *BEFORE*
    # RUNNING ./iiab-install (BELOW) AS THIS CAN TAKE A COUPLE HOURS!
@@ -125,13 +125,13 @@ Here is the complete list of the steps required.  Some may already be done.
    # Installs Dynamic Menuing for /library/www/html/home/index.html
 ```
 
-STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](http://wiki.laptop.org/go/IIAB/local_vars_min.yml), [~12 server apps](http://wiki.laptop.org/go/IIAB/local_vars.yml), or [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml))
+STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](https://github.com/iiab/iiab/vars/local_vars_small.yml), [~12 server apps](https://github.com/iiab/iiab/vars/local_vars.yml), or [~30 server apps](https://github.com/iiab/iiab/vars/local_vars_large.yml))
 
 ```
    curl d.iiab.io/install.txt | sudo bash
 ```
 
-_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a MIN-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("BIG-sized") if you want to experiment with the more full suite of [~20 server apps](http://wiki.laptop.org/go/IIAB/local_vars_big.yml).  Please review the [comparison table](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
+_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~20 server apps](https://github.com/iiab/iiab/vars/local_vars_large.yml).  Please review the [comparison table](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
@@ -156,7 +156,7 @@ As explained in the above "curl" script, a reboot is generally necessary before 
    ./iiab-install --reinstall
 ```
 
-Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.laptop.org/go/IIAB/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
+Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.iiab.io/go/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
 
 _Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._
 
@@ -271,7 +271,7 @@ _If you're new to the Admin Console, please read "What are the default passwords
 
 The first time you sign into the Admin Console would be the best time to change the password.  Select the Utilities menu option and the first item, change password.  Fill in the form and click Change Password.
 
-_Please also read about and take seriously [Internet-in-a-Box security practices](http://wiki.laptop.org/go/IIAB/Security)._
+_Please also read about and take seriously [Internet-in-a-Box security practices](http://wiki.iiab.io/go/Security)._
 
 ### Configure Menu
 
@@ -301,7 +301,7 @@ The IIAB installation attempts to determine the network topology based on the nu
 
 ### Enable Services
 
-It's best to choose your IIAB Apps (services) prior to installing IIAB, by configuring [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F), as the 1-line installer asks you to do.
+It's best to choose your IIAB Apps (services) prior to installing IIAB, by configuring [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F), as the 1-line installer asks you to do.
 
 Some of these apps/service can also be enabled after IIAB software is installed, by checking boxes in Admin Console (http://box.lan/admin) -> Configure menu -> Enable Services.
 
@@ -313,7 +313,7 @@ _If you're new to the Admin Console, please read "What are the default passwords
 
 ## Add Content
 
-**Please see "[How do I customize my Internet-in-a-Box home page?](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://d.iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
+**Please see "[How do I customize my Internet-in-a-Box home page?](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://d.iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
 
 Since IIAB/XSCE 6.0, many kinds of content can be downloaded and installed through your IIAB server's Admin Console (http://box.lan/admin).
 
