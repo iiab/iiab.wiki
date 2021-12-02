@@ -125,13 +125,13 @@ Here is the complete list of the steps required.  Some may already be done.
    # Installs Dynamic Menuing for /library/www/html/home/index.html
 ```
 
-STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](https://github.com/iiab/iiab/vars/local_vars_small.yml), [~12 server apps](https://github.com/iiab/iiab/vars/local_vars.yml), or [~30 server apps](https://github.com/iiab/iiab/vars/local_vars_large.yml))
+STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml), [~12 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars.yml), or [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml))
 
 ```
    curl d.iiab.io/install.txt | sudo bash
 ```
 
-_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~20 server apps](https://github.com/iiab/iiab/vars/local_vars_large.yml).  Please review the [comparison table](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
+_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
