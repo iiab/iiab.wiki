@@ -9,7 +9,7 @@ For each of the systems, after the normal install process, you can create a file
 The first steps are the same for each system:
    
 1. Open the browser you normally use.
-2. Click on https://www.raspberrypi.org/downloads/
+2. Click on https://www.raspberrypi.com/software/
 3. Download the package for your OS.
 4. The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.
  
