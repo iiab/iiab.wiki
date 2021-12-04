@@ -85,7 +85,10 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 ### Install IIAB on a Virtual Machine
 
 1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) onto Windows, Mac or Linux. 
-   - **M1 Mac Warning**: As of November 2021, VirtualBox does not run on M1 Macs.  Additionally, content such as Wikipedia (all ZIM files) does not work on M1 Macs, no matter what virtualization product you use (Parallels, UTM or Multipass).  See [#3039](https://github.com/iiab/iiab/issues/3039) for more details.
+   - **M1 Mac Warning and Option**: 
+     * As of November 2021, VirtualBox does not run on M1 Macs.  Additionally, content such as Wikipedia (all ZIM files) does not work on M1 Macs, no matter what virtualization product you use (Parallels, UTM or Multipass).  See [#3039](https://github.com/iiab/iiab/issues/3039) for more details. 
+     * As an alternative, we recommend installing IIAB onto an SD card via the [Raspberry Pi Imager](https://www.raspberrypi.org/downloads.../) as Intel binaries under emulation with Rosetta 2 do work! You can install Rosetta 2 by running "softwareupdate --install-rosetta" at the Terminal command line. See [rpi-imager #235](https://github.com/raspberrypi/rpi-imager/issues/235) for more details.
+
 2. Download and install a Virtual Machine (VM) that contains a [very recent version of Ubuntu, Debian, or Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you have created your own VM by freshly installing an appropriate OS:
    - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
    - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
