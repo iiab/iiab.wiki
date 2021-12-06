@@ -1,4 +1,4 @@
-## Which Raspberry Pi OS Image should I use for **Internet In A Box** (IIAB)?
+## Which OS should I use with IIAB, on my Raspberry Pi?
 
 **_APOLOGIES THIS PAGE IS STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
 
