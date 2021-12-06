@@ -4,7 +4,7 @@
 
 **_UPDATES EMERGING @ https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary_**
 
-**_THIS PAGE SHOULD BE UPDATED IN DECEMBER 2021._**
+**_THIS PAGE SHOULD BE REFINED FOR 2022!_**
 
 ### Raspberry Pi OS Lite
  
