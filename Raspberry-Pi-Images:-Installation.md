@@ -1,17 +1,20 @@
 ## Installing Raspberry Pi Imager
 
-#### Introduction -- Windows, macOS, Linux
+#### Instructions-- Windows, Linux or macOS
 
-Each of the three major Operating Systems has standard methods of adding programs.  The Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems.  This page explains the steps that are similar in some respects, but also particular to each OS.
+<!--Each of the three major Operating Systems has standard methods of adding programs.  The Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems.  This page explains the steps that are similar in some respects, but also particular to each OS.
 
-For each of the systems, after the normal install process, you can create a file, with the proper contents for your OS, placed in the correct place, which adds the IIAB images to the ones made available by the Raspberry Pi Foundation.
+For each of the systems, after the normal install process, you can create a file, with the proper contents for your OS, placed in the correct place, which adds the IIAB images to the ones made available by the Raspberry Pi Foundation.-->
 
-The first steps are the same for each system:
+Raspberry Pi OS does not require that you browse/download Raspberry Pi Imager (if fact it may be pre-installed, but if not see [below](#Linux)).
+
+On Windows, Ubuntu for x86, or macOS:
    
-1. Open the browser you normally use.
+1. Open your browser.
 2. Go to: https://www.raspberrypi.com/software/
 3. Download **Raspberry Pi Imager** for your OS.
-4. Open the downloaded file to install it!<!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
+4. Open the downloaded file to install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
+5. _Raspberry Pi Imager needs to be run in a special way &mdash; follow the precise instructions for your OS below!_
  
 #### Windows
 
