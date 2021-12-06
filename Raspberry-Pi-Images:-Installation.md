@@ -76,5 +76,6 @@ The "parent" (images.json, sourced from os_list_imagingutility.json) only needs 
 The two "child" .json files must be re-generated every time IIAB publishes a new image, using techniques outlined here: (e.g. this happens every few of months, typically soon after an IIAB release)
 
 - https://github.com/iiab/iiab/issues/2446
+- https://github.com/iiab/iiab/issues/3060 _[December 2021 simplification]_
 - https://github.com/iiab/iiab-factory/pull/113
 - https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager
