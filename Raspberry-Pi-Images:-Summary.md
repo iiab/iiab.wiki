@@ -21,24 +21,24 @@ Additional tips below, if this is your first time!
 
 2. Image Choices: [For more information — Which Image is for Me?](./Raspberry-Pi-Images:-Features)
 
-| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [APOLOGIES [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS. ] | GUI | Features                                          |
+| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://wiki.laptop.org/go/IIAB/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Released | Raspberry Pi OS | Graphical Desktop | 32 | Medium | 11.3 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | Yes | GUI easier for beginners              |
-| Released | Raspberry Pi OS | Lite | 32 | Min | 4.5 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Uses less RAM and SD card |
-| Released | Raspberry Pi OS | Lite | 32 | Medical | 3.6 GB | 3-4 for now? (RPi 3 B+ & 4) or 10 (RPi Zero W & 3) | No | Medical Edition, designed for RPi Zero W |
-| Experimental | Ubuntu 20.04 | Server | 64 | Min | 7.3 GB | 15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_ | No | USED TO BE ~10% Faster (64-bit) | 
+| Released | Raspberry Pi OS | Graphical Desktop | 32 | MEDIUM | 12G (3.5G .zip) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | Yes | GUI easier for beginners              |
+| Released | Raspberry Pi OS | Lite | 32 | SMALL | 7.8G (1.9G .zip) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | No | Uses less RAM and SD card |
+| Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 5.2G (1.2G .zip) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for RPi Zero W |
+| Experimental **[OBSOLETE]** | Ubuntu 20.04 | Server | 64 | SMALL | 7.3 GB | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | No | USED TO BE ~10% Faster (64-bit) | 
 
-3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command-line parameter, that puts installable IIAB images in the top-level **"CHOOSE OS"** selection list.)  It is very easy to use:
+3. Run **iiab-imager** to start ```rpi-imager```.  (The **iiab-imager** script calls ```rpi-imager``` with an additional command-line parameter, that puts installable IIAB images in the top-level **CHOOSE OS** selection list.)  It is very easy to use:
 
-    1. In most situations, just "CHOOSE OS", then "CHOOSE SD CARD", and finally "WRITE".
+    1. In most situations, just **CHOOSE OS**, then **CHOOSE SD CARD**, and finally **WRITE**.
     2. If you do not see the IIAB image that you would like to load, there is an option at the bottom of the top menu which lets you use the file chooser provided by your Operating System.  But it has more steps:
 
         1. You must download the image zip file (There are custom images listed at the bottom of this page, and in other IIAB documentation.  And there is a search function at archive.org).  <!--(https://www.raspberrypi.com/software/operating-systems/) page.-->
-        2. Click on **Choose OS**, then scroll down to **Use Custom**, and navigate to the downloaded image file.
+        2. Click on **CHOOSE OS**, then scroll down to **Use custom**, and navigate to the downloaded .img (or similar) file.
 
 4. Put the microSD card in your Raspberry Pi, then turn it on.
 5. Use a laptop to look for the WiFi SSID "Internet in a Box" and connect to it.
 6. Browse to: http://box.lan
 7. On a Mac or Linux, you can ssh into the Raspberry Pi with `ssh iiab-admin@box.lan` (using username/password iiab-admin/g0adm1n).  On a Windows machine, download and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to do the same.
 8. Run ```sudo su -``` to become root.
-9. Then change the iiab-admin password with the command ```passwd iiab-admin``` &mdash; likewise you can create a root password with ```passwd root```.
+9. Then change the iiab-admin password with the command ```passwd iiab-admin``` &mdash; likewise you can create a root password with: ```passwd root```
