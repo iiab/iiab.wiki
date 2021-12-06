@@ -80,3 +80,5 @@ The two "child" .json files must be re-generated every time IIAB publishes a new
 - https://github.com/iiab/iiab-factory/pull/113
 - https://github.com/iiab/iiab-factory/pull/199 _[December 2021 simplification]_
 - https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager
+- https://downloads.raspberrypi.org/os_list_imagingutility.json _[Last modified 2021-05-28]_
+- https://downloads.raspberrypi.org/os_list_imagingutility_v2.json _[Last modified 2021-12-02]_
