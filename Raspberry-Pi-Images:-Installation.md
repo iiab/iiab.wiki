@@ -1,4 +1,4 @@
-## Installing RPI-IMAGER
+## Installing Raspberry Pi Imager
 
 #### Introduction -- Windows, macOS, Linux
 
@@ -9,54 +9,57 @@ For each of the systems, after the normal install process, you can create a file
 The first steps are the same for each system:
    
 1. Open the browser you normally use.
-2. Click on https://www.raspberrypi.com/software/
-3. Download the package for your OS.
-4. The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.
+2. Go to: https://www.raspberrypi.com/software/
+3. Download **Raspberry Pi Imager** for your OS.
+4. Open the downloaded file to install it!<!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
  
 #### Windows
 
-1. In File Manager, double-click on the downloaded **rpi-image.exe** file.  This will start the install process.
-2. On my Windows 10 machine, after doing the install process, there is a new **rpi-imager** icon in the Start menu.
-3. The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press enter (make sure you include the quotes):
-```
+1. In File Manager, double-click on the downloaded file (e.g. **imager-1.6.2.exe**) to install it.
+2. **Raspberry Pi Imager** should now be in your Windows Start menu, however you need to start it in a different way!  <!--On my Windows 10 machine, after doing the install process, there is a new-->
+3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command: (make sure you include the quotes!)
+   ```
    "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.io/fast.json
-```
-4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image.  There are easier ways:
+   ```
+<!--4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image.  There are easier ways:
 
     1. Put the above command in an "iiab-imager.bat" or "iiab-imager.cmd" file, and you can navigate to it in File Explorer and double click it.
     2. Another approach is to pin rpi-imager to the task bar and then edit the icon adding the "--repo ..." clause.
     3. If you put your **iiab-imager.bat** or .cmd file in C:\Windows, which is always in your path, you only need to type "iiab-imager" at the command prompt (get a command prompt by clicking the Start menu > Run, then type "cmd" -- or click on Command / Command Prompt in your Start menu).
-    4. Success is verified when you see the big red rpi-imager window appears: click on "OS", and you should see an "IIAB" menu at the top of the list.
+    4. Success is verified when you see the big red rpi-imager window appears: click on "OS", and you should see an "IIAB" menu at the top of the list.-->
 
 #### Linux
  
-1. Open a terminal.  Depending on the flavor of Linux, try "Applications" -> "System" -> "Terminal".
-2. Use the APT package manager:
-``` 
+1. Open a Terminal.  Depending on the flavor of Linux, try "Applications" -> "System" -> "Terminal".
+2. On Raspberry Pi OS, downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`
+3. Or on 64-bit Ubuntu, run:
+   ```
    cd ~/Downloads
-   apt install ./rpi-imager
-```
-3. On my Ubuntu machine, this placed the **rpi-imager** in /usr/bin/rpi-imager.  This directory is usually in the path for the operating system.  This means that you can type **rpi-imager** located in any directory, and it will start up.
-4. But we are going to put a little shell script into /usr/local/sbin/ which calls **rpi-imager** with a parameter which adds the IIAB menu items to the ones supplied by the Raspberry Pi Foundation.
-5. Use the text editor that your are familiar with to create a /usr/local/sbin/iiab-imager with the following contents -- (make the file executable "sudo chmod 755 /usr/local/sbin/iiab-imager"):
-```
+   sudo apt install ./imager_1.6.2_amd64.deb    # ADJUST VERSION NUMBER AS NECESSARY!
+   ```
+4. Check that it's now install at: **/usr/bin/rpi-imager**
+5. Run: `sudo rpi-imager --repo http://iiab.io/fast.json`
+<!--  This directory is usually already in your path.  That means that you can type **rpi-imager** located in any directory, and it will start up.
+5. But we are going to put a little shell script into /usr/local/sbin/ which calls **rpi-imager** with a parameter which adds the IIAB menu items to the ones supplied by the Raspberry Pi Foundation.
+6. Use the text editor that your are familiar with to create a /usr/local/sbin/iiab-imager with the following contents -- (make the file executable "sudo chmod 755 /usr/local/sbin/iiab-imager"):
+   ```
    #!/bin/bash
    # start up the rpi-imager and specify a root repo
 
    /usr/bin/rpi-imager --repo http://iiab.io/fast.json
-```
-6. Test your script.  Type ```iiab-imager```, and click on **OS**.  Success is indicated if the top menu item is an IIAB item.
+   ```
+7. Test your script.  Type ```iiab-imager```, and click on **OS**.  Success is indicated if the top menu item is an IIAB item.-->
 
 #### macOS
 
-1. Open the downloaded ```imager.dmg``` in **Finder** by double clicking on it.
-2. In the Mac world, dragging the rpi-imager into the **Applications** folder is the normal step.
-3. Execute the following lines by cutting and pasting into a terminal window (on my Mac the **Terminal.app** is in the Applications/utilities folder -- (then make the file executable "sudo chmod 755 /usr/local/bin/iiab-imager").
-```
+1. Open the downloaded file (e.g. ```imager-1.6.2.dmg```) in **Finder** by double clicking on it.
+2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
+3. Run these 2 commands in a **Terminal** window: (**Terminal.app** should be Applications/Utilities &mdash; if you want to use it often, drag **Terminal.app** to the menu bar at the top of your screen)
+   ```
    sudo echo "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.io/fast.json" > /usr/local/bin/iiab-imager
-```
-4. If you are wanting to use imager frequently, I find it convenient to drag the **Terminal.app** to the task bar so that it is easily available.
-5. In the terminal, you will need to type ```iiab-imager```.
+   sudo chmod 755 /usr/local/bin/iiab-imager
+   ```
+4. Open a **Terminal** and run this command: `iiab-imager`
 
 #### How it Works
 
