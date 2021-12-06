@@ -19,7 +19,7 @@ The first steps are the same for each system:
 2. On my Windows 10 machine, after doing the install process, there is a new **rpi-imager** icon in the Start menu.
 3. The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press enter (make sure you include the quotes):
 ```
-   "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.me/images.json
+   "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.io/fast.json
 ```
 4. This cut and paste to the command line is great for exploration, but it requires finding this page again to do the cut and paste whenever you want an IIAB image.  There are easier ways:
 
@@ -43,7 +43,7 @@ The first steps are the same for each system:
    #!/bin/bash
    # start up the rpi-imager and specify a root repo
 
-   /usr/bin/rpi-imager --repo http://iiab.me/images.json
+   /usr/bin/rpi-imager --repo http://iiab.io/fast.json
 ```
 6. Test your script.  Type ```iiab-imager```, and click on **OS**.  Success is indicated if the top menu item is an IIAB item.
 
@@ -53,12 +53,14 @@ The first steps are the same for each system:
 2. In the Mac world, dragging the rpi-imager into the **Applications** folder is the normal step.
 3. Execute the following lines by cutting and pasting into a terminal window (on my Mac the **Terminal.app** is in the Applications/utilities folder -- (then make the file executable "sudo chmod 755 /usr/local/bin/iiab-imager").
 ```
-   sudo echo "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.me/images.json" > /usr/local/bin/iiab-imager
+   sudo echo "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.io/fast.json" > /usr/local/bin/iiab-imager
 ```
 4. If you are wanting to use imager frequently, I find it convenient to drag the **Terminal.app** to the task bar so that it is easily available.
 5. In the terminal, you will need to type ```iiab-imager```.
 
 #### How it Works
+
+**_[Old explanation from 2020, but this explains how we got here:]_**
 
 There are 3 .json files that make this work.  They are...
 
