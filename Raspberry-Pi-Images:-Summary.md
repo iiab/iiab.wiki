@@ -18,7 +18,7 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
       See [IIAB Image Choices](#iiab-image-choices) (below) for more details of what each image contains.
 
-   2. Click **CHOOSE STORAGE** to specify the microSD card it should write to.
+   2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
 
    3. Click **WRITE** to begin!
 
@@ -50,11 +50,11 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
 7. Open the laptop's browser to: http://box.lan
 
-8. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
+8. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log in to the Raspberry Pi.
 
    - The username is `iiab-admin` and the password is `g0adm1n`
 
-   - If the laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log into `box.lan`).
+   - If the laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log in to `box.lan`).
 
 <!--8. Run `sudo su -` to become root.-->
 
@@ -66,7 +66,7 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
    sudo passwd root
    ```-->
 
-10. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+10. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
 
 ## IIAB Image Choices
 
