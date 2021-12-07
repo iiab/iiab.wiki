@@ -22,7 +22,7 @@ Additional tips below, if this is your first time!
 
 1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
-2. <!--Image Choices: [For more information — Which Image is for Me?]--> Pick 1 of the 3 choices in the table below.  Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features)
+2. Pick 1 of the 3 choices in the table below.  Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
 | Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | GUI | Features                                          |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
