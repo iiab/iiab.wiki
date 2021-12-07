@@ -8,7 +8,7 @@
 
 If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images:-Summary_).
 
-The pros and cons (below) serve as a supplement to the above instructions.
+The pros and cons (below) serve as a supplement to the above.
 
 Finally, see also [What OS should I use?](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use?) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO), and the longer [IIAB Platforms](./IIAB-Platforms) document.
 
