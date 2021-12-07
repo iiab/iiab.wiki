@@ -69,7 +69,7 @@ If you happen to be running Raspberry Pi OS (with desktop) you do not need to br
 
 ## How it Works
 
-**_[Old explanation from 2020, but this explains how we got here:]_**
+**_[Old explanation from mid-2020, but this explains how we got here:]_**
 
 There are 3 .json files that make this work.  They are...
 
