@@ -4,6 +4,8 @@
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
+(Note that IIAB images are sometimes a few months out of date.  If you prefer to install the very latest IIAB software, that too is very easy — check out our [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide).)
+
 ## Install an IIAB Image
 
 1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
@@ -65,13 +67,6 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
    ```-->
 
 10. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
-
-<br>
-
-**_NEW AS OF DECEMBER 2021:<br>
-[TECHNICAL CONTRIBUTORS GUIDE](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)_**
-
-<br>
 
 ## IIAB Image Choices
 
