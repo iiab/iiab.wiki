@@ -72,9 +72,9 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
 Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
-| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | GUI | Features                                          |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Released | Raspberry Pi OS | Graphical Desktop | 32 | MEDIUM | 3.4G .zip (12G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | Yes | GUI easier for beginners              |
-| Released | Raspberry Pi OS | Lite | 32 | SMALL | 1.8G .zip (7.8G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Uses less RAM and SD card |
-| Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for Raspberry Pi Zero W |
+| OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | Graphical Desktop | Features                                          |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Raspberry Pi OS | Graphical Desktop | 32 | MEDIUM | 3.4G .zip (12G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | Yes | Graphical Desktop easier for beginners              |
+| Raspberry Pi OS | Lite | 32 | SMALL | 1.8G .zip (7.8G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Uses less RAM and SD card |
+| Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for Raspberry Pi Zero W |
 <!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
