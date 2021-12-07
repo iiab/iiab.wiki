@@ -31,18 +31,18 @@ Additional tips below, if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for RPi Zero W |
 | <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> | 
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent **iiab-imager** shortcut, that puts installable IIAB images into the **CHOOSE OS** selection list.)  It's very easy to use:
+3. Run `rpi-imager --repo http://iiab.io/fast.json` (or create an equivalent shortcut, and name it **iiab-imager**).  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
-    1. In most situations, just click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD**, and finally **WRITE**.
-    2. If you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
+    1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
+    2. Or, if you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
         1. First download the IIAB image zip file that you want (there is a search function at Archive.org that can be extremely useful).
         2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
 4. Put the completed microSD card in your Raspberry Pi, then turn it on.
-5. Use a laptop to look for the WiFi SSID "Internet in a Box" and connect to it.
+5. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
 6. Browse to: http://box.lan
-7. On a Mac or Linux, you can ssh into the Raspberry Pi with a command like `ssh iiab-admin@box.lan` (using username/password iiab-admin/g0adm1n).
+7. On a Mac or Linux, you can ssh into the Raspberry Pi with a command like `ssh iiab-admin@box.lan` (username/password are iiab-admin/g0adm1n).
 
    On Windows, download [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to use ssh.
 8. Run `sudo su -` to become root.
