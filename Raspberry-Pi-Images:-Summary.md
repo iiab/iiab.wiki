@@ -20,7 +20,7 @@ Additional tips below, if this is your first time!
 
 ## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
-1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
+1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
 2. Pick 1 of the 3 choices in the table below.  Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
