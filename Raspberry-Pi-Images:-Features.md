@@ -39,7 +39,7 @@
 3. If used as a teacher's computer at the front of the classroom, it's use as a regular computer might might unintentionally contribute to less reliable server performance for the whole classroom.
 <!--4. The Raspberry Pi 3 has been verified to function with 24 WiFi clients, but on Raspberry Pi 3 B+ and Raspberry Pi 4 the limit appears to be 18 connections.-->
 
-## Ubuntu
+## Ubuntu on Raspberry Pi
 
 ### Pros
 
