@@ -1,6 +1,6 @@
-## Installing Raspberry Pi Imager
+## Install Raspberry Pi Imager
 
-#### Instructions-- Windows, Linux or macOS
+#### Instructions &mdash; Windows, Linux or macOS
 
 <!--Each of the three major Operating Systems has standard methods of adding programs.  The Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems.  This page explains the steps that are similar in some respects, but also particular to each OS.
 
@@ -13,8 +13,8 @@ On Windows, Ubuntu for x86, or macOS:
 1. Open your browser.
 2. Go to: https://www.raspberrypi.com/software/
 3. Download **Raspberry Pi Imager** for your OS.
-4. Open the downloaded file to install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
-5. _Raspberry Pi Imager needs to be run in a special way &mdash; follow the precise instructions for your OS below!_
+4. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
+5. _Raspberry Pi Imager needs to be run in a special way &mdash; so you can burn IIAB onto a microSD card &mdash; follow the precise instructions for your OS below!_
  
 #### Windows
 
