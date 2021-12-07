@@ -34,10 +34,10 @@ Additional tips below, if this is your first time!
 3. Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent **iiab-imager** shortcut, that puts installable IIAB images into the **CHOOSE OS** selection list.)  It's very easy to use:
 
     1. In most situations, just click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD**, and finally **WRITE**.
-    2. If you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu for custom images:
+    2. If you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
         1. First download the IIAB image zip file that you want (there is a search function at Archive.org that can be extremely useful).
-        2. Click on **CHOOSE OS**, then scroll down to **Use custom**, and navigate to the downloaded `.zip`, `.img` or similar ISO-like file.
+        2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
 4. Put the completed microSD card in your Raspberry Pi, then turn it on.
 5. Use a laptop to look for the WiFi SSID "Internet in a Box" and connect to it.
