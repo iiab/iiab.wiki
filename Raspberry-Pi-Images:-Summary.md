@@ -1,4 +1,4 @@
-# Raspberry Pi Images
+# IIAB Images for Raspberry Pi
 
 [Raspberry Pi Imager (rpi-imager)](https://www.raspberrypi.com/software/) was introduced in [March 2020](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/), and makes it incredibly easy to install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) on a Raspberry Pi.
 
@@ -17,7 +17,7 @@ _You may need a [microSD card reader](https://www.amazon.com/Best-Sellers-Comput
 
 Additional tips below, if this is your first time!
 
-### Steps to Install an Image on a Raspberry Pi
+## Steps to Install an Image on a Raspberry Pi
 
 1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
