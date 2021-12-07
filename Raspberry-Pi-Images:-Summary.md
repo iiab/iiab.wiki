@@ -50,13 +50,13 @@ Additional tips below (Steps 5. to 10. especially) if this is your first time!
 
 5. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
 
-6. Browse to: http://box.lan
+6. Open the laptop's browser to: http://box.lan
 
-7. On a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
+7. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
 
    - The username is `iiab-admin` and the password is `g0adm1n`
 
-   - On Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log into `box.lan`).
+   - If the laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log into `box.lan`).
 
 <!--8. Run `sudo su -` to become root.-->
 
