@@ -6,22 +6,6 @@
 
 **_THIS PAGE SHOULD BE REFINED FOR 2022!_**
 
-## Raspberry Pi OS Lite
- 
-### Pros
-
-1. Best for low-powered hardware like the Raspberry Pi Zero W.
-2. Small Size.  Allows more content to be installed on your microSD card.
-3. IIAB does not compete for memory that might otherwise be used by a Graphical User Interface (GUI).
-4. Raspberry Pi OS supplies a text mode configuration utility (raspi-config) which simplifies many tasks.
-
-### Cons
-
-1. Configuration of operating system requires more knowledge, and more text editing, to set up some of the services.
-2. No Desktop.  Most computer users are familiar with the Desktop supplied by Windows, Mac, or Linux operating systems.
-3. New users will find it more difficult to explore what Raspberry Pi OS offers without a GUI and menus.
-4. If used on a Raspberry Pi Zero W or Zero 2 W, the lower hardware performance might limit the number of clients.
-
 ## Raspberry Pi OS with desktop
 
 ### Pros
@@ -38,6 +22,22 @@
 2. The GUI uses about 200KB of memory.  This was more of an issue with early Raspberry Pi's that had 256MB or 512MB, compared with the Raspberry Pi 4 which comes with 1GB, 2GB, 4GB or 8GB of memory.
 3. If used as a teacher's computer at the front of the classroom, it's use as a regular computer might might unintentionally contribute to less reliable server performance for the whole classroom.
 <!--4. The Raspberry Pi 3 has been verified to function with 24 WiFi clients, but on Raspberry Pi 3 B+ and Raspberry Pi 4 the limit appears to be 18 connections.-->
+
+## Raspberry Pi OS Lite
+ 
+### Pros
+
+1. Best for low-powered hardware like the Raspberry Pi Zero W.
+2. Small Size.  Allows more content to be installed on your microSD card.
+3. IIAB does not compete for memory that might otherwise be used by a Graphical User Interface (GUI).
+4. Raspberry Pi OS supplies a text mode configuration utility (raspi-config) which simplifies many tasks.
+
+### Cons
+
+1. Configuration of operating system requires more knowledge, and more text editing, to set up some of the services.
+2. No Desktop.  Most computer users are familiar with the Desktop supplied by Windows, Mac, or Linux operating systems.
+3. New users will find it more difficult to explore what Raspberry Pi OS offers without a GUI and menus.
+4. If used on a Raspberry Pi Zero W or Zero 2 W, the lower hardware performance might limit the number of clients.
 
 ## Ubuntu on Raspberry Pi
 
