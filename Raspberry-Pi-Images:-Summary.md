@@ -4,19 +4,21 @@
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
-* Start by [installing Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
+## Let's Do It!
+
+* [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
 * _Use a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10) if your computer does not have a slot for SD cards._
-* Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent, as explained in the above installing doc) then:
-  * Click **CHOOSE OS** to pick an IIAB image to install.
-  * Click **CHOOSE STORAGE** to specify the microSD card it should burn to.
-  * Click **WRITE** to burn to the microSD card.
-* After the image has been burned onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux machine.
+* Run `rpi-imager --repo http://iiab.io/fast.json` (or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:
+  * Click **CHOOSE OS** to pick an IIAB image.
+  * Click **CHOOSE STORAGE** to specify the microSD card it should write to.
+  * Click **WRITE** to begin!
+* After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
 * Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 * Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
 
 Additional tips below, if this is your first time!
 
-## Steps to Install an Image on a Raspberry Pi
+## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
 1. Download and install [rpi-imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
