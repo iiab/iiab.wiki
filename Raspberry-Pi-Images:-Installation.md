@@ -1,5 +1,9 @@
 # Install Raspberry Pi Imager
 
+If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images:-Summary_).
+
+The instructions (below) serve as a supplement to the above guide.
+
 ## Instructions &mdash; Windows, Linux or macOS
 
 <!--Each of the three major Operating Systems has standard methods of adding programs.  The Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems.  This page explains the steps that are similar in some respects, but also particular to each OS.
