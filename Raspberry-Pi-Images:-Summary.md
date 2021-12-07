@@ -21,7 +21,7 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
 6. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
 
-Additional tips below (Steps 5. to 10. especially) if this is your first time!
+Additional tips below (Steps 5. to 8. especially) if this is your first time!
 
 ## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
