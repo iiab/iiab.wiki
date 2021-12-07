@@ -17,7 +17,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
 4. [Understanding Ansible](#understanding-ansible)
 5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
-6. [Bug Reports](#bug-reports)
+6. [Report a Bug](#report-a-bug)
 7. [Contributing](#contributing)
 8. [Show Your Support](#show-your-support)
 9. [Acknowledgements](#acknowledgements)
@@ -174,7 +174,7 @@ Instructions:
 5. Type **Ctrl-a ?** for help.
 6. If you want to end the screen sharing session for everyone, run: `exit`
 
-## Bug Reports
+## Report a Bug
 
 Please post bug reports and feature requests to GitHub here:
 
