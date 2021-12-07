@@ -4,7 +4,7 @@
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
-(Note that IIAB images are sometimes a few months out of date.  If you prefer to install the very latest IIAB software, that too is very easy — check out our [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide).)
+(Note that IIAB images are sometimes a few months out-of-date.  If you prefer to install the very latest IIAB software, that too is very easy, if you check out IIAB's new [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide).)
 
 ## Install an IIAB Image
 
