@@ -4,41 +4,36 @@
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
-## Let's Do It!
+## Install an IIAB Image
 
 1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
 
 2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
 
 3. Run `rpi-imager --repo http://iiab.io/fast.json`  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:-->
-   1. Click **CHOOSE OS** to pick an IIAB image.
+
+   1. Click **CHOOSE OS** to pick an IIAB image.  <!--2. Pick 1 of the 3 choices in the table below.-->
+
+      See [IIAB Image Choices](#iiab-image-choices) (below) for more details of what each image contains.
+
    2. Click **CHOOSE STORAGE** to specify the microSD card it should write to.
+
    3. Click **WRITE** to begin!
 
 4. After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
 
 5. Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 
-6. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+<!--Additional tips below (Steps 5. to 8. especially) if this is your first time!-->
 
-Additional tips below (Steps 5. to 8. especially) if this is your first time!
+<!--## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
-## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
+<!--1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)-->
 
-1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
-2. Pick 1 of the 3 choices in the table below.  Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
+<!--3. Run `rpi-imager --repo http://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.-->  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
-| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | GUI | Features                                          |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Released | Raspberry Pi OS | Graphical Desktop | 32 | MEDIUM | 3.4G .zip (12G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | Yes | GUI easier for beginners              |
-| Released | Raspberry Pi OS | Lite | 32 | SMALL | 1.8G .zip (7.8G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Uses less RAM and SD card |
-| Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for Raspberry Pi Zero W |
-<!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
-
-3. Run `rpi-imager --repo http://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
-
-    1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
+<!--    1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
 
     2. Or, if you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
@@ -46,13 +41,14 @@ Additional tips below (Steps 5. to 8. especially) if this is your first time!
 
         2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
-4. Put the completed microSD card in your Raspberry Pi, then turn it on.
+4. Put the completed microSD card in your Raspberry Pi, then turn it on.-->
 
-5. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
 
-6. Open the laptop's browser to: http://box.lan
+6. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
 
-7. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
+7. Open the laptop's browser to: http://box.lan
+
+8. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
 
    - The username is `iiab-admin` and the password is `g0adm1n`
 
@@ -60,7 +56,7 @@ Additional tips below (Steps 5. to 8. especially) if this is your first time!
 
 <!--8. Run `sudo su -` to become root.-->
 
-8. Now change your iiab-admin password, by running the command: `passwd`
+9. Now change your iiab-admin password, by running the command: `passwd`
 
 <!--9. If you also want a root password, run:
 
@@ -68,9 +64,22 @@ Additional tips below (Steps 5. to 8. especially) if this is your first time!
    sudo passwd root
    ```-->
 
+10. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+
 <br>
 
 **_NEW AS OF DECEMBER 2021:<br>
 [TECHNICAL CONTRIBUTORS GUIDE](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)_**
 
 <br>
+
+## IIAB Image Choices
+
+Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
+
+| Menu | OS | OS <br>Version | Bits | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) IF YOU WANT 30-32 WIFI CLIENTS.] | GUI | Features                                          |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Released | Raspberry Pi OS | Graphical Desktop | 32 | MEDIUM | 3.4G .zip (12G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | Yes | GUI easier for beginners              |
+| Released | Raspberry Pi OS | Lite | 32 | SMALL | 1.8G .zip (7.8G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Uses less RAM and SD card |
+| Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for Raspberry Pi Zero W |
+<!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
