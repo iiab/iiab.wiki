@@ -1,6 +1,6 @@
-## Install Raspberry Pi Imager
+# Install Raspberry Pi Imager
 
-#### Instructions &mdash; Windows, Linux or macOS
+## Instructions &mdash; Windows, Linux or macOS
 
 <!--Each of the three major Operating Systems has standard methods of adding programs.  The Raspberry Pi Foundation has developed a package they call **rpi-imager** for each of these Operating Systems.  This page explains the steps that are similar in some respects, but also particular to each OS.
 
@@ -16,7 +16,7 @@ On Windows, Ubuntu for x86, or macOS:
 
 If happen to be running Raspberry Pi OS (with desktop) you do not need to browse/download Raspberry Pi Imager (if fact it may be pre-installed!)  _In any case, please see the [Linux](#Linux) section below._
  
-#### Windows
+### Windows
 
 1. In File Manager, double-click on the downloaded file (e.g. **imager-1.6.2.exe**) to install it.
 2. **Raspberry Pi Imager** should now be in your Windows Start menu, however you need to start it in a different way!  <!--On my Windows 10 machine, after doing the install process, there is a new-->
@@ -31,7 +31,7 @@ If happen to be running Raspberry Pi OS (with desktop) you do not need to browse
     3. If you put your **iiab-imager.bat** or .cmd file in C:\Windows, which is always in your path, you only need to type "iiab-imager" at the command prompt (get a command prompt by clicking the Start menu > Run, then type "cmd" -- or click on Command / Command Prompt in your Start menu).
     4. Success is verified when you see the big red rpi-imager window appears: click on "OS", and you should see an "IIAB" menu at the top of the list.-->
 
-#### Linux
+### Linux
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
 2. If your OS is Raspberry Pi OS (with desktop), downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`.  This might upgrade your **Raspberry Pi Imager** (if you have an older version installed).  Proceed to Step 4.
@@ -56,7 +56,7 @@ If happen to be running Raspberry Pi OS (with desktop) you do not need to browse
    ```
 7. Test your script.  Type ```iiab-imager```, and click on **OS**.  Success is indicated if the top menu item is an IIAB item.-->
 
-#### macOS
+### macOS
 
 1. Open the downloaded file (e.g. ```imager-1.6.2.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
@@ -67,7 +67,7 @@ If happen to be running Raspberry Pi OS (with desktop) you do not need to browse
    ```
 4. Open a **Terminal** and run this command: `iiab-imager`
 
-#### How it Works
+## How it Works
 
 **_[Old explanation from 2020, but this explains how we got here:]_**
 
