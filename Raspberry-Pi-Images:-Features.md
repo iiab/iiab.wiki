@@ -1,10 +1,16 @@
 # Which OS should I use with IIAB, on my Raspberry Pi?
 
-**_APOLOGIES THIS PAGE IS A BIT STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
+<!--**_APOLOGIES THIS PAGE IS A BIT STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
 
 **_UPDATES EMERGING @ https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary_**
 
-**_THIS PAGE SHOULD BE REFINED FOR 2022!_**
+**_THIS PAGE SHOULD BE REFINED FOR 2022!_**-->
+
+If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images:-Summary_).
+
+The pros and cons (below) serve as a supplement to the above instructions.
+
+Finally, see also [What OS should I use?](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use?) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO), and the longer [IIAB Platforms](./IIAB-Platforms) document.
 
 ## Raspberry Pi OS with desktop
 
