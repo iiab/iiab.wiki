@@ -14,13 +14,13 @@ On Windows, Ubuntu for x86, or macOS:
 4. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
 5. _Raspberry Pi Imager needs to be run in a special way &mdash; so you can burn IIAB onto a microSD card &mdash; follow the precise instructions for your OS below!_
 
-If happen to be running Raspberry Pi OS (with desktop) you do not need to browse/download Raspberry Pi Imager (if fact it may be pre-installed!)  _In any case, please see the [Linux](#Linux) section below._
+If you happen to be running Raspberry Pi OS (with desktop) you do not need to browse/download Raspberry Pi Imager (in fact it may be pre-installed!)  _In any case, please see the [Linux](#Linux) section below._
  
 ### Windows
 
 1. In File Manager, double-click on the downloaded file (e.g. **imager-1.6.2.exe**) to install it.
-2. **Raspberry Pi Imager** should now be in your Windows Start menu, however you need to start it in a different way!  <!--On my Windows 10 machine, after doing the install process, there is a new-->
-3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command: (make sure you include the quotes!)
+2. **Raspberry Pi Imager** should now be in your Windows Start menu.  _However you need to launch it in a different way — so proceed to Step 3._  <!--On my Windows 10 machine, after doing the install process, there is a new-->
+3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command: (make sure to include the quotes!)
    ```
    "C:\Program Files (x86)\Raspberry Pi Imager\rpi-imager.exe" --repo http://iiab.io/fast.json
    ```
@@ -34,7 +34,7 @@ If happen to be running Raspberry Pi OS (with desktop) you do not need to browse
 ### Linux
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
-2. If your OS is Raspberry Pi OS (with desktop), downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`.  This might upgrade your **Raspberry Pi Imager** (if you have an older version installed).  Proceed to Step 4.
+2. If your OS is Raspberry Pi OS (with desktop), then downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`.  This might upgrade your **Raspberry Pi Imager** (if you have an older version installed).  Proceed to Step 4.
 3. If your OS is Ubuntu for x86 (Desktop version), then run:
    ```
    cd ~/Downloads
@@ -60,7 +60,7 @@ If happen to be running Raspberry Pi OS (with desktop) you do not need to browse
 
 1. Open the downloaded file (e.g. ```imager-1.6.2.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
-3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be Applications/Utilities &mdash; if you want to use it often, drag **Terminal.app** to the menu bar at the top of your screen)
+3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be in **Applications > Utilities** &mdash; if you want to use it often, drag Terminal.app to the menu bar at the top of your screen)
    ```
    sudo echo "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.io/fast.json" > /usr/local/bin/iiab-imager
    sudo chmod 755 /usr/local/bin/iiab-imager
