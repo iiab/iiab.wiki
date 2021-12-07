@@ -48,3 +48,10 @@ Additional tips below, if this is your first time!
 8. Run `sudo su -` to become root.
 9. Change the password for username `iiab-admin` by running command: `passwd iiab-admin`
 10. If you also want a root password, run: `passwd root`
+
+<br>
+
+**_NEW AS OF DECEMBER 2021:<br>
+[TECHNICAL CONTRIBUTORS GUIDE](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)_**
+
+<br>
