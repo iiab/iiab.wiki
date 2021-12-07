@@ -4,9 +4,8 @@
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
-_You may need a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872), if your computer does not have a slot for microSD cards._
-
 * Start by [installing Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
+* _Use a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10) if your computer does not have a slot for SD cards._
 * Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent, as explained in the above installing doc) then:
   * Click **CHOOSE OS** to pick an IIAB image to install.
   * Click **CHOOSE STORAGE** to specify the microSD card it should burn to.
