@@ -1,22 +1,27 @@
 # IIAB Images for Raspberry Pi
 
-[Raspberry Pi Imager (rpi-imager)](https://www.raspberrypi.com/software/) was introduced in [March 2020](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/), and makes it incredibly easy to install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) on a Raspberry Pi.
+[Raspberry Pi Imager](https://www.raspberrypi.com/software/) was introduced in [March 2020](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/), and makes it incredibly easy to install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) on a Raspberry Pi.
 
 Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) direct to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; _It's That Easy!_
 
 ## Let's Do It!
 
-* [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
-* _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
-* Run `rpi-imager --repo http://iiab.io/fast.json` (or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:
-  * Click **CHOOSE OS** to pick an IIAB image.
-  * Click **CHOOSE STORAGE** to specify the microSD card it should write to.
-  * Click **WRITE** to begin!
-* After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
-* Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
-* Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
 
-Additional tips below, if this is your first time!
+2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
+
+3. Run `rpi-imager --repo http://iiab.io/fast.json` (or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:
+   1. Click **CHOOSE OS** to pick an IIAB image.
+   2. Click **CHOOSE STORAGE** to specify the microSD card it should write to.
+   3. Click **WRITE** to begin!
+
+4. After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
+
+5. Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
+
+6. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community.
+
+Additional tips below (Steps 5. to 10. especially) if this is your first time!
 
 ## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
@@ -34,19 +39,26 @@ Additional tips below, if this is your first time!
 3. Run `rpi-imager --repo http://iiab.io/fast.json` (or create an equivalent shortcut, and name it **iiab-imager**).  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
     1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
+
     2. Or, if you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
         1. First download the IIAB image zip file that you want (there is a search function at Archive.org that can be extremely useful).
         2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
 4. Put the completed microSD card in your Raspberry Pi, then turn it on.
+
 5. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
+
 6. Browse to: http://box.lan
+
 7. On a Mac or Linux, you can ssh into the Raspberry Pi with a command like `ssh iiab-admin@box.lan` (username/password are iiab-admin/g0adm1n).
 
    On Windows, download [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to use ssh.
+
 8. Run `sudo su -` to become root.
+
 9. Change the password for username `iiab-admin` by running command: `passwd iiab-admin`
+
 10. If you also want a root password, run: `passwd root`
 
 <br>
