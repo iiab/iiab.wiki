@@ -36,13 +36,13 @@ Additional tips below (Steps 5. to 8. especially) if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on Raspberry Pi 3 B+, 4 & 400<br>30 on Raspberry Pi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for Raspberry Pi Zero W |
 <!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json` (or use your OS to create an equivalent shortcut, and name it **iiab-imager**).  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
+3. Run `rpi-imager --repo http://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
     1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
 
     2. Or, if you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
-        1. First download the IIAB image zip file that you want (there is a search function at Archive.org that can be extremely useful).
+        1. First download the IIAB image zip file you want (there is a search function at Archive.org that can be extremely useful).
 
         2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
