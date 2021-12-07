@@ -10,8 +10,8 @@
   * [Contributors Guide](./Technical-Contributors-Guide)
 * Raspberry Pi Images
   * [Summary](./Raspberry-Pi-Images:-Summary)
-  * [Features](./Raspberry-Pi-Images:-Features)
   * [Installation](./Raspberry-Pi-Images:-Installation)
+  * [Features](./Raspberry-Pi-Images:-Features)
 * Release Notes
   * [7.2 - DRAFT](./IIAB-7.2-Release-Notes)
   * [7.1 - June 6, 2020](./IIAB-7.1-Release-Notes)
