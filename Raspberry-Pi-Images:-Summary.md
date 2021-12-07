@@ -20,7 +20,7 @@ Additional tips below, if this is your first time!
 
 ## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
-1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (needs about 50GB of free space).  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
+1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)
 
 2. Pick 1 of the 3 choices in the table below.  Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
@@ -31,7 +31,7 @@ Additional tips below, if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for RPi Zero W |
 | <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> | 
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent **iiab-imager** shortcut, whose additional command-line parameter puts installable IIAB images into **CHOOSE OS** selection list.)  It's very easy to use:
+3. Run `rpi-imager --repo http://iiab.io/fast.json` (or the equivalent **iiab-imager** shortcut, that puts installable IIAB images into the **CHOOSE OS** selection list.)  It's very easy to use:
 
     1. In most situations, just click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD**, and finally **WRITE**.
     2. If you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu for custom images:
