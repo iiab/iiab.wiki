@@ -43,6 +43,7 @@ Additional tips below (Steps 5. to 10. especially) if this is your first time!
     2. Or, if you don't see the IIAB image you want, there's an option at the bottom of the **CHOOSE OS** menu to write a custom image:
 
         1. First download the IIAB image zip file that you want (there is a search function at Archive.org that can be extremely useful).
+
         2. Click **CHOOSE OS**, then scroll down to **Use custom** at the bottom, to select the `.zip`, `.img` or similar ISO-like file that you downloaded.
 
 4. Put the completed microSD card in your Raspberry Pi, then turn it on.
@@ -51,15 +52,21 @@ Additional tips below (Steps 5. to 10. especially) if this is your first time!
 
 6. Browse to: http://box.lan
 
-7. On a Mac or Linux, you can ssh into the Raspberry Pi with a command like `ssh iiab-admin@box.lan` (username/password are iiab-admin/g0adm1n).
+7. On a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log into the Raspberry Pi.
 
-   On Windows, download [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to use ssh.
+   - The username is `iiab-admin` and the password is `g0adm1n`
 
-8. Run `sudo su -` to become root.
+   - On Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log into `box.lan`).
 
-9. Change the password for username `iiab-admin` by running command: `passwd iiab-admin`
+<!--8. Run `sudo su -` to become root.-->
 
-10. If you also want a root password, run: `passwd root`
+8. Now change your iiab-admin password, by running the command: `passwd`
+
+<!--9. If you also want a root password, run:
+
+   ```
+   sudo passwd root
+   ```-->
 
 <br>
 
