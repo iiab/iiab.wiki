@@ -6,8 +6,6 @@
 
 For each of the systems, after the normal install process, you can create a file, with the proper contents for your OS, placed in the correct place, which adds the IIAB images to the ones made available by the Raspberry Pi Foundation.-->
 
-Raspberry Pi OS does not require that you browse/download Raspberry Pi Imager (if fact it may be pre-installed, but if not see [below](#Linux)).
-
 On Windows, Ubuntu for x86, or macOS:
    
 1. Open your browser.
@@ -15,6 +13,8 @@ On Windows, Ubuntu for x86, or macOS:
 3. Download **Raspberry Pi Imager** for your OS.
 4. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
 5. _Raspberry Pi Imager needs to be run in a special way &mdash; so you can burn IIAB onto a microSD card &mdash; follow the precise instructions for your OS below!_
+
+If happen to be running Raspberry Pi OS (with desktop) you do not need to browse/download Raspberry Pi Imager (if fact it may be pre-installed!)  _In any case, please see the [Linux](#Linux) section below._
  
 #### Windows
 
@@ -33,15 +33,18 @@ On Windows, Ubuntu for x86, or macOS:
 
 #### Linux
  
-1. Open a Terminal.  Depending on the flavor of Linux, try "Applications" -> "System" -> "Terminal".
-2. On Raspberry Pi OS, downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`
-3. Or on 64-bit Ubuntu, run:
+1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
+2. If your OS is Raspberry Pi OS (with desktop), downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`.  This might upgrade your **Raspberry Pi Imager** (if you have an older version installed).  Proceed to Step 4.
+3. If your OS is Ubuntu for x86 (Desktop version), then run:
    ```
    cd ~/Downloads
    sudo apt install ./imager_1.6.2_amd64.deb    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
-4. Check that it's now install at: **/usr/bin/rpi-imager**
-5. Run: `sudo rpi-imager --repo http://iiab.io/fast.json`
+4. Check that it's now installed at: **/usr/bin/rpi-imager**
+5. Run this command:
+   ```
+   sudo rpi-imager --repo http://iiab.io/fast.json
+   ```
 <!--  This directory is usually already in your path.  That means that you can type **rpi-imager** located in any directory, and it will start up.
 5. But we are going to put a little shell script into /usr/local/sbin/ which calls **rpi-imager** with a parameter which adds the IIAB menu items to the ones supplied by the Raspberry Pi Foundation.
 6. Use the text editor that your are familiar with to create a /usr/local/sbin/iiab-imager with the following contents -- (make the file executable "sudo chmod 755 /usr/local/sbin/iiab-imager"):
@@ -57,7 +60,7 @@ On Windows, Ubuntu for x86, or macOS:
 
 1. Open the downloaded file (e.g. ```imager-1.6.2.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
-3. Run these 2 commands in a **Terminal** window: (**Terminal.app** should be Applications/Utilities &mdash; if you want to use it often, drag **Terminal.app** to the menu bar at the top of your screen)
+3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be Applications/Utilities &mdash; if you want to use it often, drag **Terminal.app** to the menu bar at the top of your screen)
    ```
    sudo echo "open /Applications/Raspberry\ Pi\ Imager.app/ --args --repo http://iiab.io/fast.json" > /usr/local/bin/iiab-imager
    sudo chmod 755 /usr/local/bin/iiab-imager
