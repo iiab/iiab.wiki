@@ -10,7 +10,7 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
 2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json` (or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:
+3. Run `rpi-imager --repo http://iiab.io/fast.json`  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:-->
    1. Click **CHOOSE OS** to pick an IIAB image.
    2. Click **CHOOSE STORAGE** to specify the microSD card it should write to.
    3. Click **WRITE** to begin!
@@ -36,7 +36,7 @@ Additional tips below (Steps 5. to 8. especially) if this is your first time!
 | Released | Raspberry Pi OS | Lite | 32 | MEDICAL | 1.2G .zip (5.2G) | 32 on RPi 3 B+, 4 & 400<br>30 on RPi Zero W, Zero 2 W & 3 | No | Medical Edition, designed for RPi Zero W |
 | <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> | 
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json` (or create an equivalent shortcut, and name it **iiab-imager**).  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
+3. Run `rpi-imager --repo http://iiab.io/fast.json` (or use your OS to create an equivalent shortcut, and name it **iiab-imager**).  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
     1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
 
