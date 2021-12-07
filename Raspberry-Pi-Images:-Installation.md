@@ -2,7 +2,7 @@
 
 If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images:-Summary_).
 
-The instructions (below) serve as a supplement to the above guide.
+The instructions (below) serve as a supplement to the above.
 
 ## Instructions &mdash; Windows, Linux or macOS
 
