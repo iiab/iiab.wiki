@@ -26,7 +26,7 @@ ASIDE: IIAB images are sometimes a few months out-of-date.  So if you prefer to 
 
 5. Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 
-   _If you chose **Raspberry Pi OS with desktop**, a browser should open automatically in about two minutes, showing your IIAB home page: http://box.lan_
+   _If you chose **Raspberry Pi OS with desktop** and have a screen attached, a browser should open automatically in about two minutes, showing your IIAB home page: http://box.lan_
 
 <!--Additional tips below (Steps 5. to 8. especially) if this is your first time!-->
 
@@ -48,7 +48,7 @@ ASIDE: IIAB images are sometimes a few months out-of-date.  So if you prefer to 
 4. Put the completed microSD card in your Raspberry Pi, then turn it on.-->
 
 
-6. Use a laptop to connect to WiFi SSID (WiFi network) **Internet in a Box**.
+6. Use a laptop to connect to WiFi network **Internet in a Box**.
 
 7. Open the laptop's browser to: http://box.lan
 
@@ -60,7 +60,7 @@ ASIDE: IIAB images are sometimes a few months out-of-date.  So if you prefer to 
 
 <!--8. Run `sudo su -` to become root.-->
 
-9. Now change your iiab-admin password, by running the command: `passwd`
+9. To change your iiab-admin password on the Raspberry Pi, run the command: `passwd`
 
 <!--9. If you also want a root password, run:
 
@@ -68,7 +68,7 @@ ASIDE: IIAB images are sometimes a few months out-of-date.  So if you prefer to 
    sudo passwd root
    ```-->
 
-10. Finally, use IIAB's browser-based **Admin Console** to [download (i.e. install) content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
+10. Finally, use IIAB's browser-based **Admin Console** to [add content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
 
 ## IIAB Image Choices
 
