@@ -12,13 +12,12 @@ For each of the systems, after the normal install process, you can create a file
 
 On Windows, Ubuntu for x86, or macOS:
    
-1. Open your browser.
-2. Go to: https://www.raspberrypi.com/software/
-3. Download **Raspberry Pi Imager** for your OS.
-4. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
-5. _Raspberry Pi Imager needs to be run in a special way &mdash; so you can burn IIAB onto a microSD card &mdash; follow the precise instructions for your OS below!_
+1. Browse to: https://www.raspberrypi.com/software/
+2. Download **Raspberry Pi Imager** for your OS.
+3. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
+4. _Raspberry Pi Imager needs to be run in a special way &mdash; so that you can write IIAB onto a microSD card &mdash; please follow the precise instructions below for your OS!_
 
-If you happen to be running Raspberry Pi OS (with desktop) you do not need to browse/download Raspberry Pi Imager (in fact it may be pre-installed!)  _In any case, please see the [Linux](#Linux) section below._
+On **Raspberry Pi OS with desktop**, Raspberry Pi Imager should already be installed, _but in any case please proceed with the [Linux](#Linux) section below._
  
 ### Windows
 
@@ -38,7 +37,7 @@ If you happen to be running Raspberry Pi OS (with desktop) you do not need to br
 ### Linux
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
-2. If your OS is Raspberry Pi OS (with desktop), then downloading using a browser is not needed &mdash; simply run `sudo apt install rpi-imager`.  This might upgrade your **Raspberry Pi Imager** (if you have an older version installed).  Proceed to Step 4.
+2. If your OS is **Raspberry Pi OS with desktop**, run `sudo apt install rpi-imager` (this will install or upgrade **Raspberry Pi Imager**).  Proceed to Step 4.
 3. If your OS is Ubuntu for x86 (Desktop version), then run:
    ```
    cd ~/Downloads
