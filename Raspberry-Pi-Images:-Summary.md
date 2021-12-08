@@ -26,6 +26,8 @@ Use it to download an [IIAB image](https://archive.org/search.php?query=iiab%20.
 
 5. Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
 
+   (If you chose **Raspberry Pi OS with desktop**, a browser should open automatically within a minute or two, showing your IIAB home page http://box.lan !)
+
 <!--Additional tips below (Steps 5. to 8. especially) if this is your first time!-->
 
 <!--## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
