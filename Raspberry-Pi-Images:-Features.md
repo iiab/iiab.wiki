@@ -26,7 +26,7 @@ Finally, see also [What OS should I use?](https://wiki.iiab.io/go/FAQ#What_OS_sh
 
 1. **Raspberry Pi OS with desktop** uses several more GB of disk space, as compared to **Raspberry Pi OS Lite**.
 2. The Graphical Desktop uses about 200KB of memory.  This was more of an issue with early Raspberry Pi's that had just 256MB or 512MB of memory — whereas recent Raspberry Pi 4's come with 1GB, 2GB, 4GB or 8GB.
-3. If used as a teacher's computer at the front of the classroom, it's use as a regular computer might unintentionally contribute to less reliable server performance the rest of the classroom.
+3. If used as a teacher's computer at the front of the classroom, it's use as a regular computer might unintentionally contribute to less reliable server performance for the rest of the class.
 <!--4. The Raspberry Pi 3 has been verified to function with 24 WiFi clients, but on Raspberry Pi 3 B+ and Raspberry Pi 4 the limit appears to be 18 connections.-->
 
 ## Raspberry Pi OS Lite
