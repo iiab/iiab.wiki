@@ -17,11 +17,11 @@ On Windows, Ubuntu for x86, or macOS:
 3. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
 4. _Raspberry Pi Imager needs to be run in a special way &mdash; so that you can write IIAB onto a microSD card &mdash; please follow the precise instructions below for your OS!_
 
-On **Raspberry Pi OS with desktop**, Raspberry Pi Imager should already be installed, _but in any case please proceed with the [Linux](#Linux) section below._
+On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't necessary: _proceed to the [Linux](#Linux) section below._
  
 ### Windows
 
-1. In File Manager, double-click on the downloaded file (e.g. **imager-1.6.2.exe**) to install it.
+1. In File Manager, double-click the downloaded file (e.g. **imager-1.6.2.exe**) to install it.
 2. **Raspberry Pi Imager** should now be in your Windows Start menu.  _However you need to launch it in a different way — so proceed to Step 3._  <!--On my Windows 10 machine, after doing the install process, there is a new-->
 3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command: (make sure to include the quotes!)
    ```
