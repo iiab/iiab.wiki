@@ -181,7 +181,7 @@ Instructions:
 
 Please post bug reports and feature requests to GitHub here:
 
-https://github.com/iiab/iiab/issues (click **New issue**)
+https://github.com/iiab/iiab/issues _(click **New issue**)_
 
 ## Contributing
 
