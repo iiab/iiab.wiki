@@ -30,13 +30,13 @@ You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86-64 PC/laptop.  Al
 
 Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
-Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  You might also want to review Internet-in-a-Box's [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
+Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  See also our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
-Before you install IIAB: please refer to the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) page for memory, storage, and network requirements for your platform.  Also, note that downloading content might take a long time on slower Internet connections.
+Note the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) for memory, storage, and network requirements.  And of course: please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
 
 _To begin, most people should use IIAB's 1-line installer at: https://download.iiab.io_
 
-If you're an advanced developer, you can also consider [building IIAB from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
+Or if you're an advanced developer, consider [building IIAB from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
 ## :hammer: Requirements
 
