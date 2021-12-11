@@ -26,21 +26,23 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
-You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86-64 PC/laptop.  Also consider installing IIAB on an x86-64 VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
+You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86_64 PC/laptop.  Also consider installing IIAB on an x86_64 VM (Virtual Machine), e.g. for testing purposes.  Using Docker containers however, is not recommended, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
-Finally, running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
+Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) built in a Raspberry Pi 3, 3 B+, 4 or 400.
 
-Please check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  See also our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
+On PC-like hardware especially (x86_64) note the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) for memory, storage, and network requirements.
 
-Note the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) for memory, storage, and network requirements.  And of course: please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
+In all cases, check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
 _To begin, most people should use IIAB's 1-line installer at: https://download.iiab.io_
 
 Or if you're an advanced developer, consider [building IIAB from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
+And of course: please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
+
 ## :hammer: Requirements
 
-* Hardware: A $35+ Raspberry Pi, or a fresh x86-64 laptop/PC/VM
+* Hardware: A $35+ Raspberry Pi, or a fresh x86_64 laptop/PC/VM
 * OS: A very recent version of Raspberry Pi OS, Ubuntu, Linux Mint or Debian
 * A [very basic understanding of Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) will help!
 <!--* A Text Editor like [nano](https://www.nano-editor.org/docs.php)-->
@@ -72,7 +74,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 ### Install IIAB on an old laptop/PC
 <!--(or another Linux OS with a graphical desktop)-->
 
-1. Most any laptop or PC from the past decade should work (verify that its CPU is x86-64, also known as amd64).
+1. Most any laptop or PC from the past decade should work (verify that its CPU is x86_64, also known as amd64).
 2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [amd64 Debian](https://www.debian.org/distrib/netinst) onto the laptop/PC.
 3. Open a Terminal on the laptop/PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
@@ -91,9 +93,9 @@ To help new contributors get started with IIAB, we provide 3 example install pat
      * As an alternative, if you also have a Raspberry Pi, we recommend installing IIAB onto a microSD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/).  M1 Macs require the [Rosetta 2](https://en.wikipedia.org/wiki/Rosetta_(software)#Rosetta_2) emulator &mdash; you can install this by running `softwareupdate --install-rosetta` at the macOS Terminal command-line.  Then [run Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation#macos), as outlined in [IIAB Docs](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary).  See [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) for more details.
 
 2. Download and install a Virtual Machine (VM) that contains a [very recent version of Ubuntu, Debian, or Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you have created your own VM by freshly installing an appropriate OS:
-   - Use VirtualBox to set the VM's Network -> Adapter 1 -> Enabled Network Adapter -> **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
-   - Use VirtualBox to set the VM's System -> Processor -> **Processor(s): 2** if you want your VM to reboot more reliably.
-   - Mac: You may have to open System Preferences -> Security & Privacy -> click on the padlock to allow VirtualBox to be installed.  Follow the on-screen instructions to update the app privileges while installing.
+   - Use VirtualBox to set the VM's Network > Adapter 1 > Enabled Network Adapter > **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
+   - Use VirtualBox to set the VM's System > Processor > **Processor(s): 2** if you want your VM to reboot more reliably.
+   - Mac: You may have to open System Preferences > Security & Privacy > click on the padlock to allow VirtualBox to be installed.  Follow the on-screen instructions to update the app privileges while installing.
 3. Use VirtualBox to turn on (boot up) the VM.
 4. Open a Terminal in the running VM, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
@@ -179,7 +181,7 @@ Instructions:
 
 Please post bug reports and feature requests to GitHub here:
 
-https://github.com/iiab/iiab/issues (Click "New issue" to create an issue.)
+https://github.com/iiab/iiab/issues (click **New issue**)
 
 ## Contributing
 
