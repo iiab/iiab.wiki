@@ -74,13 +74,13 @@ Internet-in-a-Box uses [Ansible](http://wiki.laptop.org/go/IIAB/FAQ#What_is_Ansi
 ```
 ├── roles
 │   ├── 1-prep
-│   │   ├─ defaults
-|   |   |    ├──main.yml (variables defined at /opt/iiab/iiab/vars/default_vars.yml can be overridden by /etc/iiab/iiab/local_vars.yml)
+│   │   ├── defaults
+│   │   │   └── main.yml (variables defined at /opt/iiab/iiab/vars/default_vars.yml can be overridden by /etc/iiab/iiab/local_vars.yml)
 │   │   ├── README.rst
 │   │   ├── tasks
-|   |   |    ├──main.yml (actions that install this role)
+│   │   │   └── main.yml (actions that install this role)
 │   │   └── templates
-|   |   |    ├──<text files where Ansible variables are substituted, using jinja2 templating e.g. {% <variable> %}>
+│   │       └── <text files where Ansible variables are substituted, using jinja2 templating e.g. {% <variable> %}>
 │   ├── 2-common
 │   │   ├── README.rst
 │   │   ├── tasks
