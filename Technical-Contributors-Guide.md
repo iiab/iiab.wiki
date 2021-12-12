@@ -167,7 +167,6 @@ Everyone will be able to type simultaneously in the same [Linux Terminal (comman
 Instructions:
 
 1. Invite people to [ssh](https://www.baeldung.com/cs/ssh-intro) to your Internet-in-a-Box (IIAB).
-
    1. To simplify, ask each person to log into the same account, e.g. username [iiab-admin](https://github.com/iiab/iiab/tree/master/roles/iiab-admin#iiab-admin-readme).
    2. You can remind everyone who's already logged into your IIAB, by running:<br>`sudo wall "Hi everyone! Remember to log in as username iiab-admin"`
 2. The [screen command](https://linuxize.com/post/how-to-use-linux-screen/) should already be installed.  But if not, run: `sudo apt install screen`
