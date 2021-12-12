@@ -60,7 +60,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 2. Insert the microSD card into the Raspberry Pi and turn it on.
 3. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
    - If an Ethernet cable is not possible, and your Raspberry Pi doesn't have an attached screen, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi).
-4. [Enable ssh](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server) on your Raspberry Pi if you will be using an [ssh](https://www.baeldung.com/cs/ssh-intro) remote connection to your Raspberry Pi (instead of a screen and keyboard attached to your Raspberry Pi).
+4. [Enable ssh](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server) on your Raspberry Pi if you'll be using an [ssh](https://www.baeldung.com/cs/ssh-intro) remote connection to your Raspberry Pi (instead of a screen and keyboard attached to your Raspberry Pi).
    - If so, figure out your Raspberry Pi's IP Address (e.g. on your home's network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
 5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
