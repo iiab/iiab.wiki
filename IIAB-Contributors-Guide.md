@@ -1,3 +1,7 @@
+# _As of December 2021, please see Internet-in-a-Box's new [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide) !_
+
+<br>
+
 ## "A small compassionate act enlarges the scope of community" -  _Mary Anne Radmacher_ -
 
 ## About IIAB
