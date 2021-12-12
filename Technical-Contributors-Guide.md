@@ -167,9 +167,11 @@ Everyone will be able to type simultaneously in the same [Linux Terminal (comman
 Instructions:
 
 1. Invite people to [ssh](https://www.baeldung.com/cs/ssh-intro) to your Internet-in-a-Box (IIAB).
+
    1. To simplify, ask each person to log into the same account, e.g. username [iiab-admin](https://github.com/iiab/iiab/tree/master/roles/iiab-admin#iiab-admin-readme).
    2. You can remind everyone who's already logged into your IIAB, by running:<br>`sudo wall "Hi everyone! Remember to log in as username iiab-admin"`
 2. The [screen command](https://linuxize.com/post/how-to-use-linux-screen/) should already be installed.  But if not, run: `sudo apt install screen`
+   - Later you might consider the more advanced features of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) and/or [byobu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-byobu-for-terminal-management-on-ubuntu-16-04.amp).
 3. Run `screen -ls` to see if somebody else has already started a screen session:
    - If you DO see "There is a screen on:" then run `screen -x` to join a pre-existing screen session.
    - If you DON'T see "There is a screen on:" then you are the 1st person to arrive — so run `screen` to start a screen session for everyone.
