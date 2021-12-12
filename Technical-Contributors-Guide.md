@@ -114,14 +114,14 @@ IIAB uses [Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I
 ├── roles
 │   ├── 1-prep
 │   │   ├── defaults
-|   |   |   └── main.yml (role variables, can also be defined in /opt/iiab/iiab/vars/default_vars.yml, and overridden by /etc/iiab/local_vars.yml)
+│   │   │   └── main.yml (role variables, can also be defined in /opt/iiab/iiab/vars/default_vars.yml, and overridden by /etc/iiab/local_vars.yml)
 │   │   ├── README.adoc
 │   │   ├── tasks
-|   |   |   ├── main.yml (actions [Ansible modules] that install this role)
-|   |   |   └── ...
+│   │   │   ├── main.yml (actions [Ansible modules] that install this role)
+│   │   │   └── ...
 │   │   └── templates
-|   |       ├── iiab.env.j2 (or any text file, that uses Jinja2 templating e.g. {% <variable> %}, to substitute in Ansible variable values)
-|   |       └── ...
+│   │       ├── iiab.env.j2 (or any text file, that uses Jinja2 templating e.g. {% <variable> %}, to substitute in Ansible variable values)
+│   │       └── ...
 │   ├── 2-common
 │   │   ├── README.adoc
 │   │   ├── tasks
