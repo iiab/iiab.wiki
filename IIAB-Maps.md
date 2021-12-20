@@ -125,7 +125,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Known Issues ##
 
-As of July 2020, some known issues included:
+As of July 2020, known issues included:
 
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
