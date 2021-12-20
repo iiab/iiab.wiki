@@ -33,7 +33,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 ## How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?
 
-1. If you have not yet done so, install [Internet-in-a-Box](http://internet-in-a-box.org) (IIAB) 7.2 (or higher) from http://download.iiab.io
+1. If you have not yet done so, install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) 7.2 (or higher) from http://download.iiab.io
 
    - Choose (1) MIN-sized, (2) MEDIUM-sized, or (3) BIG-sized — these will install the IIAB Maps software, including 7 levels of zoom (OSM vector maps) just to get things started.
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
