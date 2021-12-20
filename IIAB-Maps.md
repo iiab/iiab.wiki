@@ -81,7 +81,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 ## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
 
-1. For IIAB 7.1 and earlier, regions are downloaded as a single zip file, including programs and data.
+1. For IIAB 7.1 and earlier, regions were downloaded as a single zip file (including programs and data).
 
 2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Region` (on the left).
 
