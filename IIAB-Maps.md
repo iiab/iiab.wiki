@@ -69,7 +69,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
-   - [Beautify your IIAB home page](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
+   - [Beautify your IIAB home page](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
    - Click on **Content Item List** to reorder the Content Packs and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
 
 7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
@@ -101,7 +101,7 @@ IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.
 
 Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
 
-_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
 
 ## Where are IIAB Maps stored?
 
@@ -121,7 +121,7 @@ An example (generally containing many gigabytes!) would have been:
 
 - `/library/www/osm-vector-maps/en-osm-omt_africa_2017-07-03_v0.2`
 
-_If you too are a map hacker interested in contributing, please [contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F), so we can explain more._
+_If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
 
 ## Known Issues ##
 
@@ -131,11 +131,11 @@ As of July 2020, known issues included:
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
 - [#1800](https://github.com/iiab/iiab/issues/1800) "Remove confusing alert"
 
-If you get completely stuck, don't hesitate to [contact us](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) !
+If you get completely stuck, don't hesitate to [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) !
 
 ## What might future IIAB Maps bring?
 
-_INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, Thank You!  Read more at ([#877](https://github.com/iiab/iiab/issues/877#issuecomment-405935272)) and please do [get in touch](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) to learn more!_
+_INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, Thank You!  Read more at ([#877](https://github.com/iiab/iiab/issues/877#issuecomment-405935272)) and please do [get in touch](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) to learn more!_
 
 _Thanks for your help evolving this into a continuously more friendly community product, as Usability Engineering begins right here &mdash; thanks to all who can assist!  Background: Internet-in-a-Box is a [volunteer community](http://internet-in-a-box.org/pages/contributing.html) that greatly welcomes your suggestions and contributions !_
 
@@ -149,7 +149,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 - Descriptions of Map Packs (on your http://box IIAB Home Page) could offer more tips & tricks for teachers and students, e.g. how to search for cities etc.
 - http://box/maps/maplist/ -> http://box/osm-vector-maps/installer/ visual catalog might update itself, showing IIAB operator the very latest maps available?
 - [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
-- Please [suggest](http://FAQ.IIAB.IO/#What_are_the_best_places_for_community_support.3F) the highest priority mapmaking needs and/or how you might help!
+- Please [suggest](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) the highest priority mapmaking needs and/or how you might help!
 
 ## Credits
 
@@ -171,7 +171,7 @@ Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodrígue
 
 In reverse chronological order:
 
-- [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["How do I add zoomable maps for my region?"](http://FAQ.IIAB.IO#How_do_I_add_zoomable_maps_for_my_region.3F)
+- [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["How do I add zoomable maps for my region?"](https://wiki.iiab.io/go/FAQ#How_do_I_add_zoomable_maps_for_my_region.3F)
 - What's New with IIAB Maps in IIAB 7.2? https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
 - Living Docs for IIAB 7.0 Maps, June 2019: https://github.com/iiab/iiab/issues/1710
 - History And Architecture, June 2019: https://github.com/iiab/maps/blob/master/docs/README.md#history-and-architecture
