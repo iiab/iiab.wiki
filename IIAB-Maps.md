@@ -132,7 +132,7 @@ As of December 2021, recent issues included:
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
 - [#1800](https://github.com/iiab/iiab/issues/1800) "Remove confusing alert"
 -->
-- [#3077](https://github.com/iiab/iiab/issues/3077) "(A) "size" erroneous in map-catalog.json (B) NEW OSM dataset from Oct/Nov 2020 (C) Prep for future datasets incl Satellite Photos"
+- [#3077](https://github.com/iiab/iiab/issues/3077) (A) "size" erroneous in map-catalog.json (B) NEW OSM dataset from Oct/Nov 2020 (C) Prep for future datasets incl Satellite Photos
 
 If you get completely stuck, don't hesitate to [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) !
 
