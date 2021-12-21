@@ -125,11 +125,12 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Known Issues ##
 
-As of July 2020, known issues included:
+As of December 2021, recent issues included:
 
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
 - [#1800](https://github.com/iiab/iiab/issues/1800) "Remove confusing alert"
+- [#3077](https://github.com/iiab/iiab/issues/3077) "(A) "size" erroneous in map-catalog.json (B) NEW OSM dataset from Oct/Nov 2020 (C) Prep for future datasets incl Satellite Photos"
 
 If you get completely stuck, don't hesitate to [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) !
 
@@ -155,7 +156,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 
 Much of the original work on IIAB Maps was coordinated by Braddock Gaskill and Joel Steres in 2012-2015.
 
-More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)), June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)) and October 2020 ([IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)).
+More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)), June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)) and October 2020 (for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)).
 
 Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
