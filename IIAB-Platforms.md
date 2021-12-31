@@ -68,6 +68,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Ubuntu 21.04 (Hirsute Hippo)](https://releases.ubuntu.com/21.04/) also includes [Raspberry Pi installers](https://ubuntu.com/download/raspberry-pi).  Ubuntu End-of-Life for this non-LTS OS is January 2022.  Install tips may be found at [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744).
    * [Debian 10](https://www.debian.org/releases/buster/) "Buster" LTS on AMD64 ([installer](https://www.debian.org/releases/buster/debian-installer/), [#1387 install tips](https://github.com/iiab/iiab/issues/1387))
    * [Ubuntu 20.10 (Groovy Gorilla)](https://releases.ubuntu.com/20.10/) (64-bit, Server or Desktop) [for Raspberry Pi](https://ubuntu.com/download/raspberry-pi):
+     * Ubuntu End-of-Life for this non-LTS OS was July 2021.
      * Known Issue: Ubuntu Desktop 20.10 will fail to allow client devices to connect to (e.g. Raspberry Pi's) internal hotspot.  As of 2020-11-13, a temporary workaround is to edit `/etc/default/networkd-dispatcher` to read just `networkd_dispatcher_args=""` and run `sudo ip link set ap0 up` 
  _[#2585](https://github.com/iiab/iiab/issues/2585)_
      * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
