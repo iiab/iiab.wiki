@@ -28,9 +28,9 @@ IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Li
 
 You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86_64 PC/laptop. Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB (microSD card) into them. 
 
-Also consider installing IIAB on an x86_64 VM (Virtual Machine), e.g. for testing purposes. On PC-like hardware especially (x86_64) note the [hardware section of our FAQ](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) for memory, storage, and network requirements.
+Also consider installing IIAB on an x86_64 VM (Virtual Machine), e.g. for testing purposes. On PC-like hardware especially (x86_64) note the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use.3F) for memory, storage, and network requirements.
 
-In all cases, check out [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
+In all cases, check out [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
 _To begin, most people should use IIAB's 1-line installer at: https://download.iiab.io_
 
@@ -65,11 +65,11 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
-   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  See also: [How to Find your [IIAB's] IP Address.](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address)
    6. Reboot by running: `sudo reboot`
-6. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+6. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Install IIAB on an old laptop/PC
 <!--(or another Linux OS with a graphical desktop)-->
@@ -79,11 +79,11 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 3. Open a Terminal on the laptop/PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
-   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  See also: [How to Find your [IIAB's] IP Address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
    6. Reboot by running: `sudo reboot`
-4. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+4. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ### Install IIAB on a Virtual Machine
 
@@ -100,15 +100,15 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 4. Open a Terminal in the running VM, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
-   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
-   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+   3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
+   4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more, depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/f37bfd994bd9b4cc2c12470736e7ee3cc6f41380/iiab#L502-L534).  See also: [How to Find your [IIAB's] IP Address](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
    6. Reboot by running: `sudo reboot`
-5. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
+5. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) onto your IIAB!
 
 ## Understanding Ansible
 
-IIAB uses [Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
+IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use.3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
 
 ```
 ├── roles
@@ -154,7 +154,7 @@ In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/mast
 
 Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
 
-Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
+Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 For details on how IIAB installs the very latest Ansible, see: [/opt/iiab/iiab/scripts/iiab](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 
@@ -188,7 +188,7 @@ https://github.com/iiab/iiab/issues _(click **New issue**)_
 
 Contributions, field reports, and feature requests are welcome!
 
-**_Please also see ["How can I help?"](http://FAQ.IIAB.IO#How_can_I_help.3F) at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and consider [contacting us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
+**_Please also see ["How can I help?"](https://wiki.iiab.io/go/FAQ#How_can_I_help.3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and consider [contacting us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) directly, Thanks!_**
 
 ## Show Your Support
 
