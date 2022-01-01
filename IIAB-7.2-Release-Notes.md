@@ -4,14 +4,23 @@ For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wi
 
 [Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021.
 
-<!--[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 7.2 will build upon [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes), and is expected December 2021 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/7), [Wiki](https://wiki.laptop.org/go/IIAB/7.2)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.-->
+Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
+
+Install Internet-in-a-Box (IIAB) 7.2 using its [1-line installer](https://download.iiab.io/7.2) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
+
+**Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.5, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
+
+<!--In addition, our [new DIY videos](http://iiab.net/videos/) help less-connected communities get up to speed with technology essentials, to craft their very own IIAB community library.--><!-- Our [YouTube videos](http://wiki.laptop.org/go/IIAB/FAQ#What_technical_documentation_exists.3F) help you customize your Internet-in-a-Box "learning hotspot" — for your school, your clinic, your library, your entire region — or your very own family.-->
+
+_The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
+
+<!--[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 7.2 will build upon [IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes), and is expected December 2021 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/7), [Wiki](https://wiki.laptop.org/go/IIAB/7.2)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
 
 See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
 
 <p align="center">
   <b><a href=https://download.iiab.io>download.iiab.io</a></b>
-  <!--[download.iiab.io](http://download.iiab.io)-->
-</p>
+</p>-->
 
 <!--Please [join us in making this major release happen!](https://internet-in-a-box.org/pages/contributing.html)-->
 
