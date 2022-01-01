@@ -4,10 +4,6 @@ For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wi
 
 [Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021.
 
-_2022-01-01 WARNING: THE KIWIX CONTENT CATALOG APPEARS TO NOT WORK ([details at #3091](https://github.com/iiab/iiab/issues/3091))._
-
-_(PLEASE CHECK BACK IN A FEW DAYS BEFORE INSTALLING IIAB, SO THAT YOU CAN INSTALL CONTENT EFFORTLESSLY!)_
-
 Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
 Install Internet-in-a-Box (IIAB) 7.2 using its [1-line installer](https://download.iiab.io/7.2) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
