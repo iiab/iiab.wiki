@@ -2,7 +2,7 @@
 
 For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).-->
 
-[Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021.
+[Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021 and refined on January 1, 2022.
 
 Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
