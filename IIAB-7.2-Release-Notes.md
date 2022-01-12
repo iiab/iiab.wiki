@@ -2,7 +2,7 @@
 
 For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes).-->
 
-[Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released on December 31, 2021 and refined on January 1, 2022.
+[Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021 and refined January 1, 2022.
 
 _2022-01-11 WARNING: "32 STUDENT WIFI DEVICES" WAS POSSIBLE IN 2020 (USING RASPBERRY PI 3 B+ AND 4 INTERNAL HOTSPOTS) BUT IS NO LONGER RELIABLE WITH CERTAIN HARDWARE AND/OR RECENT LINUX OS'S ([#2853](https://github.com/iiab/iiab/issues/2853#issuecomment-1004380083)).  PLEASE CHECK BACK IN A FEW DAYS, FOR MORE INFORMATION! ([PR #3103](https://github.com/iiab/iiab/pull/3103))_
 
