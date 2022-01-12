@@ -4,8 +4,6 @@ For now, please see the [IIAB 7.1 Release Notes](https://github.com/iiab/iiab/wi
 
 [Internet-in-a-Box](https://internet-in-a-box.org/) (IIAB) 7.2 was released December 31, 2021 and refined January 1, 2022.
 
-_2022-01-11 WARNING: "32 STUDENT WIFI DEVICES" WAS POSSIBLE IN 2020 (USING RASPBERRY PI 3 B+ AND 4 INTERNAL HOTSPOTS) BUT IS NO LONGER RELIABLE WITH CERTAIN HARDWARE AND/OR RECENT LINUX OS'S ([#2853](https://github.com/iiab/iiab/issues/2853#issuecomment-1004380083)).  PLEASE CHECK BACK IN A FEW DAYS, FOR MORE INFORMATION! ([PR #3103](https://github.com/iiab/iiab/pull/3103))_
-
 Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
 Install Internet-in-a-Box (IIAB) 7.2 using its [1-line installer](https://download.iiab.io/7.2) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY an amazing digital library for any school, clinic or community on this planet:
