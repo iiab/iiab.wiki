@@ -30,15 +30,17 @@ You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86_64 PC/laptop. Run
 
 Also consider installing IIAB on an x86_64 VM (Virtual Machine), e.g. for testing purposes. On PC-like hardware especially (x86_64) note the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use.3F) for memory, storage, and network requirements.
 
+Please avoid Docker, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
+
 In all cases, check out [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
-_To begin, most people should use IIAB's 1-line installer at: https://download.iiab.io_
+_To begin, most people should use IIAB's 1-line installer to get the very latest, from: https://download.iiab.io_
 
-Or if you're an advanced developer, consider [building IIAB from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
+Or if you're impatient, [install an IIAB image](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary) direct to a microSD card, that might not be the very latest, but is immediately insertable into almost any Raspberry Pi.
 
-And of course: please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
+Conversely if you're a traditionalist, you can [install IIAB step-by-step from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
-Note we do not recommend using Docker containers, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
+Regardless, after IIAB software is installed, please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
 
 ## :hammer: Requirements
 
