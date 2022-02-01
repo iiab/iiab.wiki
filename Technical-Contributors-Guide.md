@@ -52,7 +52,7 @@ Note we do not recommend using Docker containers, as our [Ansible](#understandin
 
 To help new contributors get started with IIAB, we provide 3 example install paths below.
 
-(More advanced developers can look at [other possible platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms).)
+(If necessary, [other platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) are also possible.)
 
 ### Install IIAB on Raspberry Pi
 
@@ -75,7 +75,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 <!--(or another Linux OS with a graphical desktop)-->
 
 1. Most any laptop or PC from the past decade should work (verify that its CPU is x86_64, also known as amd64).
-2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [amd64 Debian](https://www.debian.org/distrib/netinst) onto the laptop/PC.
+2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) or [Debian (amd64)](https://www.debian.org/distrib/netinst) onto the laptop/PC.
 3. Open a Terminal on the laptop/PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
@@ -90,9 +90,9 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) onto Windows, Mac or Linux. 
    - **M1 Mac Warning and Alternative Option**: (December 2021)
      * VirtualBox does not run on Macs with the M1 chip.  Additionally, content such as Wikipedia (all ZIM files) does not work on these Macs, no matter what virtualization product you use (Parallels, UTM or Multipass).  See [#3039](https://github.com/iiab/iiab/issues/3039) for more details. 
-     * As an alternative, if you also have a Raspberry Pi, we recommend installing IIAB onto a microSD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Macs with M1 chips require the [Rosetta 2](https://en.wikipedia.org/wiki/Rosetta_(software)#Rosetta_2) emulator &mdash; you can install this by running `softwareupdate --install-rosetta` at the macOS Terminal command-line.  Then [run Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation#macos), as outlined in [IIAB Docs](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary).  See [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) for more details.
+     * As an alternative, if you also have a Raspberry Pi, you can install IIAB onto a microSD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/).  Macs with M1 chips require the [Rosetta 2](https://en.wikipedia.org/wiki/Rosetta_(software)#Rosetta_2) emulator &mdash; you can install this by running `softwareupdate --install-rosetta` at the macOS Terminal command-line.  Then [run Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation#macos), as outlined in [IIAB Docs](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary).  See [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) for more details.
 
-2. Download and install a Virtual Machine (VM) that contains a [very recent version of Ubuntu, Debian, or Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms) from the [Linux Images website](https://www.linuxvmimages.com/).  Or, if you've created your own VM by freshly installing an appropriate OS:
+2. Download and install a Virtual Machine (VM) that contains a [very recent version of Ubuntu, Debian, or Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms), e.g. from the [Linux Images website](https://www.linuxvmimages.com/).  Or create your own VM by freshly installing an appropriate OS, remembering to:
    - Use VirtualBox to set the VM's Network > Adapter 1 > Enabled Network Adapter > **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
    - Use VirtualBox to set the VM's System > Processor > **Processor(s): 2** if you want your VM to reboot more reliably.
    - Mac: You may have to open System Preferences > Security & Privacy > click on the padlock to allow VirtualBox to be installed.  Follow the on-screen instructions to update the app privileges while installing.
