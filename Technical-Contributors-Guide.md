@@ -9,7 +9,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 # Table of Contents
 
-1. [Before You Begin](#technical-contributors-guide)
+1. [Before You Begin](#before-you-begin)
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
