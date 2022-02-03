@@ -72,7 +72,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
 
 ## How it Works
 
-**_[Old explanation from mid-2020, but this explains how we got here:]_**
+**_[Obsolete explanation from mid-2020...explains how we got here:]_**
 
 There are 3 .json files that make this work.  They are...
 
@@ -91,10 +91,11 @@ The two "child" .json files must be re-generated every time IIAB publishes a new
 - https://github.com/iiab/iiab-factory/pull/113
 - https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager/
 
-**_[December 2021 simplification:]_**
+**_[Dec 2021 / Feb 2022 simplification:]_**
 
 - https://github.com/iiab/iiab-factory/pull/199
 - https://github.com/iiab/iiab/issues/3060
 - https://github.com/iiab/iiab-factory/tree/master/box/rpi/
 - https://downloads.raspberrypi.org/os_list_imagingutility.json _[Last modified 2021-05-28]_
-- https://downloads.raspberrypi.org/os_list_imagingutility_v2.json _[Last modified 2021-12-02]_
+- https://downloads.raspberrypi.org/os_list_imagingutility_v2.json _[Last modified 2021-02-03]_
+- https://downloads.raspberrypi.org/os_list_imagingutility_v3.json _[Last modified 2021-02-03]_
