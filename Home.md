@@ -1,6 +1,6 @@
 ## Welcome to the Internet-in-a-Box (IIAB) Tech Docs Wiki!
 
-To install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) use [download.iiab.io](https://download.iiab.io) — or the older [manual approach](https://github.com/iiab/iiab/wiki/IIAB-Installation).  Consider also the [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
+To install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) use **[download.iiab.io](https://download.iiab.io)** for the very latest — or try a fast-installing [Raspberry Pi image!](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary)
 
 An IIAB can be built using an old laptop or PC, but more commonly is built using a "$35" [Raspberry Pi](https://www.raspberrypi.org/) computer:
 
@@ -14,6 +14,8 @@ See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) for more 
 [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) summarizes common network setups/topologies, TCP/UDP ports, the firewall (iptables) and DNS.
 
 After installing IIAB, use the Admin Console (http://box.lan/admin) to refine server apps, download content and arrange a friendly home page (http://box.lan) for your entire community &mdash; as outlined in [IIAB Menuing](https://github.com/iiab/iiab/wiki/IIAB-Menuing).
+
+Consider also IIAB's [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
 
 Most IIAB implementers will also then want to install [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps), as suitable for their region or continent.
 
