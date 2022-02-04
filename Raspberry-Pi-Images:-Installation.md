@@ -91,7 +91,7 @@ The two "child" .json files must be re-generated every time IIAB publishes a new
 - https://github.com/iiab/iiab-factory/pull/113
 - https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager/
 
-**_[Dec 2021 / Feb 2022 simplification:]_**
+**_[Dec 2021 / Feb 2022...simplification:]_**
 
 - https://github.com/iiab/iiab-factory/pull/199
 - https://github.com/iiab/iiab/issues/3060
