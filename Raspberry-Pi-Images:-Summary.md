@@ -78,5 +78,5 @@ Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspb
 | :--- | :--- | :--- | :--- | :--- |
 | Raspberry Pi OS with desktop (32-bit) | MEDIUM | 3.2G&nbsp;.zip (12G&nbsp;.img) | 19-32 on Raspberry Pi 3 B+, 4 & 400<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Graphical Desktop easier for beginners              |
 | Raspberry Pi OS Lite (32-bit) | SMALL | 1.5G&nbsp;.zip (6.9G&nbsp;.img) | 19-32 on Raspberry Pi 3 B+, 4 & 400<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Uses less RAM and SD card (headless) |
-| Raspberry Pi OS Lite (32-bit) | MEDICAL | 1.3G&nbsp;.zip (5.2G&nbsp;.img) | 19-32 on Raspberry Pi 3 B+, 4 & 400<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Medical Edition, e.g. for Raspberry Pi Zero W (headless) |
+| Raspberry Pi OS Lite (32-bit) | MEDICAL | 1.3G&nbsp;.zip (5.2G&nbsp;.img) | 19-32 on Raspberry Pi 3 B+, 4 & 400<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Medical Edition, e.g. for Pi Zero W (headless) |
 <!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
