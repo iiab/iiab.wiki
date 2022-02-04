@@ -16,7 +16,7 @@ ASIDE: If you want the very latest IIAB software, instead of installing an IIAB 
 
    1. Click **CHOOSE OS** to pick an IIAB image.  <!--2. Pick 1 of the 3 choices in the table below.-->
 
-      See [IIAB Image Choices](#iiab-image-choices) (below) for more details of what each image contains.
+      See [IIAB Image Choices](#iiab-image-choices) (table below) for details on each image.
 
    2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
 
