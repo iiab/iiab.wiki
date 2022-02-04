@@ -68,13 +68,13 @@ ASIDE: If you want the very latest IIAB software (images can occasionally be mon
    sudo passwd root
    ```-->
 
-10. Finally, use IIAB's browser-based **Admin Console** to [add content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
+10. Finally, use IIAB's browser-based **Admin Console** to [add content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
 
 ## IIAB Image Choices
 
 Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
-| OS | [IIAB <br>Apps ](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL AN [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) PRE-RELEASE IF YOU WANT 30-32 WIFI CLIENTS; SEE PR [#3103](https://github.com/iiab/iiab/pull/3103) FOR MORE DETAIL] | Features |
+| OS | [IIAB Apps](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | Max WiFi Clients [[OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY! INSTALL AN [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) PRE-RELEASE IF YOU WANT 30-32 WIFI CLIENTS; SEE PR [#3103](https://github.com/iiab/iiab/pull/3103) FOR MORE DETAIL] | Features |
 | :--- | :--- | :--- | :--- | :--- |
 | Raspberry Pi OS with desktop (32-bit) | MEDIUM | 3.2G&nbsp;.zip (12G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Graphical Desktop, easier for beginners              |
 | Raspberry Pi OS Lite (32-bit) | SMALL | 1.5G&nbsp;.zip (6.9G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Uses less RAM and SD card (headless) |
