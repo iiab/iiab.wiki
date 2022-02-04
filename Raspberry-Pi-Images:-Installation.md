@@ -87,15 +87,16 @@ The "parent" (images.json, sourced from os_list_imagingutility.json) only needs 
 
 The two "child" .json files must be re-generated every time IIAB publishes a new image, using techniques outlined here: (e.g. this happens every few of months, typically soon after an IIAB release)
 
-- https://github.com/iiab/iiab/issues/2446
-- https://github.com/iiab/iiab-factory/pull/113
-- https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager/
+- [#2446](https://github.com/iiab/iiab/issues/2446)
+- PR [iiab/iiab-factory#113](https://github.com/iiab/iiab-factory/pull/113)
+- [github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager/](https://github.com/iiab/iiab-factory/tree/master/box/rpi/iiab-imager/)
 
 **_[Dec 2021 / Feb 2022...simplification:]_**
 
-- https://github.com/iiab/iiab-factory/pull/199
-- https://github.com/iiab/iiab/issues/3060
-- https://github.com/iiab/iiab-factory/tree/master/box/rpi/
-- https://downloads.raspberrypi.org/os_list_imagingutility.json _[Last modified 2021-05-28]_
-- https://downloads.raspberrypi.org/os_list_imagingutility_v2.json _[Last modified 2021-02-03]_
-- https://downloads.raspberrypi.org/os_list_imagingutility_v3.json _[Last modified 2021-02-03]_
+- [#3060](https://github.com/iiab/iiab/issues/3060)
+- PR [iiab/iiab-factory#199](https://github.com/iiab/iiab-factory/pull/199)
+- PR [iiab/iiab-factory#206](https://github.com/iiab/iiab-factory/pull/206)
+- [github.com/iiab/iiab-factory/tree/master/box/rpi/](https://github.com/iiab/iiab-factory/tree/master/box/rpi/)
+- [downloads.raspberrypi.org/os_list_imagingutility.json](https://downloads.raspberrypi.org/os_list_imagingutility.json) [Last modified 2021-05-28]
+- [downloads.raspberrypi.org/os_list_imagingutility_v2.json](https://downloads.raspberrypi.org/os_list_imagingutility_v2.json) [Last modified 2021-02-03]
+- [downloads.raspberrypi.org/os_list_imagingutility_v3.json](https://downloads.raspberrypi.org/os_list_imagingutility_v3.json) [Last modified 2021-02-03]
