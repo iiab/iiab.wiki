@@ -27,6 +27,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's Upgraded?
 
+- [Kiwix 3.2.0-1](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)), based on libzim 7.2.0 ([changelog](https://github.com/openzim/libzim/blob/master/ChangeLog)) and libkiwix 10.0.1 ([changelog](https://github.com/kiwix/libkiwix/blob/master/ChangeLog)), with URL _box/kiwix_  <sub><sub>[PR #3115](https://github.com/iiab/iiab/pull/3115)</sub></sub>
 - [WordPress 5.9+](https://wordpress.org/news/2022/01/josephine/) ([5.9 field guide](https://make.wordpress.org/core/2022/01/10/wordpress-5-9-field-guide/), [5.8 field guide](https://make.wordpress.org/core/2021/07/03/wordpress-5-8-field-guide/), 
  [5.7 field guide](https://make.wordpress.org/core/2021/02/23/wordpress-5-7-field-guide/), [5.6 field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_  <sub><sub>[PR #2836](https://github.com/iiab/iiab/pull/2836)</sub></sub>
 - [Node-RED 2.2.0+](https://nodered.org/blog/) ([changelog](https://github.com/node-red/node-red/blob/master/CHANGELOG.md), [docs](https://nodered.org/docs/)) with URL _box/nodered_
