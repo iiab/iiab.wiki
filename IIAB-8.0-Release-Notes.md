@@ -29,4 +29,4 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 - [WordPress 5.9+](https://wordpress.org/news/2022/01/josephine/) ([5.9 field guide](https://make.wordpress.org/core/2022/01/10/wordpress-5-9-field-guide/), [5.8 field guide](https://make.wordpress.org/core/2021/07/03/wordpress-5-8-field-guide/), 
  [5.7 field guide](https://make.wordpress.org/core/2021/02/23/wordpress-5-7-field-guide/), [5.6 field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_  <sub><sub>[PR #2836](https://github.com/iiab/iiab/pull/2836)</sub></sub>
-- [PHP 8.1](https://www.php.net/releases/8.1/en.php) preliminary support, for OS's like Ubuntu 22.04  <sub><sub>[PR #2832]
+- [PHP 8.1](https://www.php.net/releases/8.1/en.php) preliminary support, for OS's like Ubuntu 22.04  <sub><sub>[PR #2832](https://github.com/iiab/iiab/pull/2832)</sub></sub>
