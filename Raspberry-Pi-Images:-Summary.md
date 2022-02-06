@@ -8,7 +8,9 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 The current IIAB images are [IIAB 8.0 Beta 1](https://github.com/iiab/iiab/releases) from 2022-02-03.
 
-If instead you want the very latest IIAB software, that is intensively QA'd for [CI/CD](https://en.wikipedia.org/wiki/CI/CD), please use the 1-line installer at [download.iiab.io](https://download.iiab.io) (and check out IIAB's _NEW_ **[Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)**).
+If instead you want the very latest IIAB software, that is intensively QA'd for [CI/CD](https://en.wikipedia.org/wiki/CI/CD), please use the 1-line installer at [download.iiab.io](https://download.iiab.io) (instead of an IIAB image).
+
+In any case, check out IIAB's _NEW_ **[Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)**.
 
 ## Install an IIAB Image
 
