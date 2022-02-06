@@ -37,5 +37,3 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[PR #3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
 ### Known Issues
-
-- ?
