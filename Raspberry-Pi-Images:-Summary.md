@@ -12,7 +12,7 @@ ASIDE: IIAB images can occasionally be months out-of-date, so if you want the ve
 
 2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
 
-3. Run `rpi-imager --repo http://iiab.io/fast.json`  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:-->
+3. Run **`rpi-imager --repo http://iiab.io/fast.json`**  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:-->
 
    1. Click **CHOOSE OS** to pick an IIAB image.  <!--2. Pick 1 of the 3 choices in the table below.-->
 
