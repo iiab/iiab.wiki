@@ -4,15 +4,13 @@
 
 _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate))--> directly to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; **It's That Easy!**_
 
-## Version
+## Install an IIAB Image
 
 The current IIAB images are [IIAB 8.0 Beta 1](https://github.com/iiab/iiab/releases) from 2022-02-03.
 
 If instead you want the very latest IIAB software, that is intensively QA'd for [CI/CD](https://en.wikipedia.org/wiki/CI/CD), please use the 1-line installer at [download.iiab.io](https://download.iiab.io) (instead of an IIAB image).
 
 In any case, check out IIAB's _NEW_ **[Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)**.
-
-## Install an IIAB Image
 
 1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
 
