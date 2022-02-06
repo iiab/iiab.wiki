@@ -36,7 +36,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - [Node-RED 2.2.0+](https://nodered.org/blog/) ([changelog](https://github.com/node-red/node-red/blob/master/CHANGELOG.md), [docs](https://nodered.org/docs/)) with URL _box/nodered_
 - [Gitea 1.16+](https://github.com/iiab/iiab/tree/master/roles/gitea#gitea-readme) ([changelog](https://github.com/go-gitea/gitea/releases), [blog](https://blog.gitea.io/)), lightweight self-hosted "GitHub" version control system, to learn to code collaboratively, with URL _box/gitea_  <sub><sub>[PR #3112](https://github.com/iiab/iiab/pull/3112)</sub></sub>
 - [PHP 8.1](https://www.php.net/releases/8.1/en.php) preliminary support, for OS's like [Ubuntu 22.04 LTS](https://www.omgubuntu.co.uk/2022/01/ubuntu-22-04-release-features)  <sub><sub>[PR #2832](https://github.com/iiab/iiab/pull/2832)</sub></sub>
-- Raspberry Pi Wi-Fi firmware reliability/scalability fixes  <sub><sub>[PR #3103](https://github.com/iiab/iiab/pull/3103)</sub></sub>
+- Raspberry Pi Wi-Fi firmware reliability/scalability options  <sub><sub>[PR #3103](https://github.com/iiab/iiab/pull/3103)</sub></sub>
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[PR #3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
 ### Known Issues
