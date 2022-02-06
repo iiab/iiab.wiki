@@ -22,3 +22,10 @@ Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box
 Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
 
 **_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?_**
+
+### What's New?
+
+### What's Upgraded?
+
+- [WordPress 5.9+](https://wordpress.org/news/2022/01/josephine/) ([5.9 field guide](https://make.wordpress.org/core/2022/01/10/wordpress-5-9-field-guide/), [5.8 field guide](https://make.wordpress.org/core/2021/07/03/wordpress-5-8-field-guide/), 
+ [5.7 field guide](https://make.wordpress.org/core/2021/02/23/wordpress-5-7-field-guide/), [5.6 field guide](https://make.wordpress.org/core/2020/11/20/wordpress-5-6-field-guide/)) with URL _box/wordpress_  <sub><sub>[PR #2836](https://github.com/iiab/iiab/pull/2836)</sub></sub>
