@@ -1,6 +1,6 @@
 # IIAB Images for Raspberry Pi
 
-[Raspberry Pi Imager](https://www.raspberrypi.com/software/) makes it incredibly easy to install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) on a Raspberry Pi (March 2020 [blog post](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/)).
+[Raspberry Pi Imager](https://www.raspberrypi.com/software/) (March 2020 [blog post](https://www.raspberrypi.com/news/raspberry-pi-imager-imaging-utility/)) makes it incredibly easy to install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) on a Raspberry Pi.
 
 _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate))--> directly to your microSD card &mdash; that you'll later insert and run in your Raspberry Pi &mdash; **It's That Easy!**_
 
