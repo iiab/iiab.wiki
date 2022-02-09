@@ -42,4 +42,4 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### Known Issues
 
-- New ZIM files display an articleCount that is inflated about 2X or 3X higher than the real number.  <sub><sub>[kiwix/kiwix-tools#536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
+- New ZIM files display an articleCount on http://box.lan, that is inflated about 2X or 3X higher than the real number.  <sub><sub>[kiwix/kiwix-tools#536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
