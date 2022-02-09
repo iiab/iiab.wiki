@@ -41,3 +41,5 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[PR #3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
 ### Known Issues
+
+- New ZIM files display an articleCount that is inflated about 2X or 3X higher than the real number.  <sub><sub>[PR #536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
