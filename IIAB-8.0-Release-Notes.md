@@ -42,4 +42,4 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### Known Issues
 
-- Recently published ZIM files display an erroneous articleCount (on your IIAB home page http://box.lan) that is inflated about 2X or 3X higher than the correct number.  <sub><sub>[kiwix/kiwix-tools#536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
+- Recently published ZIM files display an erroneous articleCount (on your IIAB home page http://box.lan) that's typically inflated about 2X or 3X higher than the correct number.  <sub><sub>[kiwix/kiwix-tools#536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
