@@ -47,7 +47,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer &mdash; until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now) and npm 8.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
-     * Until approx [February 2022](https://www.reddit.com/r/Ubuntu/comments/sehecb/will_2204_lts_ship_with_python_310/), you will need to revert `python_ver: 3.10` to `python_ver: 3.9` in [/opt/iiab/iiab/vars/ubuntu-2204.yml](https://github.com/iiab/iiab/blob/master/vars/ubuntu-2204.yml#L29) before installing IIAB: [#3049](https://github.com/iiab/iiab/issues/3049)
+     * Until approx [March 2022](https://www.reddit.com/r/Ubuntu/comments/sehecb/will_2204_lts_ship_with_python_310/), you will need to revert `python_ver: 3.10` to `python_ver: 3.9` in [/opt/iiab/iiab/vars/ubuntu-2204.yml](https://github.com/iiab/iiab/blob/master/vars/ubuntu-2204.yml#L29) before installing IIAB: [#3049](https://github.com/iiab/iiab/issues/3049)
      * As of 2022-02-26, you need to add these 2 lines into /etc/iiab/local_vars.yml : [#3126](https://github.com/iiab/iiab/issues/3126)
        * usb_lib_install: False
        * usb_lib_enabled: False
