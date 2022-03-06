@@ -25,6 +25,8 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
+- Preliminary support for [Ubuntu 22.04 LTS](https://linuxconfig.org/ubuntu-22-04-features-and-release-date), if you read Section 2. of https://github.com/iiab/iiab/wiki/IIAB-Platforms
+
 ### What's Upgraded?
 
 - [Calibre-Web 0.6.17+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
