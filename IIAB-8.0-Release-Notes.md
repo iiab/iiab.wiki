@@ -27,9 +27,9 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's Upgraded?
 
-- [Kiwix 3.2.0-1](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)), based on libzim 7.2.0 ([changelog](https://github.com/openzim/libzim/blob/master/ChangeLog)) and libkiwix 10.0.1 ([changelog](https://github.com/kiwix/libkiwix/blob/master/ChangeLog)), with URL _box/kiwix_  <sub><sub>[PR #3115](https://github.com/iiab/iiab/pull/3115)</sub></sub>
 - [Calibre-Web 0.6.17+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
 docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web)) with customizable URL's _box/books, box/libros, box/livres_
+- [Kiwix 3.2.0-1](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)), based on libzim 7.2.0 ([changelog](https://github.com/openzim/libzim/blob/master/ChangeLog)) and libkiwix 10.0.1 ([changelog](https://github.com/kiwix/libkiwix/blob/master/ChangeLog)), with URL _box/kiwix_  <sub><sub>[PR #3115](https://github.com/iiab/iiab/pull/3115)</sub></sub>
 - [Kolibri 0.15.1+](https://github.com/learningequality/kolibri/releases) ([changelog](https://github.com/learningequality/kolibri/releases), [blog](https://blog.learningequality.org/)), can now export/import Kolibri Channels to/from USB drives, with URL _box/kolibri_  <sub><sub>[PR #2715](https://github.com/iiab/iiab/pull/2715)</sub></sub>
 - [Moodle 4.0](https://docs.moodle.org/dev/Roadmap#Roadmap_timeline) (ETA [April 2022](https://docs.moodle.org/dev/Releases#Version_support)) with URL _box/moodle_  <sub><sub>[PR #2841](https://github.com/iiab/iiab/pull/2841)</sub></sub> <sub><sub>[PR #2869](https://github.com/iiab/iiab/pull/2869)</sub></sub>
 - [Nextcloud 24+](https://nextcloud.com/blog/) (ETA [2022-04-26](https://github.com/nextcloud/server/wiki/Maintenance-and-Release-Schedule#nextcloud-24), [changelog](https://nextcloud.com/changelog/#latest24)) with URL _box/nextcloud_  <sub><sub>[PR #2684](https://github.com/iiab/iiab/pull/2684)</sub></sub>
