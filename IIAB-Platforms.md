@@ -48,6 +48,9 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * As of 2022-02-26, you need to add these 2 lines into /etc/iiab/local_vars.yml : [#3126](https://github.com/iiab/iiab/issues/3126)
        * usb_lib_install: False
        * usb_lib_enabled: False
+     * As of 2022-03-07, you might need these 2 lines in /etc/iiab/local_vars.yml : [#3130](https://github.com/iiab/iiab/issues/3130)
+       * calibreweb_install: False
+       * calibreweb_enabled: False
      * As of 2021-11-25, beware that http://box.lan/lokole and http://box.lan/nodered show "502 Bad Gateway" while http://box.lan/wordpress shows "HTTP ERROR 500" : [#3047](https://github.com/iiab/iiab/issues/3047)
      * As of 2022-02-26, the latest versions of Nextcloud (23) and Moodle (3.11.x) do not yet work with PHP 8.1
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
