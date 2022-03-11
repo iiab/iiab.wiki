@@ -25,6 +25,9 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
+- Support for [both](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) 32-bit and 64-bit versions of Raspberry Pi OS:
+  - The 32-bit OS allows Internet-in-a-Box microSD cards to be used in Raspberry Pi Zero W and Zero 2 W computers.
+  - The 64-bit OS allows schools to build up thoughtful e-book collections, if you install the [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) command (by running, `apt install calibre`) which is no longer possible on a 32-bit OS.
 - Preliminary support for [Ubuntu 22.04 LTS](https://linuxconfig.org/ubuntu-22-04-features-and-release-date) pre-release daily builds, if you read Section 2. of https://github.com/iiab/iiab/wiki/IIAB-Platforms
 
 ### What's Upgraded?
