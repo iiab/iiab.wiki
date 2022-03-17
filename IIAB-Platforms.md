@@ -55,7 +55,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * As of 2022-03-16, you need to _add_ these 2 lines into /etc/iiab/local_vars.yml : [#3126](https://github.com/iiab/iiab/issues/3126)
        * usb_lib_install: False
        * usb_lib_enabled: False
-     * As of 2022-03-16, the latest versions of Nextcloud (23) and Moodle (3.11.x) do not yet work with PHP 8.1
+     * As of 2022-03-16, the latest versions of Nextcloud (23.0.2) and Moodle (3.11.6) do not yet work with PHP 8.1
      * As of 2022-03-16, Kolibri 0.15.1 provisioning fails with Python 3.10 (django.db.models issues).
      * As of 2022-03-16, roles/internetarchive does not install (on any Ubuntu, and possible other OS's too?  [#3140](https://github.com/iiab/iiab/issues/3140)
      * As of 2022-03-16, `sudo iiab` is sometimes blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one workaround is to run:
