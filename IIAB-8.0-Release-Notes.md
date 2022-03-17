@@ -29,7 +29,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
   - This [32-bit OS](https://www.raspberrypi.com/software/operating-systems/) allows Internet-in-a-Box microSD cards to be used in legacy $10 Raspberry Pi Zero W.
   - This [64-bit OS](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/) ([Lite](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) or [with desktop](https://downloads.raspberrypi.org/raspios_arm64/images/)) allows schools to build up thoughtful e-book collections, if you run `sudo apt install calibre`, which installs essential tools like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) and [ebook-convert](https://manual.calibre-ebook.com/generated/en/ebook-convert.html).  BONUS: Your Internet-in-a-Box microSD card will work in $15 Zero 2 W computers (if you don't overstress its 512MB RAM!)
 - Preliminary support for [Ubuntu 22.04 LTS](https://linuxconfig.org/ubuntu-22-04-features-and-release-date) pre-release daily builds, if you read Section 2. of [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms).
-- If you clone your IIAB onto a larger external USB disk or SSD, you can use the entire new disk (if you create a file named `/.expand-rootfs` and then reboot the new IIAB, which will auto-expand the root filesystem).  <sub><sub>[PR #3137](https://github.com/iiab/iiab/pull/3137)</sub></sub>
+- If you clone your IIAB onto a larger microSD, disk, SSD or USB stick, you can make use of the entire space on the new media (if you create a file named `/.expand-rootfs` and then reboot the new IIAB, which will auto-expand its root filesystem).  <sub><sub>[PR #3137](https://github.com/iiab/iiab/pull/3137)</sub></sub>
 
 ### What's Upgraded?
 
