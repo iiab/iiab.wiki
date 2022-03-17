@@ -52,16 +52,12 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer &mdash; until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now) and npm 8.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
-     * As of 2022-02-26, you need to add these 2 lines into /etc/iiab/local_vars.yml : [#3126](https://github.com/iiab/iiab/issues/3126)
+     * As of 2022-03-16, you need to _add_ these 2 lines into /etc/iiab/local_vars.yml : [#3126](https://github.com/iiab/iiab/issues/3126)
        * usb_lib_install: False
        * usb_lib_enabled: False
-     * As of 2022-02-26, the latest versions of Nextcloud (23) and Moodle (3.11.x) do not yet work with PHP 8.1
-     * As of 2022-03-16, you need these 2 lines in /etc/iiab/local_vars.yml, as Kolibri 0.15.1 provisioning fails with Python 3.10 (django.db.models issues)
-       * kolibri_install: False
-       * kolibri_enabled: False
-     * As of 2022-03-16, roles/internetarchive does not install (on any Ubuntu, and possible other OS's too?  Use the following 2 lines in /etc/iiab/local_vars.yml  [#3140](https://github.com/iiab/iiab/issues/3140)
-       * internetarchive_install: False
-       * internetarchive_enabled: False
+     * As of 2022-03-16, the latest versions of Nextcloud (23) and Moodle (3.11.x) do not yet work with PHP 8.1
+     * As of 2022-03-16, Kolibri 0.15.1 provisioning fails with Python 3.10 (django.db.models issues).
+     * As of 2022-03-16, roles/internetarchive does not install (on any Ubuntu, and possible other OS's too?  [#3140](https://github.com/iiab/iiab/issues/3140)
      * As of 2022-03-16, `sudo iiab` is sometimes blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one workaround is to run:
        ```
        apt-key list
