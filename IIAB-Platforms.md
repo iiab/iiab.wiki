@@ -52,7 +52,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer &mdash; until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 12.x.y (for now) and npm 8.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
-     * usbmount won't be available on Ubuntu 22.04 very unfortunately, according to Ubuntu and Debian tickets listed off [#3126](https://github.com/iiab/iiab/issues/3126).  So until further notice, you need to _add_ these 2 lines into /etc/iiab/local_vars.yml : 
+     * usbmount (the basis for IIAB's [roles/usb_lib](https://github.com/iiab/iiab/tree/master/roles/usb_lib) etc) won't be available on Ubuntu 22.04 very unfortunately, according to Ubuntu and Debian tickets listed off [#3126](https://github.com/iiab/iiab/issues/3126).  So until further notice, you need to _add_ these 2 lines into /etc/iiab/local_vars.yml : 
        * usb_lib_install: False
        * usb_lib_enabled: False
      * As of 2022-03-16, the latest versions of Nextcloud (23.0.2) and Moodle (3.11.6) do not yet work with PHP 8.1
