@@ -58,8 +58,8 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * As of 2022-03-07, you might need these 2 lines in /etc/iiab/local_vars.yml : [#3130](https://github.com/iiab/iiab/issues/3130)
        * calibreweb_install: False
        * calibreweb_enabled: False
-     * As of 2021-11-25, beware that http://box.lan/lokole and http://box.lan/nodered show "502 Bad Gateway" while http://box.lan/wordpress shows "HTTP ERROR 500" : [#3047](https://github.com/iiab/iiab/issues/3047)
      * As of 2022-02-26, the latest versions of Nextcloud (23) and Moodle (3.11.x) do not yet work with PHP 8.1
+     * As of 2021-11-25, beware that http://box.lan/lokole and http://box.lan/nodered showed "502 Bad Gateway" while http://box.lan/wordpress showed "HTTP ERROR 500" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
    * Raspberry Pi Desktop for PC a.k.a. [Debian Buster with Raspberry Pi Desktop](https://downloads.raspberrypi.org/rpd_x86/images/) _(for PC, x86_64 VM, or Mac)_ will NOT work with modern Node.js apps — as a result of this distro's hybrid 32-bit and 64-bit CPU arch legacy (specifically, i386-instead-of-amd64 versions of python3 packages) which lead to serious Node.js 10.x problems across the board.  Sugarizer can be made to work if absolutely necessary.  But this is ENTIRELY AT YOUR OWN RISK.  Extensive details written up on 2021-07-21: [#2873](https://github.com/iiab/iiab/issues/2873)
