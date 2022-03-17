@@ -62,6 +62,14 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * As of 2022-03-16, roles/internetarchive does not install (on any Ubuntu, and possible other OS's too?  Use the following 2 lines in /etc/iiab/local_vars.yml  [#3140](https://github.com/iiab/iiab/issues/3140)
        * internetarchive_install: False
        * internetarchive_enabled: False
+     * As of 2022-03-16, `sudo iiab` is sometimes blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one workaround is to run:
+       ```
+       apt-key list
+       rm /etc/apt/sources.list.d/mongodb-org.list
+       apt-key del 90CF B1F5
+       rm /etc/apt/sources.list.d/yarn.list
+       apt-key del 86E5 0310
+       ```
      * <strike>As of 2022-03-07, Calibre-Web would not install: [#3130](https://github.com/iiab/iiab/issues/3130)</strike>
      * As of 2021-11-25, beware that http://box.lan/lokole and http://box.lan/nodered showed "502 Bad Gateway" <strike>while http://box.lan/wordpress showed "HTTP ERROR 500"</strike> : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
