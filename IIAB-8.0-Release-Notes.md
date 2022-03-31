@@ -51,4 +51,4 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web)) with customiz
 ### Known Issues
 
 - Recently published ZIM files display an erroneous articleCount (on your IIAB home page http://box.lan) that's typically inflated about 2X or 3X higher than the correct number.  <sub><sub>[kiwix/kiwix-tools#536](https://github.com/kiwix/kiwix-tools/issues/536)</sub></sub>
-- Lokole (rural/offline email) does not install on OS's with Python 3.9+.  <sub><sub>[#3132](https://github.com/iiab/iiab/issues/3132)</sub></sub>
+- Lokole (rural/offline email) needs to be installed "twice" as explained at: [#2833 (comment)](https://github.com/iiab/iiab/issues/2833#issuecomment-931559600).  Lokole's requirements.txt file needs to be updated upstream ([ascoderu/lokole#585](https://github.com/ascoderu/lokole/issues/585)), so in the meantime IIAB has implemented a temporary workaround patch ([PR #3149](https://github.com/iiab/iiab/pull/3149)).
