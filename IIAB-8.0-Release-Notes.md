@@ -34,7 +34,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's Upgraded?
 
-- [Calibre-Web 0.6.17+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
+- [Calibre-Web 0.6.18+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
 docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web)) with customizable URL's _box/books, box/libros, box/livres_
 - [Kiwix 3.2.0-2](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)), based on libzim 7.2.0 ([changelog](https://github.com/openzim/libzim/blob/master/ChangeLog)) and libkiwix 10.0.1 ([changelog](https://github.com/kiwix/libkiwix/blob/master/ChangeLog)), with URL _box/kiwix_  <sub><sub>[PR #3115](https://github.com/iiab/iiab/pull/3115)</sub></sub>
 - [Kolibri 0.15.1+](https://github.com/learningequality/kolibri/releases) ([changelog](https://github.com/learningequality/kolibri/releases), [blog](https://blog.learningequality.org/)), can now export/import Kolibri Channels to/from USB drives, with URL _box/kolibri_  <sub><sub>[PR #2715](https://github.com/iiab/iiab/pull/2715)</sub></sub>
