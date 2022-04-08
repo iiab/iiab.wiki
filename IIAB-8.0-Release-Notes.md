@@ -32,6 +32,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - Clear choices as to how many student Wi-Fi connections are realistic, with your Raspberry Pi Zero W, 3 or 4's internal hotspot.  Set `rpizerow_rpi3_wifi_firmware` and/or `rpi3bplus_rpi4_wifi_firmware` in your IIAB's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) depending on your scalability-versus-features needs.  <sub><sub>[PR #3103](https://github.com/iiab/iiab/pull/3103)</sub></sub>
 - It's now super easy to [remotely support your IIAB](https://github.com/iiab/iiab/tree/master/roles/remoteit#remote-support-of-an-internet-in-a-box-using-httpsremoteit) using https://remote.it — see also [“How can I remotely manage my Internet-in-a-Box?”](https://wiki.iiab.io/go/FAQ#How_can_I_remotely_manage_my_Internet-in-a-Box?)  <sub><sub>[PR #3161](https://github.com/iiab/iiab/pull/3161)</sub></sub>
 - If you clone your IIAB onto a larger microSD, disk, SSD or USB stick, you can make use of the entire space on the new media (if you create a file named `/.expand-rootfs` and then reboot the new IIAB, which will auto-expand its root filesystem).  This also now works with external USB boot drives.  <sub><sub>[PR #3137](https://github.com/iiab/iiab/pull/3137)</sub></sub>
+- OpenStreetMap and Satellite Data will offer completely new data, expected by May 2022.  <sub>[PR #3165](https://github.com/iiab/iiab/pull/3165)</sub></sub>
 
 ### What's Upgraded?
 
