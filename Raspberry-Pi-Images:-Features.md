@@ -50,7 +50,7 @@ Finally, see also [What OS should I use?](https://wiki.iiab.io/go/FAQ#What_OS_sh
 ### Pros
 
 <!--1. More clients -- Ubuntu has been verified to support 32 simultaneous WiFi clients.  _[at least that was true with Ubuntu 19.10; BEWARE this is likely no longer true with Ubuntu 20.04 !]_-->
-1. The 64-bit OS appears to be about 15% faster.
+1. In 2020, this 64-bit OS was measured to be about 15% faster than 32-bit RasPiOS.  _(However in 2022, [64-bit RasPiOS](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/) was measured to be ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit&num=1) than 32-bit RasPiOS...)_
 
 ### Cons
 
