@@ -58,7 +58,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * As of 2022-03-31, the latest versions of Nextcloud (23.0.3) and Moodle (3.11.6) do not yet work with PHP 8.1
      * As of 2022-03-16, Kolibri 0.15.1 provisioning failed with Python 3.10 (django.db.models issues).
      * <strike>As of 2022-03-16, roles/internetarchive did not install (on any Ubuntu, and possible other OS's too?</strike>  [#3140](https://github.com/iiab/iiab/issues/3140)
-     * As of 2022-03-16, `sudo iiab` is sometimes blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one crude workaround is to run:
+     * As of 2022-04-13, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one crude workaround (so you can continue installing other things) is to run:
        ```
        apt-key list
        rm /etc/apt/sources.list.d/mongodb-org.list
