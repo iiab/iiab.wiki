@@ -33,7 +33,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - It's now super easy to [remotely support your IIAB](https://github.com/iiab/iiab/tree/master/roles/remoteit#remote-support-of-an-internet-in-a-box-using-httpsremoteit) using https://remote.it — see also [“How can I remotely manage my Internet-in-a-Box?”](https://wiki.iiab.io/go/FAQ#How_can_I_remotely_manage_my_Internet-in-a-Box?)  <sub><sub>[PR #3161](https://github.com/iiab/iiab/pull/3161)</sub></sub>
 - If you clone your IIAB onto a larger microSD, disk, SSD or USB stick, you can make use of the entire space on the new media (if you create a file named `/.expand-rootfs` and then reboot the new IIAB, which will auto-expand its root filesystem).  This also now works with external USB boot drives.  <sub><sub>[PR #3137](https://github.com/iiab/iiab/pull/3137)</sub></sub>
 - OpenStreetMap and Satellite Data will offer completely new data, expected by May 2022.  <sub>[PR #3165](https://github.com/iiab/iiab/pull/3165)</sub></sub>
-- Analytics options beyond AWStats, using Matomo 5.0.0 ETA [2022-05-18](https://github.com/matomo-org/matomo/milestone/134)    <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
+- Analytics options beyond [AWStats](https://awstats.sourceforge.io/) (e.g. box/awstats), using Matomo 5.0.0 ETA [2022-05-18](https://github.com/matomo-org/matomo/milestone/134)    <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
 
 ### What's Upgraded?
 
