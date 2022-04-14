@@ -64,7 +64,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        rm /etc/apt/sources.list.d/mongodb-org.list
        apt-key del 90CF B1F5
        ```
-       Likewise running these 2 lines is (sometimes!) necessary:
+       Likewise run these 2 lines, if you installed roles/internetarchive: (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install)
        ```
        rm /etc/apt/sources.list.d/yarn.list
        apt-key del 86E5 0310
