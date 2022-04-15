@@ -21,7 +21,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 ### Windows
 
-1. In File Manager, double-click the downloaded file (e.g. **imager-1.7.1.exe**) to install it.
+1. In File Manager, double-click the downloaded file (e.g. **imager-1.7.2.exe**) to install it.
 2. **Raspberry Pi Imager** should now be in your Windows Start menu.  _However you need to launch it in a different way — so proceed to Step 3._  <!--On my Windows 10 machine, after doing the install process, there is a new-->
 3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command: (make sure to include the quotes!)
    ```
@@ -41,7 +41,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
 3. If your OS is Ubuntu for x86 (Desktop version), then run:
    ```
    cd ~/Downloads
-   sudo apt install ./imager_1.7.1_amd64.deb    # ADJUST VERSION NUMBER AS NECESSARY!
+   sudo apt install ./imager_1.7.2_amd64.deb    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
 4. Check that it's now installed at: **/usr/bin/rpi-imager**
 5. Run this command:
@@ -61,7 +61,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
 
 ### macOS
 
-1. Open the downloaded file (e.g. ```imager-1.7.1.dmg```) in **Finder** by double clicking on it.
+1. Open the downloaded file (e.g. ```imager-1.7.2.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
 3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be in **Applications > Utilities** &mdash; if you want to use it often, drag Terminal.app to the menu bar at the top of your screen)
    ```
