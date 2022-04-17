@@ -136,7 +136,8 @@ OUTSIDE OF APPLIANCE MODE:
 
 FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained in [local_vars.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml) around Line 82).
 
-(2) In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  Not all Wi-Fi firmware supports this!  But if you want to try, use the Linux command-line:
+(2) In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  Not all Wi-Fi firmware supports this!  But if you want to try, use these 3 commands at the Linux command-line:
+
   1. After IIAB's software is fully installed, run `sudo iiab-hotspot-off`
   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `raspi-config` if it's a Raspberry Pi, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.
   3. Run `sudo iiab-hotspot-on` then Reboot, to verify that "student" WiFi devices can once again connect to your IIAB!  _Note: "student" WiFi devices (i.e. your IIAB's WiFi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/9e0ffcf5a7b06c3b407d3e740e46910f37f30dea/vars/local_vars_medium.yml#L85-L87)._
