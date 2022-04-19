@@ -50,6 +50,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web)) with customiz
 - [Node-RED 2.2.2+](https://nodered.org/blog/) ([changelog](https://github.com/node-red/node-red/blob/master/CHANGELOG.md), [docs](https://nodered.org/docs/)) with URL _box/nodered_
 - [Gitea 1.16.5+](https://github.com/iiab/iiab/tree/master/roles/gitea#gitea-readme) ([changelog](https://github.com/go-gitea/gitea/releases), [blog](https://blog.gitea.io/)), lightweight self-hosted "GitHub" version control system, to learn to code collaboratively, with URL _box/gitea_  <sub><sub>[PR #3112](https://github.com/iiab/iiab/pull/3112)</sub></sub>
 - [PHP 8.1](https://www.php.net/releases/8.1/en.php) preliminary support, for OS's like [Ubuntu 22.04 LTS](https://www.omgubuntu.co.uk/2022/01/ubuntu-22-04-release-features)  <sub><sub>[PR #2832](https://github.com/iiab/iiab/pull/2832)</sub></sub>
+- [Node.js 18.x](https://nodejs.org/en/blog/announcements/v18-release-announce/) preliminary support, ETA Q2 2022  <sub><sub>[PR #3186](https://github.com/iiab/iiab/pull/3186)</sub></sub>
 - [ansible-core 2.13](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_13.html) (ETA [2022-05-23](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_13.html#release-phase)) as implemented by [scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[#3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
