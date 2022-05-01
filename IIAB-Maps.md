@@ -196,6 +196,8 @@ In reverse chronological order:
 
 - [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["How do I add zoomable maps for my region?"](https://wiki.iiab.io/go/FAQ#How_do_I_add_zoomable_maps_for_my_region.3F)
 - What's New with IIAB Maps in IIAB 8.0?  https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
+- Overview of a Stand Alone Pipeline for Vector Map Regions, April 2022: https://github.com/iiab/maps/blob/master/osm-source/jupyter-code/maps.ipynb
+- Recipe for Generating Map Regions, January 2021: https://github.com/iiab/maps/wiki
 - Living Docs for IIAB 7.0 Maps, June 2019: https://github.com/iiab/iiab/issues/1710
 - History And Architecture, June 2019: https://github.com/iiab/maps/blob/master/docs/README.md#history-and-architecture
 - Design Notes, May 2019: https://github.com/iiab/maps/blob/ebcb43e54979023b33720f51dc3b07c6673c7e42/docs/readme.md
