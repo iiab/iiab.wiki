@@ -169,7 +169,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 
 Much of the original work on IIAB Maps was coordinated by Braddock Gaskill and Joel Steres in 2012-2015.
 
-More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)), June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)) and October 2020 (for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)).
+More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)), June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)), October 2020 (for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)) and April 2022 (for [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes)).
 
 Thank you also to Tim Moody, Jerry Vonau, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
