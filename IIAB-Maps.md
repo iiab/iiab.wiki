@@ -177,12 +177,13 @@ Thank you also to Tim Moody, Jerry Vonau, Adam Holt, Anish Mangal, Avni Khatri, 
 ## Software (Source Code)
 
 - https://github.com/iiab/maps
+  - https://github.com/iiab/maps/blob/master/docs/README.md
   - Jupyter Notebook: https://github.com/iiab/maps/blob/master/osm-source/jupyter-code/maps.ipynb ([original](https://github.com/georgejhunt/maps/blob/maps7.3/osm-source/jupyter-code/maps.ipynb))
   - [/usr/bin/iiab-install-map-region](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-install-map-region)
   - [/usr/bin/iiab-extend-sat.py](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-extend-sat.py)
   - [/usr/bin/iiab-update-map](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-update-map)
 - https://github.com/iiab/maptools
-  - https://github.com/iiab/maptools/blob/main/README.md
+  - https://github.com/iiab/maptools/blob/main/README.md ([original](https://github.com/iiab/maps/blob/master/tools.unused/README.md))
 - https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps
   - https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
 - https://github.com/iiab/iiab-admin-console/search?q=osm
