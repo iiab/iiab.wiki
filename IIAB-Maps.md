@@ -10,8 +10,8 @@ INVITATION: If you can help ongoing efforts to polish maps for children in offli
    - The Middle East
    - Central America & the Caribbean
    - Spanish-speaking Regions
-   - World to Zoom 10 &mdash; 2.73 GB
-   - The Entire World &mdash; 80.48 GB ([Live Demo!](http://iiab.me/maps))
+   - World to Zoom 10 &mdash; 3.2 GB
+   - The Entire World &mdash; 85 GB ([Live Demo!](http://iiab.me/maps))
 
    Every IIAB Map Pack includes:
 
@@ -25,15 +25,15 @@ INVITATION: If you can help ongoing efforts to polish maps for children in offli
 
 3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
 
-Please see the README just below for more on the state-of-the-art as of October 2020, for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [How do I upgrade an IIAB Map Pack?](#how-do-i-upgrade-an-iiab-map-pack), [Where are IIAB Maps stored?](#where-are-iiab-maps-stored), [What might future IIAB Maps bring?](#what-might-future-iiab-maps-bring), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
+Please see the README just below for more on the state-of-the-art as of April 2022, for [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [How do I upgrade an IIAB Map Pack?](#how-do-i-upgrade-an-iiab-map-pack), [Where are IIAB Maps stored?](#where-are-iiab-maps-stored), [What might future IIAB Maps bring?](#what-might-future-iiab-maps-bring), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## What's New with IIAB Maps?
 
-_Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)._
+_Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md) accompanying [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes)._
 
-## How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?
+## How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 8.0+ ?
 
-1. If you have not yet done so, install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) 7.2 (or higher) from http://download.iiab.io
+1. If you have not yet done so, install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) 8.0+ (a pre-release is fine!) from https://download.iiab.io
 
    - Choose (1) SMALL-sized, (2) MEDIUM-sized, or (3) LARGE-sized — these will install the IIAB Maps software, including 7 levels of zoom (OSM vector maps) just to get things started.
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
@@ -89,31 +89,34 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 ## How do I upgrade an IIAB Map Pack?
 
-In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:
+Please see: https://github.com/iiab/iiab/blob/maps-lint-readability/roles/osm-vector-maps/README.md#how-to-upgrade-iiab-maps
 
-- http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
+<strike>In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:</strike>
 
-See also recent copies of our map catalog (map-catalog.son) within subdirectories like 2020-08-10 here:
+<strike>- http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json</strike>
 
-- https://github.com/iiab/maps/blob/master/public/
+<strike>See also recent copies of our map catalog (map-catalog.son) within subdirectories like 2020-08-10 here:</strike>
 
-IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB, with symlinks in `/library/www/html/common/assets/`) to allow you to upgrade Map Packs more automagically in future.
+<strike>- https://github.com/iiab/maps/blob/master/public/</strike>
 
-Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!
+<strike>IIAB Maps is beginning to move to "perma_ref" names (see `/etc/iiab/map-catalog.json` and `/etc/iiab/regions.json` on your IIAB, with symlinks in `/library/www/html/common/assets/`) to allow you to upgrade Map Packs more automagically in future.</strike>
 
-_2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+<strike>Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!</strike>
+
+_<strike>2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_</strike>
 
 ## Where are IIAB Maps stored?
 
-IIAB Map Packs are published to the Internet Archive for download, in places like:
+IIAB Map Packs (.mbtiles files) are published in several places, typically including:
 
+- http://timmoody.com/iiab-files/
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate
 
-After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 7.2+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-72-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 1.74 GB osm-planet_z0-z10_2019.mbtiles, lo-res satellite photos = 932 MB satellite_z0-z9_v3.mbtiles) will be stored in this directory:
+After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 8.0+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-80-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 2.0 GB osm-planet_z0-z10_2020.mbtiles, lo-res satellite photos = 1.2 GB satellite_z0-z9_2020.mbtiles) will be stored in this directory:
 
 - `/library/www/osm-vector-maps/viewer/tiles`
 
-In the past (e.g. up to IIAB 7.1) Map Packs contain both program and data, and were unzipped into a subdirectory of:
+In the past (i.e. up to IIAB 7.1) Map Packs contain both program and data, and were unzipped into a subdirectory of:
 
 - `/library/www/osm-vector-maps`
 
@@ -125,7 +128,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Known Issues ##
 
-As of December 2021, recent issues included:
+As of April 2022, recent issues included:
 
 <!--
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
@@ -145,7 +148,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 - Map issues (and pull requests) currently being discussed or worked on: https://github.com/iiab/iiab/issues?q=is%3Aopen+OSM
 - ~~Higher-resolution satellite photos within localized area(s), that George Hunt is working on (mid-2020) to provide 4 more levels of zoom (for any 100x100 km, 300x300 km or 1000x1000 km regions of interest) as summarized under "July 9, 2020" at http://minutes.iiab.io~~ (DONE!)
 - Thematic/Custom maps and/or overlays based on [Wikidata](https://en.wikipedia.org/wiki/Wikidata) (Swapnil Sinha's [GSoC](https://www.mediawiki.org/wiki/Google_Summer_of_Code/2020) [project](https://phabricator.wikimedia.org/T248800)).
-- The extreme slowness of downloads from archive.org (most often as slow as 1-2 mbit/sec since early 2020, but briefly back up to 10-20 mbit/sec in July 2020?) mimght be mitigated using torrents?  As the Internet Archive already seeds.  But these would need to be augmented and the endless maintenance hassles of hosting/seeding/monitoring would need to be brought firmly under control: [#2553](https://github.com/iiab/iiab/issues/2553)
+- The extreme slowness of downloads from archive.org (most often as slow as 1-2 mbit/sec since early 2020, but briefly back up to 10-20 mbit/sec in July 2020?) might be mitigated using torrents?  As the Internet Archive already seeds.  But these would need to be augmented and the endless maintenance hassles of hosting/seeding/monitoring would need to be brought firmly under control: [#2553](https://github.com/iiab/iiab/issues/2553)
 - http://box/maps causes Chrome to crash rather often on Android, and the user experience could use improvement: [#1728](https://github.com/iiab/iiab/issues/1728)
 - Individual .mbtiles Map Packs (e.g. smaller map regions, for cities, countries, etc) might in future be directly downloadable to your IIAB, as new ones are published here: https://openmaptiles.com/downloads/planet/
 - Multiple Map Packs might be downloadable to your IIAB, all of them viewable thru the same http://box/maps URL, possibly by combining their .mbtiles files into a single unified .mbtiles file, e.g. using [append2region](https://github.com/iiab/iiab-factory/blob/master/content/vector-tiles/append2region), similar to what Jérôme Gagnon-Voyer proposed in his original design doc (listed at the bottom of this page).
@@ -160,7 +163,7 @@ Much of the original work on IIAB Maps was coordinated by Braddock Gaskill and J
 
 More recently George Hunt refined city search, moved to vector-based Map Packs, and added satellite photos &mdash; leading to major advances in September 2018 ([IIAB 6.6](https://github.com/iiab/iiab/wiki/IIAB-6.6-Release-Notes)), July 2019 (for [IIAB 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes)), June 2020 ([IIAB 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes)) and October 2020 (for [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes)).
 
-Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
+Thank you also to Tim Moody, Jerry Vonau, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
 ## Software (Source Code)
 
@@ -168,14 +171,15 @@ Thank you also to Tim Moody, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodrígue
   - e.g. [/usr/bin/iiab-install-map-region](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-install-map-region)
   - e.g. [/usr/bin/iiab-extend-sat.py](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-extend-sat.py)
   - e.g. [/usr/bin/iiab-update-map](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-update-map)
+- https://github.com/iiab/maptools
 - https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps
 
 ## Links & Advanced Topics
 
 In reverse chronological order:
 
-- [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["How do I add zoomable maps for my region?"](https://wiki.iiab.io/go/FAQ#How_do_I_add_zoomable_maps_for_my_region.3F)
-- What's New with IIAB Maps in IIAB 7.2? https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
+- [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["How do I add zoomable maps for my region?"](https://wiki.iiab.io/go/FAQ#How_do_I_add_zoomable_maps_for_my_region.3F)
+- What's New with IIAB Maps in IIAB 8.0?  https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
 - Living Docs for IIAB 7.0 Maps, June 2019: https://github.com/iiab/iiab/issues/1710
 - History And Architecture, June 2019: https://github.com/iiab/maps/blob/master/docs/README.md#history-and-architecture
 - Design Notes, May 2019: https://github.com/iiab/maps/blob/ebcb43e54979023b33720f51dc3b07c6673c7e42/docs/readme.md
