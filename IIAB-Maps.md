@@ -25,7 +25,7 @@ INVITATION: If you can help ongoing efforts to polish maps for children in offli
 
 3) IIAB Maps let you **Search Worldwide** for cities/towns/settlements that have more than 1000 people (127,654 are included).
 
-Please see the README just below for more on the state-of-the-art as of April 2022, for [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [How do I upgrade an IIAB Map Pack?](#how-do-i-upgrade-an-iiab-map-pack), [Where are IIAB Maps stored?](#where-are-iiab-maps-stored), [What might future IIAB Maps bring?](#what-might-future-iiab-maps-bring), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
+Please see the README just below for more on the state-of-the-art as of May 2022, for [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  For nuts & bolts details as to how this came together, see these sections below: [How do I upgrade an IIAB Map Pack?](#how-do-i-upgrade-an-iiab-map-pack), [Where are IIAB Maps stored?](#where-are-iiab-maps-stored), [What might future IIAB Maps bring?](#what-might-future-iiab-maps-bring), [Credits](#credits), [Software (Source Code)](#software-source-code) and [Links & Advanced Topics](#links--advanced-topics).
 
 ## What's New with IIAB Maps?
 
@@ -91,7 +91,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 _Upgrading is not supported!_
 
-_But if you want to understand how IIAB Maps work as of April 2022, to help this important global community effort, please take a close look here:_
+_But if you want to understand how IIAB Maps work as of May 2022, to help this important global community effort, please take a close look here:_
 
 - LEGACY CATALOG: [/etc/iiab/map-catalog.json](https://github.com/iiab/maps/blob/master/2020/map-catalog.json)
 - NEW CATALOG: [/library/www/html/common/assets/adm-map-catalog.json](https://github.com/iiab/iiab-admin-console/blob/master/roles/common/files/map/adm-map-catalog.json)
@@ -136,7 +136,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Known Issues ##
 
-As of April 2022, recent issues included:
+As of May 2022, recent issues included:
 
 <!--
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
