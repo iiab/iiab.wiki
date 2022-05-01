@@ -184,6 +184,8 @@ Thank you also to Tim Moody, Jerry Vonau, Adam Holt, Anish Mangal, Avni Khatri, 
   - https://github.com/iiab/maptools/blob/main/README.md
 - https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps
   - https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
+- https://github.com/iiab/iiab-admin-console/search?q=osm
+- https://github.com/iiab/iiab-factory/search?q=osm (historical)
 
 ## Links & Advanced Topics
 
