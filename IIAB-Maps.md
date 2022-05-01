@@ -89,9 +89,9 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 ## How do I upgrade an IIAB Map Pack?
 
-_Upgrading is not supported!_
+_Upgrading is not supported &mdash; please install [IIAB 8.0+](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) if you want new maps!_
 
-_But if you want to understand how IIAB Maps work as of May 2022, to help this important global community effort, please take a close look here:_
+_ADVANCED: if you want to understand how IIAB Maps work as of May 2022, to help this important global community effort, please take a close look here:_
 
 - LEGACY CATALOG: [/etc/iiab/map-catalog.json](https://github.com/iiab/maps/blob/master/2020/map-catalog.json)
 - NEW CATALOG: [/library/www/html/common/assets/adm-map-catalog.json](https://github.com/iiab/iiab-admin-console/blob/master/roles/common/files/map/adm-map-catalog.json)
