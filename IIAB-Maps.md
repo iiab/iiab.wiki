@@ -97,6 +97,8 @@ _But if you want to understand how IIAB Maps work as of April 2022, to help this
 - NEW CATALOG: [/library/www/html/common/assets/adm-map-catalog.json](https://github.com/iiab/iiab-admin-console/blob/master/roles/common/files/map/adm-map-catalog.json)
 - ["How to (Wipe and) Upgrade IIAB Maps"](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md#how-to-wipe-and-upgrade-iiab-maps)
 
+If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+
 <strike>In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:</strike>
 
 <strike>- http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json</strike>
@@ -109,7 +111,7 @@ _But if you want to understand how IIAB Maps work as of April 2022, to help this
 
 <strike>Note that IIAB Map Packs changed from the .zip format to the .mbtiles format in 2020, as part of the [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) release, so we are in transition, please stay tuned!</strike>
 
-_<strike>2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.  If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_</strike>
+_<strike>2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab/maps#41](https://github.com/iiab/maps/pull/41) and https://github.com/georgejhunt/maps/blob/addbase/public/2020-10-06/modify_catalog.py.</strike>
 
 ## Where are IIAB Maps stored?
 
