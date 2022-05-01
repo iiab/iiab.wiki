@@ -117,7 +117,7 @@ _<strike>2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab
 
 IIAB Map Packs (.mbtiles files) are published in several places, typically including:
 
-- http://timmoody.com/iiab-files/
+- http://timmoody.com/iiab-files/maps/
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate
 
 After you've downloaded and installed a Map Pack ([How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 8.0+ ?](#how-do-i-install-map-packs-and-satellite-photo-regions-on-iiab-80-)) its 3 files (hi-res vector maps for the "continent" in question, lo-res vector maps = 2.0 GB osm-planet_z0-z10_2020.mbtiles, lo-res satellite photos = 1.2 GB satellite_z0-z9_2020.mbtiles) will be stored in this directory:
