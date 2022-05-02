@@ -141,13 +141,14 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 As of May 2022, recent issues included:
 
-- ~Teachers want Accents to work when searching for cities in OpenStreetMap [#662](https://github.com/iiab/iiab/issues/662)~ (Can multilingual folk confirm this is really/sufficiently fixed?)
 <!--
 - [#1791](https://github.com/iiab/iiab/issues/1791) "Estimated Space Required incorrect after first region is installed"
 - [#1793](https://github.com/iiab/iiab/issues/1793) "Admin Console reports OSM region as installed when it isn't" (no longer applicable?)
 - [#1800](https://github.com/iiab/iiab/issues/1800) "Remove confusing alert"
 -->
+- ~Teachers want Accents to work when searching for cities in OpenStreetMap [#662](https://github.com/iiab/iiab/issues/662)~ (Can multilingual folk confirm this is really/sufficiently fixed?)
 - [#3077](https://github.com/iiab/iiab/issues/3077) (A) "size" erroneous in map-catalog.json (B) NEW OSM dataset from Oct/Nov 2020 (C) Prep for future datasets incl Satellite Photos
+- https://github.com/iiab/iiab/search?q=osm&type=issues
 
 If you get completely stuck, don't hesitate to [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) !
 
