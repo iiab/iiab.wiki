@@ -138,6 +138,14 @@ An example (generally containing many gigabytes!) would have been:
 
 _If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more._
 
+## Customizations
+
+Users who browse to http://box/maps generally see the continent/region most recently installed.  If you want to re-center this initial viewport, to a different latitude/longitude and/or a different zoom level, change this file:
+
+```
+/opt/iiab/iiab/roles/osm-vector-maps/files/init.json
+```
+
 ## Known Issues ##
 
 As of May 2022, recent issues included:
