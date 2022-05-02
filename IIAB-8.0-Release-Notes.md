@@ -13,7 +13,7 @@ See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) 
   <!--[download.iiab.io](https://download.iiab.io)-->
 </p>
 
-Please [join us in making this major release happen!](https://internet-in-a-box.org/pages/contributing.html)
+Please [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### About
 
