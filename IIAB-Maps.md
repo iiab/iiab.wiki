@@ -142,7 +142,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 Users who browse to http://box/maps generally see the continent/region most recently installed, centered in their browser, at a zoom level suitable for that continent/region.
 
-If you want to re-center this initial viewport browser experience (e.g. to a different latitude/longitude, and/or to a different zoom level) you can edit this file:
+If you want to re-center this initial viewport browser experience for all users (e.g. to a different latitude/longitude, and/or to a different zoom level) you can edit this file:
 
 ```
 /library/www/osm-vector-maps/viewer/init.json
