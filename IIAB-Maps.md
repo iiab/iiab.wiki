@@ -152,9 +152,9 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
    /library/www/osm-vector-maps/viewer/init.json
    ```
 
-2. Installed continents/regions are outlined with green rectangles.
+2. Installed continents/regions are outlined in 💚 green rectangles &#x1F49A; .
 
-   Installed satellite photo regions are outlined with yellow/orange squares.
+   Installed satellite photo regions are outlined in 💛 yellow/orange squares &#x1F49B; .
 
    To brighten the yellow/orange squares, change Line 441 of [/library/www/osm-vector-maps/viewer/viewer-bundle.js](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/build/viewer-bundle.js) from `color: 'rgba(250, 200, 20, .2)',` to:
 
