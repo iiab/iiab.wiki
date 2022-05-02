@@ -58,12 +58,12 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ### Install IIAB on Raspberry Pi
 
-1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 32-bit image](https://www.raspberrypi.com/software/operating-systems/).
+1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit).
 2. Insert the microSD card into the Raspberry Pi and turn it on.
 3. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
    - If an Ethernet cable is not possible, and your Raspberry Pi doesn't have an attached screen, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi).
-4. [Enable ssh](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server) on your Raspberry Pi if you'll be using an [ssh](https://www.baeldung.com/cs/ssh-intro) remote connection to your Raspberry Pi (instead of a screen and keyboard attached to your Raspberry Pi).
-   - If so, figure out your Raspberry Pi's IP Address (e.g. on your home's network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).
+4. [Enable ssh](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server) on your Raspberry Pi if you'll be using an [ssh](https://www.baeldung.com/cs/ssh-intro) remote connection to your Raspberry Pi (instead of an attached screen and keyboard).
+   - If so, figure out your Raspberry Pi's IP Address (e.g. on your home's network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also excellent!)
 5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl d.iiab.io/install.txt | sudo bash`
@@ -89,10 +89,11 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ### Install IIAB on a Virtual Machine
 
-1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) onto Windows, Mac or Linux. 
+1. Download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) onto Windows, Mac or Linux.
    - **M1 Mac Warning and Alternative Option**: (December 2021)
      * VirtualBox does not run on Macs with the M1 chip.  Additionally, content such as Wikipedia (all ZIM files) does not work on these Macs, no matter what virtualization product you use (Parallels, UTM or Multipass).  See [#3039](https://github.com/iiab/iiab/issues/3039) for more details. 
      * As an alternative, if you also have a Raspberry Pi, you can install IIAB onto a microSD card using [Raspberry Pi Imager](https://www.raspberrypi.com/software/).  Macs with M1 chips require the [Rosetta 2](https://en.wikipedia.org/wiki/Rosetta_(software)#Rosetta_2) emulator &mdash; you can install this by running `softwareupdate --install-rosetta` at the macOS Terminal command-line.  Then [run Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Installation#macos), as outlined in [IIAB Docs](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary).  See [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) for more details.
+   - **Or, if using [Multipass 1.9.0+](https://Multipass.run) instead of VirtualBox**: run `snap install lxd` then `multipass set local.driver=lxd` then `multipass launch -n primary -c 2 -m 5G -d 25G --network enp1s0` then `multipass shell` as outlined at [canonical/multipass#2537](https://github.com/canonical/multipass/issues/2537#issuecomment-1112142981).  _You can immediately now run the commands in Step 4. below!_
 
 2. Download and install a Virtual Machine (VM) that contains a [very recent version of Ubuntu, Debian, or Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms), e.g. from the [Linux Images website](https://www.linuxvmimages.com/).  Or create your own VM by freshly installing an appropriate OS, remembering to:
    - Use VirtualBox to set the VM's Network > Adapter 1 > Enabled Network Adapter > **Attached to: Bridged Adapter**, so that other devices in your home/office will be able to browse this IIAB (as the final step below).
