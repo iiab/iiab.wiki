@@ -95,8 +95,9 @@ _Upgrading is not supported &mdash; please install [IIAB 8.0+](https://github.co
 
 ADVANCED: if you want to understand how IIAB Maps are evolving in 2022, keep an eye on:
 
-- LEGACY CATALOG: [/etc/iiab/map-catalog.json](https://github.com/iiab/maps/blob/master/2020/map-catalog.json)
 - NEW CATALOG: [/library/www/html/common/assets/adm-map-catalog.json](https://github.com/iiab/iiab-admin-console/blob/master/roles/common/files/map/adm-map-catalog.json)
+- LEGACY CATALOG: [/etc/iiab/map-catalog.json](https://github.com/iiab/maps/blob/master/2020/map-catalog.json)
+- OLDER CATALOG: https://download.iiab.io/content/OSM/vector-tiles/map-catalog.json
 - ["How to (Wipe and) Upgrade IIAB Maps"](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md#how-to-wipe-and-upgrade-iiab-maps)
 
 _Finally, if you can help contribute to this important community effort, please do [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) so we can explain more!_
