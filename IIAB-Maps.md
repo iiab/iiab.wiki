@@ -79,13 +79,15 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    3. **Drag-and-Drop Map Overlays** (any relevant GeoJSON file) onto the map in your browser.  For example download then try this GeoJSON file, to explore the shape of gerrymandered US Congressional districts: https://eric.clst.org/assets/wiki/uploads/Stuff/gz_2010_us_500_11_20m.json
    4. Ask students to take photos that matter to them in their community — then _Right-Click_ on the map (http://box/maps) to **add those photos and descriptions** to the map.  Choose "Add Data Point" after right-clicking, and then later "Export Points" to share with others.
 
-## How do I install Map Pack(s) on IIAB 7.0 and 7.1?
+<!--
+## How do I install Map Pack(s) on IIAB 7.0 and 7.1
 
 1. For IIAB 7.1 and earlier, regions were downloaded as a single zip file (including programs and data).
 
 2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Regions` (on the left).
 
 3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region.
+-->
 
 ## How do I upgrade an IIAB Map Pack?
 
