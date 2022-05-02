@@ -140,7 +140,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Customizations
 
-1. Users who browse to http://box/maps generally see the continent/region most recently installed, centered in their browser, at a zoom level suitable for that continent/region.
+1. Users who browse to http://box/maps generally see the continent/region most recently installed &mdash; centered in their browser &mdash; at a zoom level suitable for that continent/region.
 
    If you want to re-center this initial viewport browser experience for all users (e.g. to a different latitude/longitude, and/or to a different zoom level) you can edit this file:
 
@@ -164,9 +164,11 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
    color: 'rgba(250, 200, 20, .05)',
    ```
 
-3. You might also want to take a look in:
+3. You might also want to take a look at the 15 bounding boxes below: (used to display the above green rectangles)
 
    [/library/www/osm-vector-maps/viewer/assets/bboxes.geojson](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/assets/bboxes.geojson)
+
+   Example: 4 of these 15 bounding boxes make up the overall (non-contiguous!) region named "spanish_speaking_regions".
 
 ## Known Issues ##
 
