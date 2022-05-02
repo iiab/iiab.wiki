@@ -152,7 +152,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
    Installed satellite photo regions are outlined with yellow squares.
 
-   To brighten the yellow, change Line 441 of `/library/www/osm-vector-maps/viewer/viewer_bundle.js` from `color: 'rgba(250, 200, 20, .2)',` to:
+   To brighten the yellow, change Line 441 of [/library/www/osm-vector-maps/viewer/viewer_bundle.js](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/build/viewer-bundle.js) from `color: 'rgba(250, 200, 20, .2)',` to:
 
    ```
    color: 'rgba(250, 200, 20, 1)',
@@ -166,9 +166,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 3. You might also want to take a look in:
 
-   ```
-   /library/www/osm-vector-maps/viewer/assets/bboxes.geojson
-   ```
+   [/library/www/osm-vector-maps/viewer/assets/bboxes.geojson](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/assets/bboxes.geojson)
 
 ## Known Issues ##
 
