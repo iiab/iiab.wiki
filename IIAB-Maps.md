@@ -150,19 +150,21 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 2. Installed continents/regions are outlined with green rectangles.
 
-   Installed satellite photo regions are outlined with yellow squares.
+   Installed satellite photo regions are outlined with yellow/orange squares.
 
-   To brighten the yellow, change Line 441 of [/library/www/osm-vector-maps/viewer/viewer-bundle.js](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/build/viewer-bundle.js) from `color: 'rgba(250, 200, 20, .2)',` to:
+   To brighten the yellow/orange squares, change Line 441 of [/library/www/osm-vector-maps/viewer/viewer-bundle.js](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/build/viewer-bundle.js) from `color: 'rgba(250, 200, 20, .2)',` to:
 
    ```
    color: 'rgba(250, 200, 20, 1)',
    ```
 
-   To de-emphasize the yellow squares, change it to:
+   To de-emphasize the yellow/orange squares, change it to:
 
    ```
    color: 'rgba(250, 200, 20, .05)',
    ```
+
+   Similarly: to adjust green rectangle appearances, change line 456 from `color: 'rgba(67, 163, 46, 1)',` to any RGB color and opacity/transparency.
 
 3. You might also want to take a look at the 15 bounding boxes below: (used to display the above green rectangles)
 
