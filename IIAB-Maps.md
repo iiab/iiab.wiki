@@ -140,13 +140,35 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
 
 ## Customizations
 
-Users who browse to http://box/maps generally see the continent/region most recently installed, centered in their browser, at a zoom level suitable for that continent/region.
+1. Users who browse to http://box/maps generally see the continent/region most recently installed, centered in their browser, at a zoom level suitable for that continent/region.
 
-If you want to re-center this initial viewport browser experience for all users (e.g. to a different latitude/longitude, and/or to a different zoom level) you can edit this file:
+   If you want to re-center this initial viewport browser experience for all users (e.g. to a different latitude/longitude, and/or to a different zoom level) you can edit this file:
 
-```
-/library/www/osm-vector-maps/viewer/init.json
-```
+   ```
+   /library/www/osm-vector-maps/viewer/init.json
+   ```
+
+2. Installed continents/regions are outlined with green rectangles.
+
+   Installed satellite photo regions are outlined with yellow squares.
+
+   To brighten the yellow, change Line 441 of `/library/www/osm-vector-maps/viewer/viewer_bundle.js` from `color: 'rgba(250, 200, 20, .2)',` to:
+
+   ```
+   color: 'rgba(250, 200, 20, 1)',
+   ```
+
+   To de-emphasize the yellow squares, change it to:
+
+   ```
+   color: 'rgba(250, 200, 20, .05)',
+   ```
+
+3. You might also want to take a look in:
+
+   ```
+   /library/www/osm-vector-maps/viewer/assets/bboxes.geojson
+   ```
 
 ## Known Issues ##
 
