@@ -91,13 +91,13 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 _Upgrading is not supported &mdash; please install [IIAB 8.0+](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) if you want new maps!_
 
-_ADVANCED: if you want to understand how IIAB Maps work as of May 2022, to help this important global community effort, please take a close look here:_
+ADVANCED: if you want to understand how IIAB Maps are evolving in 2022, keep an eye on:
 
 - LEGACY CATALOG: [/etc/iiab/map-catalog.json](https://github.com/iiab/maps/blob/master/2020/map-catalog.json)
 - NEW CATALOG: [/library/www/html/common/assets/adm-map-catalog.json](https://github.com/iiab/iiab-admin-console/blob/master/roles/common/files/map/adm-map-catalog.json)
 - ["How to (Wipe and) Upgrade IIAB Maps"](https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md#how-to-wipe-and-upgrade-iiab-maps)
 
-If you too are a map hacker interested in contributing, please [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F), so we can explain more!_
+_Finally, if you can help contribute to this important community effort, please do [contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) so we can explain more!_
 
 <strike>In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:</strike>
 
@@ -115,7 +115,7 @@ _<strike>2020-10-12: For a preview of upcoming map catalog changes, see [PR iiab
 
 ## Where are IIAB Maps stored?
 
-IIAB Map Packs (.mbtiles files) are published in several places, outlined here:
+IIAB Map Packs (.mbtiles files) are usually published in several places, as outlined here:
 
 - http://timmoody.com/iiab-files/maps/
 - https://archive.org/search.php?query=osm-vector&sort=-publicdate _(incomplete as of 2022-05-01)_
