@@ -39,7 +39,11 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-2. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want — and then later any Hi-Res Satellite Photos Region(s) needed by local communities.
+2. OPTION A: _Skip all details below, and just [install a continent/region!](https://github.com/iiab/maps#how-do-i-add-detailed-zoomable-maps-for-my-region)_
+
+   OPTION B: Continue following all steps below &mdash; if you prefer a deeper understanding...
+
+3. Browse to your IIAB home page (typically http://box or http://box.lan) and click on **Install IIAB Maps** (typically that's http://box/osm-vector-maps/installer/) to choose the Map Pack you want — and then later any Hi-Res Satellite Photos Region(s) needed by local communities.
 
    - A Map Pack provides Hi-Res vector maps (zoom levels 0-14, overzoom to level 18) for an entire continent &mdash; or the Caribbean, or the Middle East, or Spanish-speaking regions &mdash; or the entire planet!
      - Each Map Pack also provides Lo-Res vectors maps worldwide (zoom levels 0-10).
@@ -47,7 +51,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - **You must install at least 1 Map Pack to begin!**
      - _Later (after your Map Pack is downloaded and installed) you can return to this page to...pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) for any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing._
 
-3. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png))
+4. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png))
 
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
@@ -55,24 +59,24 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - Either way, log in as user: `iiab-admin`
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
-4. **Copy** and **Paste** the gray line into your IIAB Terminal:
-
+5. **Copy** and **Paste** the gray line into your IIAB Terminal:
+5
    - Triple-clicking is an easy way to highlight the entire gray textfield before you copy it.
    - After pasting that into your IIAB Terminal, hit [Enter].
    - If necessary, enter `iiab-admin`'s password again (for sudo).
 
-5. Keep an eye on the downloading progress at the command-line there, every now and then, to make sure it's moving along.
+6. Keep an eye on the downloading progress at the command-line there, every now and then, to make sure it's moving along.
 
    - Please be patient as this can sometimes take many hours, depending on your Internet connection etc.
    - Very large Map Packs might need to download overnight.
 
-6. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
+7. Here's a working example of IIAB Maps in action, so you know roughly what to look forward to: http://iiab.me/maps
 
    - Browse to http://box/maps on your own IIAB server to test out the IIAB Map Pack(s) and Hi-Res Satellite Photo Region(s) you've downloaded !
    - [Beautify your IIAB home page](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) using Admin Console > **Content Menus** so the local community knows how to begin, in their own language.
    - Click on **Content Item List** to reorder the Content Packs and Apps on your IIAB home page, equivalent to: `/library/www/html/home/menu.json`
 
-7. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
+8. Help your local community, students and teachers put geographic literacy (http://box/maps) to work — for their environment and their lives:
 
    1. Sit down with them to explore the Map Pack(s) and Hi-Res Satellite Photos Region(s) you've arranged.
    2. Learn together how to search for any city or town worldwide.
