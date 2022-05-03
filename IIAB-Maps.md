@@ -207,7 +207,7 @@ _Thanks for your help evolving this into a continuously more friendly community 
 - Multiple Map Packs might be downloadable to your IIAB, all of them viewable thru the same http://box/maps URL, possibly by combining their .mbtiles files into a single unified .mbtiles file, e.g. using [append2region](https://github.com/iiab/iiab-factory/blob/master/content/vector-tiles/append2region), similar to what Jérôme Gagnon-Voyer proposed in his original design doc (listed at the bottom of this page).
 - Descriptions of Map Packs (on your http://box IIAB Home Page) could offer more tips & tricks for teachers and students, e.g. how to search for cities etc.
 - http://box/maps/maplist/ -> http://box/osm-vector-maps/installer/ visual catalog might update itself, showing IIAB operator the very latest maps available?
-- [Magrit 0.8.11](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
+- [Magrit 0.8.14](http://magrit.cnrs.fr/) for civic/local mapmaking, with URL _box/magrit_ ? <sub><sub>[PR #1579](https://github.com/iiab/iiab/pull/1579)</sub></sub>
 - Please [suggest](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) the highest priority mapmaking needs and/or how you might help!
 
 ## Credits
