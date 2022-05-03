@@ -168,7 +168,7 @@ _If you too are a map hacker interested in contributing, please [contact us](htt
    color: 'rgba(250, 200, 20, .05)',
    ```
 
-   Similarly: to adjust green rectangle appearances, change line 456 from `color: 'rgba(67, 163, 46, 1)',` to any RGB color and opacity/transparency.
+   Similarly &mdash; to adjust green rectangle appearances, change line 456 from `color: 'rgba(67, 163, 46, 1)',` to any RGB color and opacity/transparency.
 
 3. You might also want to take a look at the 15 bounding boxes below: (used to display the above green rectangles)
 
