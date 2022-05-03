@@ -39,7 +39,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
    - You'll know it's complete when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE" and "HIT [Enter] TO REBOOT".
 
-2. OPTION A: _Skip all details below, and just [install a continent/region!](https://github.com/iiab/maps#how-do-i-add-detailed-zoomable-maps-for-my-region)_
+2. OPTION A: **Skip all details below, and just [install a continent/region!](https://github.com/iiab/maps#how-do-i-add-detailed-zoomable-maps-for-my-region)**
 
    OPTION B: Continue following all steps below &mdash; if you prefer a deeper understanding...
 
