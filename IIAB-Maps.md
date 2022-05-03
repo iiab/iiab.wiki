@@ -51,7 +51,8 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - **You must install at least 1 Map Pack to begin!**
      - _Later (after your Map Pack is downloaded and installed) you can return to this page to...pick custom region(s) where you want Hi-Res Satellite Photos (which adds zoom levels 10-13, 4 more than above!) for any square regions (100x100 km, 300x300 km, or 1000x1000 km) of your choosing._
 
-4. Follow the visual instructions!  ([screenshot example](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png))
+4. Follow the visual instructions &mdash; example screenshot:
+   ![Screenshot](https://user-images.githubusercontent.com/2458907/94740848-46c4eb00-0341-11eb-93ea-e3e4758dce48.png)
 
    - When it asks you to copy and paste into an IIAB Terminal, you have 2 choices: (to get to a Linux command-line, on your IIAB server)
      1. Attach a screen and keyboard to your IIAB.
@@ -60,7 +61,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
    - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
 
 5. **Copy** and **Paste** the gray line into your IIAB Terminal:
-5
+
    - Triple-clicking is an easy way to highlight the entire gray textfield before you copy it.
    - After pasting that into your IIAB Terminal, hit [Enter].
    - If necessary, enter `iiab-admin`'s password again (for sudo).
