@@ -50,7 +50,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
    * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) released 2022-04-21:
      * As of 2022-05-03, Kolibri 0.15.2 provisioning fails with Python 3.10 (e.g. django.db.models issues) but Kolibri 0.15.3 is expected to work when released around mid-2022: [learningequality/kolibri#9392](https://github.com/learningequality/kolibri/issues/9392)
-     * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1
+     * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1  [#3184](https://github.com/iiab/iiab/pull/3184)
      * As of 2022-04-25, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one crude workaround (so you can continue installing other things) is to run:
        ```
        apt-key list
