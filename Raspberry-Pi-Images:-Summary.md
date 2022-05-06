@@ -26,7 +26,7 @@ To install [IIAB 8.0 Preview 1](https://github.com/iiab/iiab/releases) from 2022
 
 4. After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
 
-5. Insert the microSD card into any recent $35+ Raspberry Pi (Raspberry Pi 3 or higher) and turn it on.
+5. Insert the microSD card into any recent model Raspberry Pi and turn it on!
 
    _If you chose **Raspberry Pi OS with desktop** and have a screen attached, a browser should open automatically in about two minutes, showing your IIAB home page: http://box.lan_
 
