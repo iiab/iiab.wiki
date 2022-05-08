@@ -51,7 +51,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) released 2022-04-21:
      * As of 2022-05-03, Kolibri 0.15.2 provisioning fails with Python 3.10 (e.g. django.db.models issues) but Kolibri 0.15.3 is expected to work when released around mid-2022: [learningequality/kolibri#9392](https://github.com/learningequality/kolibri/issues/9392)
      * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
-     * As of 2022-04-25, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; one crude workaround (so you can continue installing other things) is to run:
+     * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
        ```
        apt-key list
        rm /etc/apt/sources.list.d/mongodb-org.list
@@ -67,7 +67,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
        ```
        If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
-       * Regardless, as of 2022-04-25 Sugarizer is not yet possible, as MongoDB cannot yet be installed on Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3: [#3190](https://github.com/iiab/iiab/issues/3190)
+       * _Regardless, as of 2022-05-08 Sugarizer is not yet possible, as MongoDB cannot yet be installed on fresh installs of Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3:_ [#3190](https://github.com/iiab/iiab/issues/3190)
      * As of 2021-11-25, beware that http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
