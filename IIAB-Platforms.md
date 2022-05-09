@@ -49,6 +49,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L86) Lines 55-86 if necessary)_
 
    * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) released 2022-04-21:
+     * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
      * As of 2022-05-03, Kolibri 0.15.2 provisioning fails with Python 3.10 (e.g. django.db.models issues) but Kolibri 0.15.3 is expected to work when released around mid-2022: [learningequality/kolibri#9392](https://github.com/learningequality/kolibri/issues/9392)
      * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
      * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
@@ -70,7 +71,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * _Regardless, as of 2022-05-08 Sugarizer is not yet possible, as MongoDB cannot yet be installed on fresh installs of Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3:_ [#3190](https://github.com/iiab/iiab/issues/3190)
      * As of 2021-11-25, beware that http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
-     * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
    * Raspberry Pi Desktop for PC a.k.a. [Debian Buster with Raspberry Pi Desktop](https://downloads.raspberrypi.org/rpd_x86/images/) _(for PC, x86_64 VM, or Mac)_ will NOT work with modern Node.js apps — as a result of this distro's hybrid 32-bit and 64-bit CPU arch legacy (specifically, i386-instead-of-amd64 versions of python3 packages) which lead to serious Node.js 10.x problems across the board.  Sugarizer can be made to work if absolutely necessary.  But this is ENTIRELY AT YOUR OWN RISK.  Extensive details written up on 2021-07-21: [#2873](https://github.com/iiab/iiab/issues/2873)
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer)
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 10.x.y (for now &mdash; 12.x.y, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
