@@ -6,7 +6,7 @@ Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#dis
 
 Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://download.iiab.io) will add the packages you need.
 
-1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) > ["What OS should I use?"](http://FAQ.IIAB.IO#What_OS_should_I_use.3F))_
+1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use.3F))_
 
    * [Raspberry Pi OS "Bullseye" (32-bit)](https://www.raspberrypi.com/software/operating-systems/) (formerly known as Raspbian) on Raspberry Pi 3, 3 B+, 4 or 400 _(WARNING: NOOBS IS NOT SUPPORTED, as its partitioning is very different!)_
      * ADVANTAGE: Your IIAB microSD card will also work in older $10 Zero W computers (if you don't overstress its 512MB RAM!)
@@ -116,13 +116,13 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Debian 8.x](https://www.debian.org/releases/jessie/debian-installer/) "Jessie" LTS
    * [Fedora 18 (32-bit)](http://wiki.laptop.org/go/Releases) for legacy support of One Laptop per Child's (OLPC) XO laptops
 
-_**[Contact us](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](http://internet-in-a-box.org/pages/contributing.html) strengthening everyone's community product!**_
+_**[Contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](https://internet-in-a-box.org/contributing.html) strengthening everyone's community product!**_
 
 ## Hardware Platforms
 
-Theoretically [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) should run on any machine that can run Ubuntu, Debian or close derivatives (like Raspberry Pi OS, Linux Mint, Ubermix, etc).<!--  CentOS 7 and Fedora are not nearly as well supported, as of February 2019 ([#1434](https://github.com/iiab/iiab/issues/1434)).-->
+Theoretically [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) should run on any machine that can run Ubuntu, Debian or close derivatives (like Raspberry Pi OS, Linux Mint, Ubermix, etc).<!--  CentOS 7 and Fedora are not nearly as well supported, as of February 2019 ([#1434](https://github.com/iiab/iiab/issues/1434)).-->
 
-In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)
+In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use.3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 #### Raspberry Pi 3, 3 B+, 4 or 400
 
@@ -163,7 +163,7 @@ On a 1+ TB disk, we recommend the following 2-to-4 partitions, such as: (traditi
 * /library - the remainder (optional partition, can protect your content during major upgrades)
 
 On smaller disks and SD cards, also consider:
-1) reducing (or altogether eliminating) the swap partition &mdash; see variable `pi_swap_file_size` in [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+1) reducing (or altogether eliminating) the swap partition &mdash; see variable `pi_swap_file_size` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
 2) avoiding a separate partition for /library &mdash; far better to keep your content directory (/library) within the main partition!
 
 ## Network Adapters
