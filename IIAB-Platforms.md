@@ -75,9 +75,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 10.x.y (for now &mdash; 12.x.y, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
        * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(at your own risk!)_
-   * [Debian 12](https://www.debian.org/releases/bookworm/) (Bookworm), is Debian's testing branch.  Its final release is expected mid-2023.  As such it's early to be trying a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) (for amd64).  _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._  In any case, you will need to add the line `VERSION_ID="12"` to `/etc/os-release` before trying to install IIAB.  <strike>And you'll likely also need to run these 2 lines, until [nodesource.com support](https://github.com/nodesource/distributions/blob/master/README.md#debian-and-ubuntu-based-distributions) arrives for this OS:
-     * apt install nodejs npm
-     * echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml</strike>
+   * [Debian 12](https://www.debian.org/releases/bookworm/) (Bookworm), is Debian's testing branch.  Its final release is expected mid-2023.  As such it's early to be trying a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) (for amd64).  _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._  In any case, you will need to add the line `VERSION_ID="12"` to `/etc/os-release` before trying to install IIAB.
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _at your own risk!_
 
 3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L86) Lines 55-86 if necessary)_
