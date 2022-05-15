@@ -29,7 +29,7 @@ Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.I
 ## Past Releases
 
 * [Release Notes 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) - DRAFT
-* [Release Notes 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) - January 31, 2021
+* [Release Notes 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) - December 31, 2021
 * [Release Notes 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) - June 6, 2020
 * [Release Notes 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes) - September 30, 2019
 * [Release Notes 6.7](https://github.com/iiab/iiab/wiki/IIAB-6.7-Release-Notes) - February 21, 2019
