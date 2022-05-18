@@ -15,7 +15,7 @@ See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) for more 
 
 After installing IIAB, use the Admin Console (http://box.lan/admin) to refine server apps, download content and arrange a friendly home page (http://box.lan) for your entire community &mdash; as outlined in [IIAB Menuing](https://github.com/iiab/iiab/wiki/IIAB-Menuing).
 
-Consider also IIAB's [HOW-TO videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) from 2019.
+Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and **[@internet_in_box](https://twitter.com/internet_in_box)** updates.
 
 Most IIAB implementers will also then want to install [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps), as suitable for their region or continent.
 
