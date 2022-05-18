@@ -23,7 +23,9 @@ If you use [Lokole](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole
 
 Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
 
-**_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](https://internet-in-a-box.org/pages/contributing.html) from all corners of the planet._**
+Do you have ideas for [helpful Internet-in-a-Box videos ?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
+
+**_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](https://internet-in-a-box.org/contributing.html) from all corners of the planet._**
 
 
 ## Past Releases
