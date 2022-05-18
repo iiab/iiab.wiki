@@ -19,6 +19,8 @@ See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) 
 
 Please [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
+Do you have ideas for [helpful Internet-in-a-Box videos ?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
+
 ### About
 
 Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and the very best of the World’s Free Knowledge (Wikipedia, Khan Academy, OpenStreetMap, E-Books, etc) to those who are burning for learning — but just happen to be offline.
