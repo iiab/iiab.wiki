@@ -48,7 +48,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L86) Lines 55-86 if necessary)_
 
-   * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) ([Release Notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) was released 2022-04-21.  A few IIAB App's however, are not yet compatible:
+   * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) ([Release Notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) was released 2022-04-21.  However a few IIAB Apps are not yet compatible, as of late May 2022:
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
      * As of 2022-05-03, Kolibri 0.15.2 provisioning fails with Python 3.10 (e.g. django.db.models issues) but Kolibri 0.15.3 is expected to work when released around mid-2022: [learningequality/kolibri#9392](https://github.com/learningequality/kolibri/issues/9392)
      * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
@@ -81,7 +81,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Debian 12](https://www.debian.org/releases/bookworm/) (Bookworm), is Debian's testing branch.  Its final release is expected mid-2023.  As such it's early to be trying a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) (for amd64).  _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._  In any case, you will need to add the line `VERSION_ID="12"` to `/etc/os-release` before trying to install IIAB.
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _at your own risk!_
 
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L86) Lines 55-86 if necessary)_
+3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L87) Lines 55-87 if necessary)_
 
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
    * [Raspberry Pi OS "Buster"](https://www.raspberrypi.com/news/buster-the-new-version-of-raspbian/) was released 2019-06-25.
