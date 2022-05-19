@@ -15,11 +15,11 @@ See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) for more 
 
 After installing IIAB, use the Admin Console (http://box.lan/admin) to refine server apps, download content and arrange a friendly home page (http://box.lan) for your entire community &mdash; as outlined in [IIAB Menuing](https://github.com/iiab/iiab/wiki/IIAB-Menuing).
 
-Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and **[@internet_in_box](https://twitter.com/internet_in_box)** updates.
-
 Most IIAB implementers will also then want to install [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps), as suitable for their region or continent.
 
-If you use [Lokole](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) for "offline" email, please see the [Lokole-IIAB User's Manual](https://github.com/iiab/iiab/blob/master/roles/lokole/Lokole-IIAB_Users_Manual.pdf) (2018, 10 pages, 1.5MB).
+<!-- If you use [Lokole](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) for "offline" email, please see the [Lokole-IIAB User's Manual](https://github.com/iiab/iiab/blob/master/roles/lokole/Lokole-IIAB_Users_Manual.pdf) (2018, 10 pages, 1.5MB). -->
+
+Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and **[@internet_in_box](https://twitter.com/internet_in_box)** updates.
 
 Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
 
