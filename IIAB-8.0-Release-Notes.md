@@ -17,9 +17,9 @@ See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) 
 -->
   <!--[download.iiab.io](https://download.iiab.io)-->
 
-Please [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
+Do you have great ideas for [helpful Internet-in-a-Box videos?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
 
-Do you have ideas for [helpful Internet-in-a-Box videos ?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
+Please do connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### About
 
