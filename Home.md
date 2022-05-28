@@ -19,7 +19,7 @@ Most IIAB implementers will also then want to install [IIAB Maps](https://github
 
 <!-- If you use [Lokole](https://github.com/iiab/iiab/tree/master/roles/lokole#lokole-readme) for "offline" email, please see the [Lokole-IIAB User's Manual](https://github.com/iiab/iiab/blob/master/roles/lokole/Lokole-IIAB_Users_Manual.pdf) (2018, 10 pages, 1.5MB). -->
 
-Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
+Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
 
 Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and **[@internet_in_box](https://twitter.com/internet_in_box)** updates.  (Please [get in touch](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) if you have ideas for helpful Internet-in-a-Box videos that can be added to this collection!)
 
