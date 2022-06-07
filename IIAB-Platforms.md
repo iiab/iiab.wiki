@@ -50,25 +50,24 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
    * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) ([Release Notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) was released 2022-04-21.  However a few IIAB Apps are not yet compatible, as of late May 2022:
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
-     * As of 2022-05-03, Kolibri 0.15.2 provisioning fails with Python 3.10 (e.g. django.db.models issues) but Kolibri 0.15.3 is expected to work when released sometime in June 2022: [learningequality/kolibri#9392](https://github.com/learningequality/kolibri/issues/9392)
-     * As of 2022-05-03, Moodle (4.0.0) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
-     * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
-       ```
-       apt-key list
-       rm /etc/apt/sources.list.d/mongodb-org.list
-       apt-key del 90CF B1F5
-       ```
-       Likewise run these 2 lines, if you installed roles/internetarchive: (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install)
-       ```
-       rm /etc/apt/sources.list.d/yarn.list
-       apt-key del 86E5 0310
-       ```
-       It will delete the key and warn you:
-       ```
-       Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
-       ```
-       If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
-       * _Regardless, as of 2022-05-08 Sugarizer is not yet possible, as MongoDB cannot yet be installed on fresh installs of Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3:_ [#3190](https://github.com/iiab/iiab/issues/3190)
+     * As of 2022-06-07, Moodle (4.0.1) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
+     * As of 2022-06-07 Sugarizer appears not yet possible, as MongoDB cannot yet be installed on fresh installs of Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3: [#3190](https://github.com/iiab/iiab/issues/3190)
+       * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
+         ```
+         apt-key list
+         rm /etc/apt/sources.list.d/mongodb-org.list
+         apt-key del 90CF B1F5
+         ```
+         Likewise run these 2 lines, if you installed roles/internetarchive: (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install)
+         ```
+         rm /etc/apt/sources.list.d/yarn.list
+         apt-key del 86E5 0310
+         ```
+         It will delete the key and warn you:
+         ```
+         Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
+         ```
+         If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
      * As of 2021-11-25, beware that http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Ubuntu 22.10 (Kynetic Kudu)](https://www.omgubuntu.co.uk/2022/04/ubuntu-22-10-development-opens) is expected [2022-10-20](https://wiki.ubuntu.com/ReleaseSchedule).  You can install IIAB on their latest daily builds ([server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [desktop](https://cdimage.ubuntu.com/daily-live/current/)) if you:
      * Review Ubuntu 22.04 Kolibri/Moodle/Sugarizer compatibility issues above.
