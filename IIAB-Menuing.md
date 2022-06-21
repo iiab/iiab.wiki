@@ -2,6 +2,8 @@
 
 Please see "[How do I customize my Internet-in-a-Box home page?](http://wiki.laptop.org/go/IIAB/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) which links to several videos, to help you quickly arrange the content and apps/services on your community's IIAB home page, using our new drag-and-drop interface.
 
+For a technical overview of JS-Menu (js-menu.js), see also [IIAB Admin Console's June 2022 docs](https://github.com/iiab/iiab-admin-console/blob/master/docs/).
+
 ## Overview
 
 IIAB has several different approaches to the home page or portal, accessed via the following URLs:
