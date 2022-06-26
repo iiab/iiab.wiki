@@ -50,8 +50,8 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
    * [Ubuntu 22.04 LTS (Jammy Jellyfish)](https://releases.ubuntu.com/22.04/) ([Release Notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) was released 2022-04-21.  However a few IIAB Apps are not yet compatible, as of late May 2022:
      * _If you're installing this OS on Raspberry Pi, see also [Section 1.](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) further above!_
-     * As of 2022-06-07, Moodle (4.0.1) does not yet work with PHP 8.1: [PR #3184](https://github.com/iiab/iiab/pull/3184)
-     * As of 2022-06-07 Sugarizer appears not yet possible, as MongoDB cannot yet be installed on fresh installs of Ubuntu 22.04, awaiting resolution of libssl1.1 -> libssl3: [#3190](https://github.com/iiab/iiab/issues/3190)
+     * As of 2022-06-26, Moodle 4.x does not work with PHP 8.1 — until Moodle 4.1 arrives in November: [PR #3184](https://github.com/iiab/iiab/pull/3184)
+     * As of 2022-06-26, Sugarizer cannot yet be installed, as MongoDB does not yet run on libssl3 OS's like Ubuntu 22.04: [#3190](https://github.com/iiab/iiab/issues/3190)
        * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
          ```
          apt-key list
