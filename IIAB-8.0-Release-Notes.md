@@ -69,6 +69,6 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 ### Known Issues
 
 - Lokole (rural/offline email) needs to be installed "twice" as explained at: [#2833 (comment)](https://github.com/iiab/iiab/issues/2833#issuecomment-931559600).  Lokole's requirements.txt file needs to be updated upstream ([ascoderu/lokole#585](https://github.com/ascoderu/lokole/issues/585)), so in the meantime IIAB has implemented a temporary workaround patch ([PR #3149](https://github.com/iiab/iiab/pull/3149)).
-- Sugarizer does not yet run on Ubuntu 22.04, until MongoDB catches up: [#3190](https://github.com/iiab/iiab/issues/3190)
 - Moodle 4.0 does not run on PHP 8.1 OS's like Ubuntu 22.04, Mint 21, Debian 12 &mdash; that should change in November 2022 when Moodle 4.1 is expected:  [#3182](https://github.com/iiab/iiab/issues/3182)
+- Sugarizer does not yet run on libssl3 OS's like Ubuntu 22.04, until MongoDB catches up: [#3190](https://github.com/iiab/iiab/issues/3190)
 - A few residual issues may remain at: https://github.com/iiab/iiab/milestone/8
