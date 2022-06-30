@@ -37,6 +37,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) for each continent/region are updated &mdash; and downloads are now dramatically faster!  You can also now [customize the highlighting](https://github.com/iiab/iiab/wiki/IIAB-Maps#customizations) of OpenStreetMap and Satellite Photo areas of interest.  <sub><sub>[#3077](https://github.com/iiab/iiab/issues/3077)</sub></sub>
 - Install (or disable!) IIAB Apps a.k.a. services on-the-fly, using IIAB's Admin Console [Configure](https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/Config.rst) menu.  Then click `Save Configuration` followed by `Install Configured Options`.  <sub><sub>[PR iiab-admin-console#475](https://github.com/iiab/iiab-admin-console/pull/475)</sub></sub>
   - Uses `skip_role_on_error: True` to help you install any large set IIAB Apps without interruption.  <sub><sub>[PR #3262](https://github.com/iiab/iiab/pull/3262)</sub></sub>
+  - App install speed is improving!  <sub><sub>[PR #3272](https://github.com/iiab/iiab/pull/3272)</sub></sub>
 - Learning Hotspot configuration magic:
   - Honor country code if already set by Raspberry Pi OS.  <sub><sub>[PR #3179](https://github.com/iiab/iiab/pull/3179)</sub></sub>
   - Hotspot (AP mode) capability detection, to help [upcycle](https://en.wikipedia.org/wiki/Upcycling) old laptops into brand new IIAB's!  <sub><sub>[PR #3222](https://github.com/iiab/iiab/pull/3222)</sub></sub>
