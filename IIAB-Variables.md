@@ -62,7 +62,7 @@ Here are the main playbooks stored in /opt/iiab/iiab:
 * iiab-stages.yml - run by ./iiab-install (like iiab.yml but it adds roles/0-init/defaults/main.yml, and removes /etc/iiab/config_vars.yml)
 * iiab-network.yml - run by ./iiab-network using config_vars.yml (just runs networking play)
 * iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml
-* [Tim Moody might generate others on-the-fly in future, then throw them away]
+* [Admin Console might generate others on-the-fly, then throw them away]
 
 Context: ./runtags, ./runansible, ./install-support, ./iiab-install and ./iiab-network are all located in /opt/iiab/iiab
 
