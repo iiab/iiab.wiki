@@ -83,7 +83,7 @@ Some of the most critical IIAB settings are stored in these 8 files:
 Order of Execution and Precedence
 =================================
 
-In order of execution, i.e. lowest precedence to highest:
+In order of execution:
 
 * Get Ansible facts including [local facts](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact)
 * Load any vars particular to [roles](https://github.com/iiab/iiab/tree/master/roles)
