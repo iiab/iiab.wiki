@@ -85,7 +85,7 @@ Order of Execution and Precedence
 
 In order of execution:
 
-* Get Ansible facts including [local facts](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact)
+* Get [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#understanding-ansible) facts including [local facts](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact)
 * Load any vars particular to [roles](https://github.com/iiab/iiab/tree/master/roles)
 * Load [roles/0-init/defaults/main.yml](https://github.com/iiab/iiab/blob/master/roles/0-init/defaults/main.yml) ([iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml) uses this one, BUT [run-one-role.yml](https://github.com/iiab/iiab/blob/master/run-one-role.yml) and [iiab-from-console.yml](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) do not)
 * Load [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml)
