@@ -20,7 +20,7 @@ Two var files are most important:
 - [/opt/iiab/iiab/vars/default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) holds default values for a large number of global IIAB variables, that help with installation.
 - [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) allows IIAB implementers to override default_vars.yml, and set any other vars that might be necessary.  <!-- These parameters are either ones that a deployment may wish to override, such as iiab_domain, or global constants. -->
 
-Several [suggested / baseline local_vars.yml files](https://github.com/iiab/iiab/tree/master/vars) are available to choose from, to help you get oriented.  IIAB's 1-line installer will even help you copy one of these to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) whereupon you're invited to customize and edit .
+Several [suggested / baseline local_vars.yml files](https://github.com/iiab/iiab/tree/master/vars) are available to choose from, to help you get oriented.  IIAB's [1-line installer](https://download.iiab.io) will even help you copy one of these to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) whereupon you're invited to customize and edit .
 
 Changes should NOT be made to default_vars.yml (changes will be overwritten during any subsequent pull from the Git repository).
 
