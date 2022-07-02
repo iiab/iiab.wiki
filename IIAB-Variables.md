@@ -49,7 +49,9 @@ Install and Enable
 
 Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or later disabled!)
 
-NOTE: Internet-in-a-Box does NOT currently support uninstalling of roles a.k.a. apps or services.
+NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or services.
+
+NOTE: If an IIAB app has been successfully installed, that will be recorded within /etc/iiab/iiab_state.yml &mdash; do NOT manually edit this file!
 
 Host and Domain
 ===============
@@ -109,5 +111,6 @@ In order of execution:
 * Load [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml)
 * Load OS-dependent variables i.e. [/opt/iiab/iiab/vars](https://github.com/iiab/iiab/tree/master/vars)/{{ ansible_local.local_facts.os_ver }}.yml
 * Load [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml)
+* Load iiab_state.yml
 * <strike>Load config_vars.yml (might still be used by Admin Console's [iiab-cmdsrv3.py](https://github.com/iiab/iiab-admin-console/blob/master/roles/cmdsrv/files/iiab-cmdsrv3.py#L3672) around line 3672)</strike> [obsolete as of July 2022]
 * <strike>Run computed_vars.yml (part of [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init))</strike> [appears obsolete as of 2019?]
