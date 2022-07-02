@@ -63,10 +63,12 @@ The host name defaults to box, but in the past was schoolserver because that is 
 
 The domain name has a simple default and may be overridden in the Admin Console.
 
+<!--
 Variables in YML Files
 ======================
 
 Ansible supports a set_fact command that can be used for variable assignment inside a particular yml file.  By convention these should only be local variables except for the use of this command in computed_vars.yml.
+-->
 
 Use of Variables in Ansible Playbooks
 =====================================
