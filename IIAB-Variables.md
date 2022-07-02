@@ -55,17 +55,17 @@ NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or servi
 
 NOTE: If an IIAB app has been successfully installed, that will be recorded within **/etc/iiab/iiab_state.yml** &mdash; do NOT manually edit that file!
 
-Host and Domain
-===============
+Hostname and Domain
+===================
 
-The Host and Domain variables and their defaults are:
+Hostname and Domain variables default to:
 
 * iiab_hostname: box
 * iiab_domain: lan
 
-Hostname defaults to `box`, but in the past was `schoolserver` because that's what OLPC XO laptops expected.
+Hostname defaults to `box` but in the past was `schoolserver` because that's what OLPC XO laptops expected.
 
-The domain name has a simple default and may be overridden in the Admin Console.
+You can change these variables in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (preferably prior to installing IIAB) and also after IIAB is installed, e.g. using IIAB's Admin Console.
 
 <!--
 Variables in YML Files
