@@ -82,7 +82,7 @@ Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/i
 * iiab-stages.yml - run by ./iiab-install (the only one that front-loads roles/0-init/defaults/main.yml, as of July 2022!)
 * run-one-role.yml - run by ./runrole to manually run any role or any one stage (0-to-9)
 * iiab-network.yml - run by ./iiab-network runs [roles/network](https://github.com/iiab/iiab/tree/master/roles/network) <!-- using config_vars.yml (just runs networking play) -->
-<strike>* iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
+* <strike>iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
 * [Admin Console might generate others on-the-fly, then throw them away]
 
 Related Settings Files in /etc/iiab
