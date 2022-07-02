@@ -5,7 +5,7 @@ Configuration Variables
 
 [Internet-in-a-Box](https://internet-in-a-box.org) (IIAB) uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) playbooks to install the software.  A sequence of operations and a set of conventions define variables of differing scope[*] to organize your IIAB installation(s).
 
-[*] Though most Ansible variables are global variables, as a practical matter, when installing IIAB and any IIAB apps you choose.
+[*] Though most IIAB/Ansible variables are global variables, as a practical matter, when installing IIAB and any IIAB apps you choose.
 
 Facts
 =====
@@ -15,17 +15,25 @@ When Ansible starts it gathers a long list of ['facts'](https://docs.ansible.com
 Variable Files
 ==============
 
-The vars directory holds two files, default_vars.yml and local_vars.yml.  The former holds the default values for a number of global variables for the installation.  The latter allows deployments to override these values.  These parameters are either ones that a deployment may wish to override, such as iiab_domain, or global constants.
+Two var files are most important:
 
-The initial local_vars.yml file comes from the git repo but is marked not tracked on the first run, so edits will not be lost, and is copied to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) where it may be edited.  Changes should not be made to [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) as they could be overwritten by a subsequent pull from the git repository.
+- [/opt/iiab/iiab/vars/default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) holds default values for a large number of global IIAB variables, that help with installation.
+- [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) allows IIAB implementers to override default_vars.yml, and set any other vars that might be necessary.  <!-- These parameters are either ones that a deployment may wish to override, such as iiab_domain, or global constants. -->
 
+Several [suggested / baseline local_vars.yml files](https://github.com/iiab/iiab/tree/master/vars) are available to choose from, to help you get oriented.  IIAB's 1-line installer will even help you copy one of these to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) whereupon you're invited to customize and edit .
+
+Changes should NOT be made to default_vars.yml (changes will be overwritten during any subsequent pull from the Git repository).
+
+<!--
 Variables Set in the Admin Console
 ==================================
 
 When installation is carried out using the [Admin Console](https://github.com/iiab/iiab-admin-console#admin-console-documentation) an additional variable file is populated, /etc/iiab/config_vars.yml, which is set via a graphical user interface.  Values in this file further override values in default_vars.yml and local_vars.yml files.  It should be kept in mind that the order of precedence of the variables files is that config_vars.yml overrides local_vars.yml, and local_vars.yml overrides default_vars.yml.  This is true whether the console is used to perform an install or one of the command line scripts.
+-->
 
-Computed or Derived Variables
-=============================
+<!-- Computed or Derived Variables -->
+local_facts.fact
+================
 
 After Ansible has gathered its facts and loaded the variables files, it starts running roles in the order given in the top-level playbook.  For IIAB the first role is [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init).  This role runs [/etc/ansible/facts.d/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to establish about a dozen variables that will be broadly useful, when installing IIAB and any needed IIAB apps.
 
@@ -34,7 +42,7 @@ After Ansible has gathered its facts and loaded the variables files, it starts r
 Role Variables
 ==============
 
-Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants.
+Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants, and are particular useful during software development and QA.
 
 Install and Enable
 ==================
