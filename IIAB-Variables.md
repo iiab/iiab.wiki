@@ -3,7 +3,7 @@
 Configuration Variables
 =======================
 
-[Ansible](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) and the IIAB playbooks use a sequence of operations and a set of conventions to define the variables of differing scope that govern a particular installation.
+[Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) and the IIAB playbooks use a sequence of operations and a set of conventions to define the variables of differing scope that govern a particular installation.
 
 Facts
 =====
