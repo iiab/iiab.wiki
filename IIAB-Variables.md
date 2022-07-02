@@ -3,9 +3,9 @@
 Configuration Variables
 =======================
 
-[Internet-in-a-Box](https://internet-in-a-box.org) (IIAB) uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) playbooks to install the software.  A sequence of operations and a set of conventions define variables of differing scope[*] to organize your IIAB installation(s).
+[Internet-in-a-Box](https://internet-in-a-box.org) (IIAB) uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) playbooks to install IIAB software and any IIAB apps you choose.  A sequence of operations and a set of conventions define variables of differing scope[*] to organize your IIAB installation(s).
 
-[*] Though most IIAB/Ansible variables are global variables, as a practical matter, when installing IIAB and any IIAB apps you choose.
+[*] Though most IIAB/Ansible variables are global variables, as a practical matter.
 
 Facts
 =====
@@ -47,7 +47,7 @@ Ansible allows roles to have variables in a defaults/main.yml file in the role d
 Install and Enable
 ==================
 
-Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or later disabled!)
+Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or disabled!)
 
 NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or services.
 
@@ -75,12 +75,12 @@ Ansible supports a set_fact command that can be used for variable assignment ins
 Use of Variables in Ansible Playbooks
 =====================================
 
-Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/iiab/iiab):
+Here are the main IIAB playbooks in [/opt/iiab/iiab](https://github.com/iiab/iiab):
 
 <!-- * iiab.yml - used by ./runtags & ./runansible, with config_vars.yml
 * iiab-base.yml - for ./install-support to install OpenVPN (idea: prior to installing IIAB) -->
 * iiab-stages.yml - run by ./iiab-install (the only one that front-loads roles/0-init/defaults/main.yml, as of July 2022!)
-* run-one-role.yml - run by ./runrole to manually run any role or any one stage (0-to-9)
+* run-one-role.yml - run by ./runrole to manually run any role, or any one stage (0-to-9)
 * iiab-network.yml - run by ./iiab-network runs [roles/network](https://github.com/iiab/iiab/tree/master/roles/network) <!-- using config_vars.yml (just runs networking play) -->
 * <strike>iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
 * [Admin Console might generate others on-the-fly, then throw them away]
@@ -88,7 +88,7 @@ Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/i
 Related Settings Files in /etc/iiab
 ===================================
 
-Some of the most important IIAB settings are stored in these 6 files stored in `/etc/iiab` :
+Some of the most important IIAB settings are in these 6 files stored in `/etc/iiab` :
 
 * [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml) - customize this file so that iiab-install correctly installs all your IIAB services/apps
 * iiab.env - essential variables during installation; holds STAGE (counter) for iiab-install's 9 steps in iiab-stages.yml
