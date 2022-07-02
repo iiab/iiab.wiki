@@ -10,7 +10,7 @@ Configuration Variables
 Facts
 =====
 
-When Ansible starts it gathers a long list of 'facts' about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB.
+When Ansible starts it gathers a long list of ['facts'](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html) about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB.
 
 Variable Files
 ==============
