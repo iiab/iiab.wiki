@@ -1,3 +1,5 @@
+# _**[THIS DOC NEEDS AN UPDATE! WE'LL WORK ON IT JULY/AUGUST 2022! SUGGESTIONS APPRECIATED!]**_
+
 Configuration Variables
 =======================
 
