@@ -42,7 +42,9 @@ After Ansible has gathered its facts and loaded the variables files, it starts r
 Role Variables
 ==============
 
-Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants (and are particular useful during software development and QA!)
+Each [Ansible role](https://github.com/iiab/iiab/tree/master/roles) can declare variables within its defaults/main.yml.  These variables have the lowest level of precedence &mdash; essentially only taking effect when no value was set anywhere else.
+
+Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants (and are particular useful during software development and QA!)
 
 Install and Enable
 ==================
@@ -61,7 +63,7 @@ The Host and Domain variables and their defaults are:
 * iiab_hostname: box
 * iiab_domain: lan
 
-The host name defaults to box, but in the past was schoolserver because that is what OLPC XO laptops expected.
+Hostname defaults to `box`, but in the past was `schoolserver` because that's what OLPC XO laptops expected.
 
 The domain name has a simple default and may be overridden in the Admin Console.
 
