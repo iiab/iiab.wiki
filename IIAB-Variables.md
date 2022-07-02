@@ -110,7 +110,7 @@ In order of execution:
 * Load [roles/0-init/defaults/main.yml](https://github.com/iiab/iiab/blob/master/roles/0-init/defaults/main.yml) ([iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml) uses this one, BUT [run-one-role.yml](https://github.com/iiab/iiab/blob/master/run-one-role.yml) and [iiab-from-console.yml](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) do not)
 * Load [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml)
 * Load OS-dependent variables i.e. [/opt/iiab/iiab/vars](https://github.com/iiab/iiab/tree/master/vars)/{{ ansible_local.local_facts.os_ver }}.yml
-* Load [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml)
-* Load iiab_state.yml
+* Load [local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+* Load **iiab_state.yml** (explained above)
 * <strike>Load config_vars.yml (might still be used by Admin Console's [iiab-cmdsrv3.py](https://github.com/iiab/iiab-admin-console/blob/master/roles/cmdsrv/files/iiab-cmdsrv3.py#L3672) around line 3672)</strike> [obsolete as of July 2022]
 * <strike>Run computed_vars.yml (part of [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init))</strike> [appears obsolete as of 2019?]
