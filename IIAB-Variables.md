@@ -5,7 +5,7 @@ Configuration Variables
 
 [Internet-in-a-Box](https://internet-in-a-box.org) (IIAB) uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) playbooks to install the software.  A sequence of operations and a set of conventions define variables of differing scope[*] to organize your IIAB installation(s).
 
-[*] Though most Ansible variables are global variables, as a practical matter.
+[*] Though most Ansible variables are global variables, as a practical matter, when installing IIAB and any IIAB apps you choose.
 
 Facts
 =====
