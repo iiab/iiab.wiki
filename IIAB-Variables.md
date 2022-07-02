@@ -42,7 +42,7 @@ After Ansible has gathered its facts and loaded the variables files, it starts r
 Role Variables
 ==============
 
-Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants, and are particular useful during software development and QA.
+Ansible allows roles to have variables in a defaults/main.yml file in the role directory.  These variables have the lowest level of precedence and only take effect when no value was set anywhere else.  Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants (and are particular useful during software development and QA!)
 
 Install and Enable
 ==================
