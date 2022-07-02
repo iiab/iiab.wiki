@@ -85,15 +85,18 @@ Here are the main IIAB playbooks in [/opt/iiab/iiab](https://github.com/iiab/iia
 * <strike>iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
 * [Admin Console might generate others on-the-fly, then throw them away]
 
-Related Settings Files in /etc/iiab
-===================================
+Settings Files in /etc/iiab
+===========================
 
-Some of the most important IIAB settings are in these 6 files stored in `/etc/iiab` :
+Customize this file so that [iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (and others) correctly install IIAB and install/enable/disable your chosen IIAB apps:
 
-* [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml) - customize this file so that iiab-install correctly installs all your IIAB services/apps
+* [local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+
+Please do NOT touch other files in `/etc/iiab` but feel free to take a look &mdash; here are a few examples:
+
 * iiab.env - essential variables during installation; holds STAGE (counter) for iiab-install's 9 steps in iiab-stages.yml
 * iiab.env.py, <strike>iiab.env.pyc</strike> - Python code/class to read iiab.env (basically exports WWWROOT == /library/www/html for iiab-refresh-wiki-docs, iiab-make-kiwix-lib)
-* iiab.ini - tracks what’s been installed, in sequence, with dates (this state is recorded by ./runrole and ./iiab-install)
+* iiab.ini - tracks what’s been installed, in sequence, with dates (this state is recorded by iiab-install and [runrole](https://github.com/iiab/iiab/blob/master/runrole))
 * <strike>config_vars.yml - null file must be “{}”, further populated by Admin Console’s “Save Configuration” button.  Used by iiab.yml & iiab-from-console.yml with vars/default_vars.yml & /etc/iiab/local_vars.yml</strike>
 * uuid - used by OpenVPN, for future analytics "fieldback", currently not used on RPi Zero W ([#271](https://github.com/iiab/iiab/pull/271))
 <!-- * openvpn_handle - human-readable machine identifier used by OpenVPN -->
@@ -110,7 +113,7 @@ In order of execution:
 * Load [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml)
 * Load OS-dependent variables i.e. [/opt/iiab/iiab/vars](https://github.com/iiab/iiab/tree/master/vars)/{{ ansible_local.local_facts.os_ver }}.yml
 * Load [local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-* Load **iiab_state.yml** (explained above)
+* Load **iiab_state.yml** (explained [above](#install-and-enable))
 * <strike>Load config_vars.yml (might still be used by Admin Console's [iiab-cmdsrv3.py](https://github.com/iiab/iiab-admin-console/blob/master/roles/cmdsrv/files/iiab-cmdsrv3.py#L3672) around line 3672)</strike> [obsolete as of July 2022]
 * <strike>Run computed_vars.yml (part of [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init))</strike> [appears obsolete as of 2019?]
 
