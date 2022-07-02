@@ -51,7 +51,7 @@ Almost every role <!-- except those that are dependencies of other roles, like m
 
 NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or services.
 
-NOTE: If an IIAB app has been successfully installed, that will be recorded within /etc/iiab/iiab_state.yml &mdash; do NOT manually edit this file!
+NOTE: If an IIAB app has been successfully installed, that will be recorded within /etc/iiab/iiab_state.yml &mdash; do NOT manually edit that file!
 
 Host and Domain
 ===============
@@ -88,7 +88,7 @@ Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/i
 Related Settings Files in /etc/iiab
 ===================================
 
-Some of the most critical IIAB settings are stored in these 8 files:
+Some of the most important IIAB settings are stored in these 7 files:
 
 * [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml) - customize this file so that iiab-install correctly installs all your IIAB services/apps
 * iiab.env - essential variables during installation; holds STAGE (counter) for iiab-install's 9 steps in iiab-stages.yml
