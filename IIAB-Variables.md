@@ -37,7 +37,7 @@ Install and Enable
 
 Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or later disabled!)
 
-NOTE: Internet-in-a-Box does NOT currently install uninstalling of roles a.k.a. apps or services.
+NOTE: Internet-in-a-Box does NOT currently support uninstalling of roles a.k.a. apps or services.
 
 Host and Domain
 ===============
