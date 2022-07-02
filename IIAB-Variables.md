@@ -88,7 +88,7 @@ Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/i
 Related Settings Files in /etc/iiab
 ===================================
 
-Some of the most important IIAB settings are stored in these 7 files:
+Some of the most important IIAB settings are stored in these 6 files stored in `/etc/iiab` :
 
 * [local_vars.yml](http://wiki.laptop.org/go/IIAB/local_vars.yml) - customize this file so that iiab-install correctly installs all your IIAB services/apps
 * iiab.env - essential variables during installation; holds STAGE (counter) for iiab-install's 9 steps in iiab-stages.yml
@@ -96,7 +96,7 @@ Some of the most important IIAB settings are stored in these 7 files:
 * iiab.ini - tracks what’s been installed, in sequence, with dates (this state is recorded by ./runrole and ./iiab-install)
 * <strike>config_vars.yml - null file must be “{}”, further populated by Admin Console’s “Save Configuration” button.  Used by iiab.yml & iiab-from-console.yml with vars/default_vars.yml & /etc/iiab/local_vars.yml</strike>
 * uuid - used by OpenVPN, for future analytics "fieldback", currently not used on RPi Zero W ([#271](https://github.com/iiab/iiab/pull/271))
-* openvpn_handle - human-readable machine identifier used by OpenVPN
+<!-- * openvpn_handle - human-readable machine identifier used by OpenVPN -->
 * kiwix_catalog.json - downloaded from Kiwix.org when you click “Refresh Kiwix Catalog” in Admin Console
 
 Order of Execution and Precedence
