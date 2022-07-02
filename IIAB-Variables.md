@@ -27,7 +27,9 @@ When installation is carried out using the [Admin Console](https://github.com/ii
 Computed or Derived Variables
 =============================
 
-After Ansible has gathered its facts and loaded the variables files, it starts running roles in the order given in the top-level playbook.  For IIAB the first role is 0-init.  This role runs the local_facts module and then sets any variables that are derived from any of the above in computed_vars.yml.  For this reason the prep tag needs to be included any time an install is done using tags only.
+After Ansible has gathered its facts and loaded the variables files, it starts running roles in the order given in the top-level playbook.  For IIAB the first role is [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init).  This role runs [/etc/ansible/facts.d/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to establish about a dozen variables that will be broadly useful, when installing IIAB and any needed IIAB apps.
+
+<!-- the local_facts module and then sets any variables that are derived from any of the above in computed_vars.yml.  For this reason the prep tag needs to be included any time an install is done using tags only. -->
 
 Role Variables
 ==============
