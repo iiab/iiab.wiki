@@ -75,7 +75,7 @@ Ansible supports a set_fact command that can be used for variable assignment ins
 Use of Variables in Ansible Playbooks
 =====================================
 
-Here are the main playbooks stored in /opt/iiab/iiab:
+Here are the main IIAB playbooks stored in [/opt/iiab/iiab](https://github.com/iiab/iiab):
 
 <!-- * iiab.yml - used by ./runtags & ./runansible, with config_vars.yml
 * iiab-base.yml - for ./install-support to install OpenVPN (idea: prior to installing IIAB) -->
@@ -84,8 +84,6 @@ Here are the main playbooks stored in /opt/iiab/iiab:
 * iiab-network.yml - run by ./iiab-network runs [roles/network](https://github.com/iiab/iiab/tree/master/roles/network) <!-- using config_vars.yml (just runs networking play) -->
 <strike>* iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
 * [Admin Console might generate others on-the-fly, then throw them away]
-
-CONTEXT: ./iiab-install, ./runrole, and ./iiab-network are all located in [/opt/iiab/iiab](https://github.com/iiab/iiab)
 
 Related Settings Files in /etc/iiab
 ===================================
