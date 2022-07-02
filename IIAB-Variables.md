@@ -35,7 +35,9 @@ Ansible allows roles to have variables in a defaults/main.yml file in the role d
 Install and Enable
 ==================
 
-Every role, except those that are dependencies of other roles, like mysql, has a global <role name>_install and a <role name>_enabled flag that determines if it is installed and if it is enabled.
+Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or later disabled!)
+
+NOTE: Internet-in-a-Box does NOT currently install uninstalling of roles a.k.a. apps or services.
 
 Host and Domain
 ===============
