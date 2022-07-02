@@ -124,3 +124,9 @@ In order of execution:
 * <strike>Run computed_vars.yml (part of [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init))</strike> [appears obsolete as of 2019?]
 
 If you want to understand the "22 levels" of variable precedence at a deeper level, please see [Ansible's official doc](https://docs.ansible.com/ansible/latest/user_guide/playbooks_variables.html#understanding-variable-precedence).
+
+Related Docs
+============
+
+- [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture)
+- [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)
