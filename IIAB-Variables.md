@@ -51,7 +51,7 @@ Almost every role <!-- except those that are dependencies of other roles, like m
 
 NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or services.
 
-NOTE: If an IIAB app has been successfully installed, that will be recorded within /etc/iiab/iiab_state.yml &mdash; do NOT manually edit that file!
+NOTE: If an IIAB app has been successfully installed, that will be recorded within **/etc/iiab/iiab_state.yml** &mdash; do NOT manually edit that file!
 
 Host and Domain
 ===============
