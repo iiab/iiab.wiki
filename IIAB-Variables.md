@@ -114,4 +114,4 @@ In order of execution:
 * <strike>Load config_vars.yml (might still be used by Admin Console's [iiab-cmdsrv3.py](https://github.com/iiab/iiab-admin-console/blob/master/roles/cmdsrv/files/iiab-cmdsrv3.py#L3672) around line 3672)</strike> [obsolete as of July 2022]
 * <strike>Run computed_vars.yml (part of [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init))</strike> [appears obsolete as of 2019?]
 
-If you want to understand the "22 levels" of variable precedence at a deeper level, see also [Ansible's official doc](https://docs.ansible.com/ansible/latest/user_guide/playbooks_variables.html#understanding-variable-precedence).
+If you want to understand the "22 levels" of variable precedence at a deeper level, please see [Ansible's official doc](https://docs.ansible.com/ansible/latest/user_guide/playbooks_variables.html#understanding-variable-precedence).
