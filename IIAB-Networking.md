@@ -14,7 +14,7 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 
 ### Know Your Topology (and IP Addresses)
 
-The IP address of the WAN device will normally be assigned by whatever device manages your network, though it is possible to set a fixed address.  The LAN in both Gateway and LAN Controller modes is a bridge with one or more devices, and always has the IP address 172.18.96.1, a legacy of the practice established by OLPC.  Remember, as some are confused by this, that 172.18.96.1 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and will be used by all devices in the bridge whether wireless or wired.
+The IP address of the WAN device will normally be assigned by whatever device manages your network, though it is possible to set a fixed address.  The LAN in both Gateway and LAN Controller modes is a bridge with one or more devices, and always has the IP address 10.10.10.10, a legacy of the practice established by OLPC.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and will be used by all devices in the bridge whether wireless or wired.
 
 WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
 
