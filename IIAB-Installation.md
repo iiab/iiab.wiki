@@ -257,7 +257,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 ## Configure the Server
 
-At this point you should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan, http://localhost or http://172.18.96.1 may instead be necessary.
+At this point you should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan, http://localhost or http://10.10.10.10 may instead be necessary.
 
 To begin configuring the server, connect to its Admin Console at [http://box.lan/admin](http://box.lan/admin) (username: **iiab-admin** password: **g0adm1n** -- note the numbers 0, 1).  In general, all default/initial passwords are documented at "What are the default passwords?" within: http://FAQ.IIAB.IO
 
@@ -365,7 +365,7 @@ To download the Khan Academy videos of your choosing, in various languages, use 
 
 * Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite
 * [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008) on non-standard devices/browsers)
-* [http://172.18.96.1:8008](http://172.18.96.1:8008) on much older devices/browsers
+* [http://10.10.10.10:8008](http://10.10.10.10:8008) on much older devices/browsers
 
 Username/password is Admin/changeme [upon installation](http://FAQ.IIAB.IO#What_are_the_default_passwords.3F).
 
@@ -427,7 +427,7 @@ For spontaneous (ad hoc) access to materials and teacher content (handouts, less
 
 * usb
 
-...which will appear under URL [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when teachers' sticks/drives are plugged into the server's USB ports.  Warning: some older phones/devices may require you to type in [http://box.lan/usb](http://box.lan/usb) or http://172.18.96.1/usb
+...which will appear under URL [http://box/usb](http://box/usb) or [http://box.lan/usb](http://box.lan/usb) when teachers' sticks/drives are plugged into the server's USB ports.  Warning: some older phones/devices may require you to type in [http://box.lan/usb](http://box.lan/usb) or http://10.10.10.10/usb
 
 For legacy support of the LibraryBox and PirateBox communities, teachers may also place shareable content in folder names {share, Share, Pirateshare/Share} on their USB sticks/drives.
 
