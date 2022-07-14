@@ -69,7 +69,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          ```
          If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
      * As of 2021-11-25, beware that http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
-   * [Mint 21 "Vanessa" Beta](https://linuxmint.com/mirrors.php).  TIPS: [#3307](https://github.com/iiab/iiab/issues/3307)
+   * [Mint 21 (Vanessa) Beta](https://linuxmint.com/mirrors.php).  TIPS: [#3307](https://github.com/iiab/iiab/issues/3307)
      * Manually install Node.js 12.x for now, by running `sudo apt install nodejs npm` and then `sudo echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml` (REASON: Prior to the OS's official release, Node.js 18.x is not auto-installable using nodesource.com)
      * Node-RED 2.2.2 doesn't install with Node.js 12.x apparently?  (Better to set `nodered_install: False` and `nodered_enabled: False` in /etc/iiab/local_vars.yml for now.)
    * [Ubuntu 22.10 (Kynetic Kudu)](https://www.omgubuntu.co.uk/2022/04/ubuntu-22-10-development-opens) is expected [2022-10-20](https://wiki.ubuntu.com/ReleaseSchedule).  You can install IIAB on their latest daily builds ([server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [desktop](https://cdimage.ubuntu.com/daily-live/current/)) if you:
