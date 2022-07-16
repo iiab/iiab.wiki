@@ -4,7 +4,7 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 8.0 will build upon [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes), and is expected in August 2022 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/8)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 8.0 will build on [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes), and is expected in August 2022 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/8)) for DIY digital libraries in schools, clinics and communities across all corners of the planet.
 
 See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
 
@@ -36,10 +36,10 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - Support for [Ubuntu 22.04 LTS](https://releases.ubuntu.com/22.04/) and [Mint 21](https://itsfoss.com/linux-mint-21-features/).  Please read Section 2. of [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) for the latest on installing Moodle (on PHP 8.1) and Sugarizer (on MongoDB on libssl3).  <sub><sub>[PR #3189](https://github.com/iiab/iiab/pull/3189)</sub></sub> <sub><sub>[#3307](https://github.com/iiab/iiab/issues/3307)</sub></sub>
 - [IIAB Maps](https://github.com/iiab/iiab/wiki/IIAB-Maps) for each continent/region are updated &mdash; and downloads are now dramatically faster!  You can also now [customize the highlighting](https://github.com/iiab/iiab/wiki/IIAB-Maps#customizations) of OpenStreetMap and Satellite Photo areas of interest.  <sub><sub>[#3077](https://github.com/iiab/iiab/issues/3077)</sub></sub>
 - Install (or disable!) IIAB Apps a.k.a. services on-the-fly, using IIAB's Admin Console [Configure](https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/Config.rst) menu.  Then click `Save Configuration` followed by `Install Configured Options`.  <sub><sub>[PR iiab-admin-console#475](https://github.com/iiab/iiab-admin-console/pull/475)</sub></sub>
-  - Uses `skip_role_on_error: True` to help you install any large set IIAB Apps without interruption.  <sub><sub>[PR #3262](https://github.com/iiab/iiab/pull/3262)</sub></sub>
   - App install speed is faster!  <sub><sub>[PR #3272](https://github.com/iiab/iiab/pull/3272)</sub></sub>
+  - Uses `skip_role_on_error: True` to help you install any large set IIAB Apps without interruption.  <sub><sub>[PR #3262](https://github.com/iiab/iiab/pull/3262)</sub></sub>
 - Learning Hotspot configuration magic:
-  - http://10.10.10.10 = http://box = http://box.lan by popular demand &mdash; super-easy to type into your smartphone/tablet/laptop browser!  <sub><sub>[PR #3299](https://github.com/iiab/iiab/pull/3299)</sub></sub>
+  - http://10.10.10.10 = http://box = http://box.lan by popular demand &mdash; super-easy to type into every smartphone/tablet/laptop browser!  <sub><sub>[PR #3299](https://github.com/iiab/iiab/pull/3299)</sub></sub>
   - How many student Wi-Fi connections do you want your Raspberry Pi's internal hotspot to offer?  You can now set `rpizerow_rpi3_wifi_firmware` and/or `rpi3bplus_rpi4_wifi_firmware` in your IIAB's [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) depending on your scalability-versus-features needs.  <sub><sub>[PR #3103](https://github.com/iiab/iiab/pull/3103)</sub></sub>
   - Hotspot (AP mode) capability detection, to help [upcycle](https://en.wikipedia.org/wiki/Upcycling) old laptops into brand new IIAB's!  <sub><sub>[PR #3222](https://github.com/iiab/iiab/pull/3222)</sub></sub>
   - Honor country code if already set by Raspberry Pi OS.  <sub><sub>[PR #3179](https://github.com/iiab/iiab/pull/3179)</sub></sub>
