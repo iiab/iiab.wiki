@@ -218,20 +218,18 @@ More recently George Hunt refined city search, moved to vector-based Map Packs, 
 
 Thank you also to Tim Moody, Jerry Vonau, Adam Holt, Anish Mangal, Avni Khatri, Mir Rodríguez Lombardo, Minh Nguyen, Paul Norman, Jérôme Gagnon-Voyer, Nick Doiron & other volunteer professionals from the [OpenStreetMap community](https://www.openstreetmap.org/) who are making this tremendous, ongoing progress possible!
 
-## Software (Source Code)
+## Repos & Source Code
 
-- https://github.com/iiab/maps
-  - https://github.com/iiab/maps/blob/master/docs/README.md
+- https://github.com/iiab/maps ([README](https://github.com/iiab/maps#readme))
   - Jupyter Notebook: https://github.com/iiab/maps/blob/master/osm-source/jupyter-code/maps.ipynb ([original](https://github.com/georgejhunt/maps/blob/maps7.3/osm-source/jupyter-code/maps.ipynb))
   - [/usr/bin/iiab-install-map-region](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-install-map-region)
   - [/usr/bin/iiab-extend-sat.py](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-extend-sat.py)
   - [/usr/bin/iiab-update-map](https://github.com/iiab/maps/blob/master/osm-source/pages/viewer/scripts/iiab-update-map)
-- https://github.com/iiab/maptools
-  - https://github.com/iiab/maptools/blob/main/README.md ([original](https://github.com/iiab/maps/blob/master/tools.unused/README.md))
-- https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps
-  - https://github.com/iiab/iiab/blob/master/roles/osm-vector-maps/README.md
+- https://github.com/iiab/maptools ([README](https://github.com/iiab/maptools#readme), [original](https://github.com/iiab/maps/tree/master/tools.unused#readme))
+- https://github.com/iiab/maps-assets ([README](https://github.com/iiab/maps-assets#readme))
+- https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps ([README](https://github.com/iiab/iiab/tree/master/roles/osm-vector-maps#readme))
 - https://github.com/iiab/iiab-admin-console/search?q=osm
-- https://github.com/iiab/iiab-factory/search?q=osm (historical)
+  - https://github.com/iiab/iiab-factory/search?q=osm (historical)
 
 ## Links & Advanced Topics
 
