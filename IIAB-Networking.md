@@ -164,8 +164,14 @@ You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Inte
 If "./iiab-install" has already completed, run the following commands to (re)configure networking:
 
 ```
+sudo iiab-network
+```
+
+Or if necessary:
+
+```
 cd /opt/iiab/iiab
-./iiab-network    # Or "./runrole network"
+sudo ./runrole --reinstall network
 ```
 
 **_Please also read "Any other networking tips?" within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
