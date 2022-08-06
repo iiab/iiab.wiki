@@ -10,7 +10,7 @@ IIAB has [three possible modes of operation](https://github.com/iiab/iiab/wiki/I
 The install by default finds the WAN device, defaulting to the "Appliance" mode.
 The install will try to find other devices for use with the LAN and if found
 defaults to "Gateway" mode. You need to make some adjustments to be able to use
-"LAN Controller" as it will use all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172)).
+"LAN Controller" as it will use all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
 
 ### Know Your Topology (and IP Addresses)
 
