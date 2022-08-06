@@ -22,7 +22,7 @@ EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slav
 
 ### List of Ports / Services
 
-Many of the port numbers below can be changed when installing IIAB.  If you need to do this, look over the default ports in [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml), and then override those that are necessary within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+Many of the port numbers below can be changed when installing IIAB.  If you need to do this, look over the default ports in [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml), and then override those that are necessary within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
 |Protocol  | Port                              |Service                                         |
 |:--------:|:---------------------------------:|------------------------------------------------|
@@ -65,7 +65,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 
 On the LAN side, all ports except for [databases ports](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
 
-On the WAN side, "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F):
+On the WAN side, "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
     #ports_externally_visible: 0 # none
     #ports_externally_visible: 1 # ssh only
@@ -87,11 +87,11 @@ April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://g
 
 WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
 
-If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) and then run `cd /opt/iiab/iiab ; ./iiab-network`
+If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run `cd /opt/iiab/iiab ; ./iiab-network`
 
 ### DNS
 
-DNS (name resolution) for LAN clients is generally provided by the `dnsmasq` service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+DNS (name resolution) for LAN clients is generally provided by the `dnsmasq` service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
 However some Linux distributions do not function well with dnsmasq's default service.  Several of these systemd unit files have a timing problem.  As a result, IIAB uses the [iiab-dnsmasq](https://github.com/iiab/iiab/blob/master/roles/network/tasks/enable_services.yml#L51-L73) service instead &mdash; to start dnsmasq at the correct time during boot.  IIAB disables the OS's stock dnsmasq unit file across all distros to be safe.
 
@@ -130,7 +130,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 (1) You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
 
-- Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+- Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 - Run `cd /opt/iiab/iiab`
 - Run `sudo ./iiab-network`
 
@@ -144,7 +144,7 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
 (3) If you want to hard-code a Fixed IP Address on the WAN-side of your IIAB, please see "How do I set a static IP address?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
-(4) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) to ask IIAB not to create a LAN-side access point on the (for example) `wlan0` interface:
+(4) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a LAN-side access point on the (for example) `wlan0` interface:
 
     reserved_device: wlan0
 
@@ -154,12 +154,12 @@ Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hots
 
 You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN-side &mdash; i.e. under the bridge (br0) &mdash; as shown by running `brctl show`.  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
 
-(5) These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F) originating from mid-2017:
+(5) These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) originating from mid-2017:
 
 * ports_externally_visible: 3 &nbsp; &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
 * iiab_gateway_enabled: False &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
 
-(6) Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F):
+(6) Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
 If "./iiab-install" has already completed, run the following commands to (re)configure networking:
 
