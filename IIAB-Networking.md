@@ -16,7 +16,7 @@ defaults to "Gateway" mode. You need to make some adjustments to be able to use
 
 The IP address of the WAN device will normally be assigned by whatever device manages your network, though it is possible to set a fixed address.  The LAN in both Gateway and LAN Controller modes is a bridge with one or more devices, and always has the IP address 10.10.10.10, a legacy of the practice established by OLPC.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and will be used by all devices in the bridge whether wireless or wired.
 
-WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
+WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
 
 EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.  ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
 
@@ -27,7 +27,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 |Protocol  | Port                              |Service                                         |
 |:--------:|:---------------------------------:|------------------------------------------------|
 | TCP      | 22                                | sshd                                           |
-| TCP      | 80                                | [nginx (was apache2)](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md)                            |
+| TCP      | 80                                | [nginx (was apache2)](https://github.com/iiab/iiab/tree/master/roles/nginx#readme)                            |
 | TCP      | 83, 5060, 5160, 5161, 10000-20000 | pbx (Asterisk & FreePBX)                       |
 | UDP      | 137, 138                          | samba                                          |
 | TCP      | 139, 445                          | samba                                          |
@@ -54,7 +54,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 1935, 8081                        | cham video streaming server (nginx,rtmp) [[PROPOSED]](https://github.com/iiab/iiab/pull/1743) |
 | TCP      | 8083                              | calibre-web                                    |
 | TCP      | 8089                              | sugarizer                                      |
-| TCP      | 8090                              | apache2 (NGINX proxying to legacy svcs) [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/nginx/README.md) |
+| TCP      | 8090                              | apache2 (NGINX proxying to legacy svcs) [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/nginx#readme) |
 | TCP      | 9090                              | captiveportal                                  |
 | TCP      | 9091, 51413                       | transmission (BitTorrent downloader)           |
 | TCP      | 10000-10100, 10080 (main), 10443  | azuracast                                      |
