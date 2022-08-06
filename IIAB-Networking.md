@@ -148,7 +148,7 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
     reserved_device: wlan0
 
-This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  2021-02-19: Please see ongoing work at [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138) and PR [#2682](https://github.com/iiab/iiab/pull/2682).
+This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
 
 Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case "reserved_wifi: wlan0" just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 
