@@ -50,7 +50,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's Upgraded?
 
-- [Calibre-Web 0.6.19 Beta](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
+- [Calibre-Web 0.6.19+](https://github.com/janeczku/calibre-web#about) ([changelog](https://github.com/janeczku/calibre-web/releases), [
 docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with customizable URL's _box/books, box/libros, box/livres_
 - [Kiwix 3.3.0](https://en.wikipedia.org/wiki/Kiwix) ([changelog](https://github.com/kiwix/kiwix-tools/blob/master/Changelog)), based on libzim 7.2.2 ([changelog](https://github.com/openzim/libzim/blob/master/ChangeLog)) and libkiwix 11.0.0 ([changelog](https://github.com/kiwix/libkiwix/blob/master/ChangeLog)), with URL _box/kiwix_  <sub><sub>[PR #3235](https://github.com/iiab/iiab/pull/3235)</sub></sub>
 - [Kolibri 0.15.6](https://github.com/learningequality/kolibri/releases/tag/v0.15.6) fixes peer importing of channels from "Local network or internet"  ([changelog](https://github.com/learningequality/kolibri/releases), [blog](https://blog.learningequality.org/)).  And IIAB now installs Kolibri with the PPA method, making it [easy to upgrade](https://kolibri.readthedocs.io/en/latest/install/ubuntu-debian.html#id2) using `apt update` etc.  Use Kolibri with URL _box/kolibri_  <sub><sub>[#3227](https://github.com/iiab/iiab/issues/3227)</sub></sub> <sub><sub>[PR #3327](https://github.com/iiab/iiab/pull/3327)</sub></sub>
