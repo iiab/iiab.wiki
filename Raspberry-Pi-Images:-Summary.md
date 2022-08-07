@@ -72,7 +72,7 @@ To install [IIAB 8.0 Preview 2](https://github.com/iiab/iiab/releases) from 2022
    sudo passwd root
    ```-->
 
-10. The root filesystem will expand to use your full microSD card or HDD/SSD drive (this can take several minutes!) but _you need to reboot Raspberry Pi OS to make this happen._  [PR #3336](https://github.com/iiab/iiab/pull/3336)
+10. The root filesystem will expand to use your full microSD card or HDD/SSD drive (this can take several minutes!) _but you need to reboot Raspberry Pi OS to make this happen._  [PR #3336](https://github.com/iiab/iiab/pull/3336)
 
 11. Finally, use IIAB's browser-based **Admin Console** to [add content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
 
