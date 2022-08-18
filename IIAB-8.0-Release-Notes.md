@@ -67,7 +67,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 - [Node.js 18](https://nodejs.org/en/blog/announcements/v18-release-announce/) ([changelog](https://nodejs.org/en/blog/)) <!-- https://nodejs.org/en/blog/release/ --> across all apps  <sub><sub>[PR #3186](https://github.com/iiab/iiab/pull/3186)</sub></sub>
 - [PHP 8.1](https://www.php.net/releases/8.1/en.php) preliminary support, for OS's like Ubuntu 22.04, Mint 21 and Debian 12.  <sub><sub>[PR #2832](https://github.com/iiab/iiab/pull/2832)</sub></sub>
 - [phpMyAdmin 5.2.0](https://www.phpmyadmin.net/news/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL  <sub><sub>[PR #3218](https://github.com/iiab/iiab/pull/3218)
-- [ansible-core 2.13](https://github.com/ansible/ansible/blob/stable-2.13/changelogs/CHANGELOG-v2.13.rst#ansible-core-213-nobodys-fault-but-mine-release-notes) as implemented by [scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)  <sub><sub>[PR #3315](https://github.com/iiab/iiab/pull/3315)
+- [ansible-core 2.13](https://github.com/ansible/ansible/blob/stable-2.13/changelogs/CHANGELOG-v2.13.rst#ansible-core-213-nobodys-fault-but-mine-release-notes) as implemented by [scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)  <sub><sub>[PR #3342](https://github.com/iiab/iiab/pull/3342)
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[#3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
 ### Known Issues
