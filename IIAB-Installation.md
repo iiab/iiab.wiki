@@ -128,7 +128,7 @@ Here is the complete list of the steps required.  Some may already be done.
 STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml), [~12 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_medium.yml), or [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml))
 
 ```
-   curl d.iiab.io/install.txt | sudo bash
+   curl iiab.io/install.txt | bash
 ```
 
 _This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
@@ -139,12 +139,12 @@ Finally, please browse our [install script](https://github.com/iiab/iiab-factory
 
 **Whereas subsequent runs (e.g. via Admin Console -> Configure -> Install Configured Options) can take as little as 10-to-20 minutes on a modern Raspberry Pi.**
 
-Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
+<!--Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
 
 ```
    https://download.iiab.io/6.2/x86/centos-load.txt
    https://github.com/iiab/iiab-factory/blob/master/curl-me
-```
+```-->
 
 As explained in the above "curl" script, a reboot is generally necessary before IIAB becomes fully functional, e.g. to put Hostname change into effect, etc.
 
