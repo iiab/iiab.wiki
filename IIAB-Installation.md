@@ -24,7 +24,7 @@
 
 ## Overview
 
-### Our 1-line installer at [download.iiab.io](http://download.iiab.io) is all you need to get started!
+### Our 1-line installer at [download.iiab.io](https://download.iiab.io) is all you need to get started!
 
 Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
@@ -57,7 +57,7 @@ The _advantage_ of doing everything from scratch is that you will get exactly wh
 
 Here is the complete list of the steps required.  Some may already be done.
 
-1. Assemble your hardware with your chosen amount of [RAM, storage, and network devices](http://FAQ.IIAB.IO#What_hardware_should_I_use.3F).  See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) overview.
+1. Assemble your hardware with your chosen amount of [RAM, storage, and network devices](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F).  See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning) for the **partitioning scheme** and [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) overview.
 
    **Traditionally we use Standard partitioning, but increasingly since 2017 LVM partitioning is possible as well.  In any case, the above "IIAB Platforms" document is the place to start for all partitioning tips.**
 
@@ -77,7 +77,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
 4. **Verify you don't have an old/troublesome version of Ansible installed!**
 
-   _Read ["What is Ansible and what version should I use?"](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) (or suffer the consequences :-)_
+   _Read ["What is Ansible and what version should I use?"](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) (or suffer the consequences :-)_
 
 5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" with each of the commands below, that is OK too.
 
@@ -131,7 +131,7 @@ STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-
    curl iiab.io/install.txt | bash
 ```
 
-_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](http://FAQ.IIAB.IO#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) to help you make your choice.
+_This 1-line installer requires the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4), Ubuntu 20.04 LTS or Debian 10+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
@@ -156,7 +156,7 @@ As explained in the above "curl" script, a reboot is generally necessary before 
    ./iiab-install --reinstall
 ```
 
-Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at http://wiki.iiab.io/go/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
+Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at https://wiki.iiab.io/go/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
 
 _Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._
 
@@ -189,7 +189,7 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
   * [FileZilla](https://filezilla-project.org) or [WinSCP](https://winscp.net) &mdash; if {SCP, FTP, FTPS, SFTP} are needed to download/upload
 
 * MacOS and Linux
-  * [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
+  * [Raspberry Pi Imager](https://www.raspberrypi.com/software/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
   * [Etcher](https://etcher.io) &mdash; burn/flash an image onto a microSD card
   * [dd](https://www.linuxnix.com/what-you-should-know-about-linux-dd-command/) &mdash; command-line "data duplicator"
   * tar, unzip, gunzip, bzip2, xz &mdash; unpack compressed files & archives
@@ -198,11 +198,11 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
 
 #### Raspberry Pi 3, 3 B+, 4 or 400
 
-We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.org/software/operating-systems/) (Lite version, or with desktop).
+We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) (Lite version, or with desktop &mdash; the 64-bit version if possible).
 
 WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
-As of May 2021, IIAB can also be (experimentally) installed on Ubuntu 21.04 on Raspberry Pi.
+As of August 2022, IIAB can also be (experimentally) installed on Ubuntu on Raspberry Pi.
 
 Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
 
@@ -220,7 +220,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 #### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
 
-* Install [OLPC OS 13.2.11](http://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
+* Install [OLPC OS 13.2.11](https://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
 * In ``My Settings -> Power`` turn off Automatic Power Management
 * Connect all the network interfaces and reboot
 * Install git and Ansible: (for dependencies)
@@ -232,7 +232,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of late May 2021, [ansible-core 2.11.1+ was recommended](http://FAQ.IIAB.IO#What_is_Ansible_and_what_version_should_I_use.3F) &mdash; please verify Ansible's version number by running:_
+  _As of late May 2021, [ansible-core 2.11.1+ was recommended](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
@@ -271,7 +271,7 @@ _If you're new to the Admin Console, please read "What are the default passwords
 
 The first time you sign into the Admin Console would be the best time to change the password.  Select the Utilities menu option and the first item, change password.  Fill in the form and click Change Password.
 
-_Please also read about and take seriously [Internet-in-a-Box security practices](http://wiki.iiab.io/go/Security)._
+_Please also read about and take seriously [Internet-in-a-Box security practices](https://wiki.iiab.io/go/Security)._
 
 ### Configure Menu
 
@@ -313,7 +313,7 @@ _If you're new to the Admin Console, please read "What are the default passwords
 
 ## Add Content
 
-**Please see "[How do I customize my Internet-in-a-Box home page?](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://d.iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
+**Please see "[How do I customize my Internet-in-a-Box home page?](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
 
 Since IIAB/XSCE 6.0, many kinds of content can be downloaded and installed through your IIAB server's Admin Console (http://box.lan/admin).
 
@@ -321,11 +321,11 @@ WARNING: some of these Content Packs are quite large and you should pay attentio
 
 ### Add with Admin Console
 
-To begin, [log in](http://FAQ.IIAB.IO#What_are_the_default_passwords.3F) to the Admin Console (http://box.lan/admin), take the **Install Content** menu item, and view relevant **Help**.
+To begin, [log in](https://wiki.iiab.io/go/FAQ#What_are_the_default_passwords%3F) to the Admin Console (http://box.lan/admin), take the **Install Content** menu item, and view relevant **Help**.
 
 #### ZIM Files
 
-ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs, generally prepared by http://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and many other educational/reference materials in multiple languages.  Download and install these as follows:
+ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs, generally prepared by https://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and many other educational/reference materials in multiple languages.  Download and install these as follows:
 
 1. Within Admin Console -> Install Content, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org.
 
@@ -367,11 +367,11 @@ To download the Khan Academy videos of your choosing, in various languages, use 
 * [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008) on non-standard devices/browsers)
 * [http://10.10.10.10:8008](http://10.10.10.10:8008) on much older devices/browsers
 
-Username/password is Admin/changeme [upon installation](http://FAQ.IIAB.IO#What_are_the_default_passwords.3F).
+Username/password is Admin/changeme [upon installation](https://wiki.iiab.io/go/FAQ#What_are_the_default_passwords%3F).
 
 KA Lite's English exercises and subtitles (about 1 GB) MUST be downloaded and installed, even if you are not using English videos, starting with KA Lite 0.17.0 early in 2017.  Thankfully IIAB's [1-line install script](https://download.iiab.io/) installs this essential piece for you.
 
-_See also ["KA Lite Administration: What tips & tricks exist?"](http://FAQ.IIAB.IO#KA_Lite_Administration:_What_tips_.26_tricks_exist.3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)._
+_See also ["KA Lite Administration: What tips & tricks exist?"](https://wiki.iiab.io/go/FAQ#KA_Lite_Administration:_What_tips_.26_tricks_exist%3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)._
 
 ### Add Content Manually
 
@@ -392,7 +392,7 @@ If KA Lite videos have been obtained from another install or on some storage med
 
 #### OpenStreetMap
 
-[OpenStreetMap.org](http://OpenStreetMap.org) (OSM) is much like Google Maps, but more democratic and without advertising &mdash; anybody can change it, much like Wikipedia only for maps.
+[OpenStreetMap.org](https://OpenStreetMap.org) (OSM) is much like Google Maps, but more democratic and without advertising &mdash; anybody can change it, much like Wikipedia only for maps.
 
 Internet-in-a-Box enables OSM to be viewable, zoomable and searchable while offline.
 
@@ -400,7 +400,7 @@ NEW WAY 2018: Please read "How do I add zoomable maps for my region?" at http://
 
 OLD WAY 2017 / SIMPLE ALTERNATIVE: Consider downloading the 10-layer https://rachel.worldpossible.org/viewmod/en-worldmap-10 (10.7GB) to /library/www/html/modules in a pinch, if you're running our of time, as the download is all you need to make basic maps happen.  The Catch: this download can take hours, as it includes a huge number of small files.
 
-OLD WAY: 16 levels of zoom are possible, from level 0 to 15 using the bitmap (raster) tiles generating by IIAB starting in 2013.  This is about 110GB total, so you may need to [obtain a physical drive](http://FAQ.IIAB.IO#What_can_I_do_with_E-books_and_Internet-in-a-Box.3F) by working with volunteers at [unleashkids.org](https://unleashkids.org) e.g. if the levels posted to [download.iiab.io/content](https://download.iiab.io/content) are insufficient for your needs.
+OLD WAY: 16 levels of zoom are possible, from level 0 to 15 using the bitmap (raster) tiles generating by IIAB starting in 2013.  This is about 110GB total, so you may need to [obtain a physical drive](https://wiki.iiab.io/go/FAQ#What_can_I_do_with_E-books_and_Internet-in-a-Box%3F) by working with volunteers at [unleashkids.org](https://unleashkids.org) e.g. if the levels posted to [download.iiab.io/content](https://download.iiab.io/content) are insufficient for your needs.
 
 Either way, the following directories and their contents are needed:
 
@@ -433,7 +433,7 @@ For legacy support of the LibraryBox and PirateBox communities, teachers may als
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the IIAB server should unmount USB sticks/drives automagically.
 
-See "[Can teachers display their own content?](http://FAQ.IIAB.IO#Can_teachers_display_their_own_content.3F)" within our Frequently Asked Questions ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) and "[usb_lib README](https://github.com/iiab/iiab/blob/master/roles/usb_lib/README.rst)" for more info.
+See "[Can teachers display their own content?](https://wiki.iiab.io/go/FAQ#Can_teachers_display_their_own_content%3F)" within our Frequently Asked Questions ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) and "[usb_lib README](https://github.com/iiab/iiab/blob/master/roles/usb_lib/README.rst)" for more info.
 
 ## Remove Content
 
