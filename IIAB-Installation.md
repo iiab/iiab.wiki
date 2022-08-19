@@ -28,14 +28,14 @@
 
 Or, if you prefer to do a fully manual install, continue reading below.  Either way, building an Internet-in-a-Box (IIAB) server involves these 3 steps:
 
-1. Configure [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F) (choose apps/services, etc)<!--the Server - Set Parameters and Enable Apps/Services-->
+1. Configure [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (choose apps/services, etc)<!--the Server - Set Parameters and Enable Apps/Services-->
 2. [Install the Software](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch)
-3. [Add Content](http://FAQ.IIAB.IO#How_do_I_customize_my_Internet-in-a-Box_home_page.3F)
+3. [Add Content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F)
 
 We've come a long way since our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14.
 <!--For more customized IIAB installs however, please watch our [installation video](https://youtu.be/FBIUpZzZsmg) from 2019-02-14, and continue reading below.-->
 
-_Building your own DIY Library of Alexandria is one of the most valuable gifts you can offer to your community!  <!--is very much worth it in the end--> As you do this, we strongly encourage you to [get in touch](http://FAQ.IIAB.IO#What_are_the_best_places_for_community_support.3F) with our global volunteer community network (http://OFF.NETWORK) such that the very best learning content is increasingly available to deserving minds of all ages, in ALL countries!_
+_Building your own DIY Library of Alexandria is one of the most valuable gifts you can offer to your community!  <!--is very much worth it in the end--> As you do this, we strongly encourage you to [get in touch](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) with our global volunteer community network (http://OFF.NETWORK) such that the very best learning content is increasingly available to deserving minds of all ages, in ALL countries!_
 
 _Thank you for taking Digital Libraries seriously for one & all!_
 
@@ -301,7 +301,7 @@ The IIAB installation attempts to determine the network topology based on the nu
 
 ### Enable Services
 
-It's best to choose your IIAB Apps (services) prior to installing IIAB, by configuring [/etc/iiab/local_vars.yml](http://FAQ.IIAB.IO#What_is_local_vars.yml_and_how_do_I_customize_it.3F), as the 1-line installer asks you to do.
+It's best to choose your IIAB Apps (services) prior to installing IIAB, by configuring [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F), as the 1-line installer asks you to do.
 
 Some of these apps/service can also be enabled after IIAB software is installed, by checking boxes in Admin Console (http://box.lan/admin) -> Configure menu -> Enable Services.
 
