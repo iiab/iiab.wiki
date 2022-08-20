@@ -8,7 +8,7 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
-To install [IIAB 8.0 Preview 2](https://github.com/iiab/iiab/releases) from 2022-06-16:
+To install [IIAB 8.0 Preview 3](https://github.com/iiab/iiab/releases) from 2022-08-20:
 
 1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
 
@@ -84,5 +84,5 @@ Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspb
 | :--- | :--- | :--- | :--- | :--- |
 | Raspberry Pi OS with desktop ([64-bit](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) | MEDIUM | 3.6G&nbsp;.zip (12G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Graphical Desktop easier for beginners.  ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit&num=1) than 32-bit OS.  64-bit OS also allows Calibre e-book tools {[calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html), [ebook-convert}](https://manual.calibre-ebook.com/generated/en/ebook-convert.html). |
 | Raspberry Pi OS Lite ([64-bit](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) | SMALL | 1.9G&nbsp;.zip (7.1G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Uses less RAM and SD card (headless).  ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit&num=1) than 32-bit OS, e.g. for the new 64-bit Pi Zero 2 W (but monitor your 512MB RAM!) |
-| Raspberry Pi OS Lite (32-bit) | MEDICAL | 1.2G&nbsp;.zip (5.2G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Medical Edition.  32-bit OS (headless) so it works in the original 32-bit Pi Zero W. |
+| Raspberry Pi OS Lite (32-bit) | MEDICAL | 1.2G&nbsp;.zip (4.9G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Medical Edition.  32-bit OS (headless) so it works in the original 32-bit Pi Zero W. |
 <!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
