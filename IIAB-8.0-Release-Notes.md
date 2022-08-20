@@ -72,7 +72,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 
 ### Known Issues
 
-- Lokole (rural/offline email) needs to be installed "twice" as explained at: [#2833 (comment)](https://github.com/iiab/iiab/issues/2833#issuecomment-931559600).  Lokole's requirements.txt file needs to be updated upstream ([ascoderu/lokole#585](https://github.com/ascoderu/lokole/issues/585)), so in the meantime IIAB has implemented a temporary workaround patch ([PR #3149](https://github.com/iiab/iiab/pull/3149)).  Progress is coming, likely in August 2022: PR [ascoderu/lokole#593](https://github.com/ascoderu/lokole/pull/593)
+- Lokole (rural/offline email) needs to be installed "twice" as explained at: [#2833 (comment)](https://github.com/iiab/iiab/issues/2833#issuecomment-931559600).  Lokole's requirements.txt file needs to be updated upstream ([ascoderu/lokole#585](https://github.com/ascoderu/lokole/issues/585)), so in the meantime IIAB has implemented a temporary workaround patch ([PR #3149](https://github.com/iiab/iiab/pull/3149)).  Progress is coming, likely in Q3 2022: PR [ascoderu/lokole#593](https://github.com/ascoderu/lokole/pull/593)
 - Moodle does not yet run on PHP 8.1 OS's like Ubuntu 22.04, Mint 21 and Debian 12 &mdash; that should change in November 2022 when Moodle 4.1 is expected:  [#3182](https://github.com/iiab/iiab/issues/3182)
 - Sugarizer does not yet run on libssl3 OS's like Ubuntu 22.04, until MongoDB (based on libssl 1.1) catches up: [#3190](https://github.com/iiab/iiab/issues/3190)
 - A race condition can occur when expanding rootfs on OS's other than Raspberry Pi OS ([#3325](https://github.com/iiab/iiab/issues/3325)).  Exploratory work is underway to solve this at: PR [#3337](https://github.com/iiab/iiab/pull/3337)
