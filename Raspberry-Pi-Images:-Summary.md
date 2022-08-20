@@ -74,13 +74,13 @@ To install [IIAB 8.0 Preview 3](https://github.com/iiab/iiab/releases) from 2022
 
 10. The root filesystem will expand to use your full microSD card or HDD/SSD drive (this can take several minutes!) _but you may need to reboot Raspberry Pi OS to make this happen._  <sub><sub>[PR #3336](https://github.com/iiab/iiab/pull/3336)</sub></sub>
 
-11. Finally, use IIAB's browser-based **Admin Console** to [add content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page.3F) for your school or community!
+11. Finally, use IIAB's browser-based **Admin Console** to [add content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) for your school or community!
 
 ## IIAB Image Choices
 
 Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
-| OS | [IIAB Apps](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation.3F) | Size | MAX WI-FI CLIENTS ([OS's are changing](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) their [Wi-Fi firmwares](https://github.com/raspberrypi/firmware/issues/1403); see [#3103](https://github.com/iiab/iiab/pull/3103)) | Features |
+| OS | [IIAB Apps](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) | Size | MAX WI-FI CLIENTS ([OS's are changing](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) their [Wi-Fi firmwares](https://github.com/raspberrypi/firmware/issues/1403); see [#3103](https://github.com/iiab/iiab/pull/3103)) | Features |
 | :--- | :--- | :--- | :--- | :--- |
 | Raspberry Pi OS with desktop ([64-bit](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) | MEDIUM | 3.6G&nbsp;.zip (12G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Graphical Desktop easier for beginners.  ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit&num=1) than 32-bit OS.  64-bit OS also allows Calibre e-book tools {[calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html), [ebook-convert}](https://manual.calibre-ebook.com/generated/en/ebook-convert.html). |
 | Raspberry Pi OS Lite ([64-bit](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) | SMALL | 1.9G&nbsp;.zip (7.1G&nbsp;.img) | 32 on Raspberry Pi 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Uses less RAM and SD card (headless).  ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit&num=1) than 32-bit OS, e.g. for the new 64-bit Pi Zero 2 W (but monitor your 512MB RAM!) |
