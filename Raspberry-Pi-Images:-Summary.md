@@ -52,15 +52,15 @@ To install [IIAB 8.0 Preview 3](https://github.com/iiab/iiab/releases) from 2022
 
 6. Use a laptop to connect to WiFi network **Internet in a Box**.
 
-7. Open the laptop's browser to: http://box.lan
+7. Open your laptop's browser to: http://box.lan
 
    In the above doesn't work, try: http://10.10.10.10 (or http://172.18.96.1, if image pre-dates July 2022)
 
-8. If the laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log in to the Raspberry Pi.
+8. If your laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log in to the Raspberry Pi.
 
    - The username is `iiab-admin` and the password is `g0adm1n`
 
-   - If the laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log in to `box.lan`).
+   - If your laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log in to `box.lan`).
 
 <!--8. Run `sudo su -` to become root.-->
 
