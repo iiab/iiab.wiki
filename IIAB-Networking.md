@@ -57,7 +57,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 8090                              | apache2 (NGINX proxying to legacy svcs) [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/nginx#readme) |
 | TCP      | 9090                              | captiveportal                                  |
 | TCP      | 9091, 51413                       | transmission (BitTorrent downloader)           |
-| TCP      | 10000-10100, 10080 (main), 10443  | azuracast                                      |
+| TCP      | 12000-12100, 12080 (main), 12443  | azuracast                                      |
 | TCP      | 27017 (formerly 27018)            | mongodb (if used by Sugarizer)                 |
 | UDP      | 30000                             | minetest (open source Minecraft clone)         |
 
