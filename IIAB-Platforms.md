@@ -42,9 +42,9 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          ```
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
-   * NOTE that a couple lesser-used IIAB Apps are not yet fully compatible with Ubuntu 22.04, as of August 2022:
+   * NOTE that a couple lesser-used IIAB Apps are not yet fully compatible with Ubuntu 22.04, as of September 2022:
      * Moodle 4.0.x does not work with PHP 8.1 OS's like Ubuntu 22.04 — until Moodle 4.1 arrives in November: [PR #3184](https://github.com/iiab/iiab/pull/3184)
-     * As August 2022, Sugarizer cannot yet be installed, as MongoDB does not yet run on libssl3 OS's like Ubuntu 22.04: [#3190](https://github.com/iiab/iiab/issues/3190)
+     * As September 2022, Sugarizer cannot yet be installed, as MongoDB does not yet run on libssl3 OS's like Ubuntu 22.04: [#3190](https://github.com/iiab/iiab/issues/3190)
        * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
          ```
          apt-key list
