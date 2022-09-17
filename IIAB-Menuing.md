@@ -56,7 +56,7 @@ Earlier (in 2017) [_menudef-template.json](https://github.com/iiab/iiab-menu/blo
 
 As of mid-2019 Menu Item Definition files have the following fields:
 
-* intended_use - May be one of zim, html, webroot, external, kalite, kolibri, cups, nodered, calibre, calibreweb, info, download
+* intended_use - May be one of calibre, calibreweb, cups, download, external, html, info, kalite, kolibri, map, nodered, webroot, zim
 * lang - 2 or 3 char code of the language of the menu item, not necessarily the target content
 * logo_url - An image file in `/library/www/html/js-menu/menu-files/images`
 * moddir - The name of a directory under <webroot>/modules, for intended_use webroot or download it is relative to <webroot>
