@@ -85,6 +85,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L87) Lines 55-87 if necessary)_
 
    * [Linux Mint 20](https://linuxmint.com/edition.php?id=281)
+     * REQUIRED: Manually revert `plocate` to `mlocate` in `/opt/iiab/iiab/roles/2-common/tasks/packages.yml` [#3365](https://github.com/iiab/iiab/pull/3365) [#3377](https://github.com/iiab/iiab/pull/3377)
    * [Ubuntu 21.10 (Impish Indri)](https://discourse.ubuntu.com/t/impish-indri-release-notes/21951) was released 2021-10-14 ([download](https://releases.ubuntu.com/21.10/)).  Ubuntu End-of-Life for this non-LTS OS is July 2022.  Install tips: [#2818](https://github.com/iiab/iiab/issues/2818)
    * [Raspberry Pi OS "Buster"](https://www.raspberrypi.com/news/buster-the-new-version-of-raspbian/) was released 2019-06-25.
    * [Ubuntu 21.04 (Hirsute Hippo)](https://releases.ubuntu.com/21.04/) also includes [Raspberry Pi installers](https://ubuntu.com/download/raspberry-pi).  Ubuntu End-of-Life for this non-LTS OS is January 2022.  Install tips may be found at [PR #2635](https://github.com/iiab/iiab/pull/2635) and [#2744](https://github.com/iiab/iiab/issues/2744).
