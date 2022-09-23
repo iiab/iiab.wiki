@@ -66,7 +66,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Debian 11 (Bullseye)](https://www.debian.org/releases/bullseye/), as was released [2021-08-14](https://www.debian.org/News/2021/20210814) ([installer](https://www.debian.org/releases/bullseye/debian-installer/), [release notes](https://www.debian.org/releases/bullseye/amd64/release-notes/)).  <!--is "fully frozen" since [2021-07-17](https://lists.debian.org/debian-devel-announce/2021/07/msg00002.html) and its final release is scheduled for [2021-08-14](https://release.debian.org/).  Please try a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64:--> <!--(1) Prior to the OS's final release, you might need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional-->  Install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582) (since Oct 2020) and [#2749](https://github.com/iiab/iiab/issues/2749) (since Apr 2021).
      * _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._
 
-2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L87) Lines 55-87 if necessary)_
+2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L56-L88) Lines 56-88 if necessary)_
 
    * [Ubuntu 22.10 (Kynetic Kudu)](https://www.omgubuntu.co.uk/2022/04/ubuntu-22-10-development-opens) is expected [2022-10-20](https://wiki.ubuntu.com/Releases#Future).  You can install IIAB on their latest daily builds ([server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [desktop](https://cdimage.ubuntu.com/daily-live/current/)) if you:
      * Review Ubuntu 22.04 Kolibri/Moodle/Sugarizer compatibility issues above.
@@ -82,7 +82,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(at your own risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _at your own risk!_
 
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L55-L87) Lines 55-87 if necessary)_
+3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L56-L88) Lines 56-88 if necessary)_
 
    * [Linux Mint 20](https://linuxmint.com/edition.php?id=281)
      * REQUIRED: Manually revert `plocate` to `mlocate` in `/opt/iiab/iiab/roles/2-common/tasks/packages.yml` [#3365](https://github.com/iiab/iiab/pull/3365) [#3377](https://github.com/iiab/iiab/pull/3377)
