@@ -133,8 +133,7 @@ OUTSIDE OF APPLIANCE MODE:
 (1) You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
 
 - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-- Run `cd /opt/iiab/iiab`
-- Run `sudo ./iiab-network`
+- Run `sudo iiab-network`
 
 FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained in [local_vars.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml) around Line 82).
 
