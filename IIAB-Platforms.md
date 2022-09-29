@@ -43,9 +43,8 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
    * NOTE that a couple lesser-used IIAB Apps are not yet fully compatible with Ubuntu 22.04, as of September 2022:
-     * Moodle 4.0.x does not work with PHP 8.1 OS's like Ubuntu 22.04 — until Moodle 4.1 arrives in November: [PR #3184](https://github.com/iiab/iiab/pull/3184)
-     * As September 2022, Sugarizer cannot yet be installed, as MongoDB does not yet run on libssl3 OS's like Ubuntu 22.04: [#3190](https://github.com/iiab/iiab/issues/3190)
-       * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` remains blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
+     * Moodle 4.0.x does not work with PHP 8.1 OS's like Ubuntu 22.04 — until Moodle 4.1 arrives in November: [PR #3184](https://github.com/iiab/iiab/pull/3184) [PR #3382](https://github.com/iiab/iiab/pull/3382)
+     * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` was blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
          ```
          apt-key list
          rm /etc/apt/sources.list.d/mongodb-org.list
@@ -61,7 +60,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
          ```
          If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
-     * As of 2021-11-25, beware that http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
+     * As of 2021-11-25, http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Linux Mint 21](https://linuxmint.com/) <!--https://linuxmint.com/rel_ulyana_cinnamon.php--> works very well too (it builds on Ubuntu 22.04) if your community needs a graphical desktop on the very same machine as Internet-in-a-Box: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console too, thanks to: _[PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 11 (Bullseye)](https://www.debian.org/releases/bullseye/), as was released [2021-08-14](https://www.debian.org/News/2021/20210814) ([installer](https://www.debian.org/releases/bullseye/debian-installer/), [release notes](https://www.debian.org/releases/bullseye/amd64/release-notes/)).  <!--is "fully frozen" since [2021-07-17](https://lists.debian.org/debian-devel-announce/2021/07/msg00002.html) and its final release is scheduled for [2021-08-14](https://release.debian.org/).  Please try a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64:--> <!--(1) Prior to the OS's final release, you might need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional-->  Install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582) (since Oct 2020) and [#2749](https://github.com/iiab/iiab/issues/2749) (since Apr 2021).
      * _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._
