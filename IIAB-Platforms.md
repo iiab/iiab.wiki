@@ -67,7 +67,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
 2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L56-L88) Lines 56-88 if necessary)_
 
-   * [Ubuntu 22.10 (Kynetic Kudu)](https://www.omgubuntu.co.uk/2022/04/ubuntu-22-10-development-opens) is expected [2022-10-20](https://wiki.ubuntu.com/Releases#Future).  You can install IIAB on their latest daily builds ([server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [desktop](https://cdimage.ubuntu.com/daily-live/current/)) if you:
+   * [Ubuntu 22.10 (Kinetic Kudu)](https://www.omgubuntu.co.uk/2022/04/ubuntu-22-10-development-opens) is expected [2022-10-20](https://wiki.ubuntu.com/Releases#Future).  You can install IIAB on their latest daily builds ([server](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/) or [desktop](https://cdimage.ubuntu.com/daily-live/current/)) if you:
      * Review Ubuntu 22.04 Kolibri/Moodle/Sugarizer compatibility issues above.
      * Manually install Node.js 16.x for now, by running `sudo apt install nodejs npm` and then `sudo echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml` (REASON: Prior to the OS's official release, Node.js 18.x is not auto-installable using nodesource.com)
      * IMPORTANT INSTALL TIPS: [#3343](https://github.com/iiab/iiab/issues/3343)
