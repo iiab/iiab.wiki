@@ -179,7 +179,7 @@ Instructions:
    - If you DON'T see "There is a screen on:" then you are the 1st person to arrive — so run `screen` to start a screen session for everyone.
 4. _Everybody who's connected can now type and run commands together!_
 5. Type **Ctrl-a ?** for help.
-   - OPTIONAL: Run `echo "defshell -bash" >> ~/.screenrc` if you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) in screen sessions.
+   - OPTIONAL: Run `echo "defshell -bash" >> ~/.screenrc` if you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) in future screen sessions.
 6. If you want to end the screen sharing session for everyone, run: `exit`
 
 ## Report a Bug
