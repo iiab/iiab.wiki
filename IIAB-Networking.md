@@ -186,10 +186,10 @@ sudo ./runrole --reinstall network
   - Mention past/future trends on Raspberry Pi and mainline OS's
   - Can I opt out of networking?  (What does this mean?)
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
-  - Placekeeper for fixed IP address
   - Explain how it helps
+  - Placekeeper for fixed IP address
   - How do I add another device to the bridge?  (Ethernet device or WiFi device, once known as "slave" devices)
-- [AP+STA mode](https://docs.raspap.com/ap-sta/) (dual WiFi)
+- Refine [AP+STA mode](#common-customizations) (dual WiFi) explanations
 - Explanatory notes from other tickets
   - Links from [#3264](https://github.com/iiab/iiab/issues/3264) and others
   - Link to these and/or incorporate key insights
