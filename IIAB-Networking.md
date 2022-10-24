@@ -176,3 +176,19 @@ sudo ./runrole --reinstall network
 ```
 
 **_Please also read "Any other networking tips?" within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
+
+## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
+
+- Simplify high-level explanations
+  - Scope & audience
+  - Can I opt out of networking?  (What does this mean?)
+  - Mention NetworkManager & systemd landscape
+  - Mention past/future treneds
+- Define bridge / br0 (virtual device, once known as a "master" device)
+  - Placekeeper for fixed IP address
+  - Explain how it helps
+  - How do I add another device to the bridge?  (Ethernet device or WiFi device, once known as "slave" devices)
+- AP+STA mode (dual WiFi)
+- Explanatory notes from other tickets
+  - Link to these and/or incorporate key insights
+  - Within ["Common Customizations"](#common-customizations) section especially
