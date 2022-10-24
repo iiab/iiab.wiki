@@ -181,9 +181,10 @@ sudo ./runrole --reinstall network
 
 - Simplify high-level explanations
   - Scope & audience
-  - Can I opt out of networking?  (What does this mean?)
-  - Paint the landscape: [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), others?
+  - Paint the landscape, as simply as possible
+  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), others?
   - Mention past/future trends on Raspberry Pi and mainline OS's
+  - Can I opt out of networking?  (What does this mean?)
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Placekeeper for fixed IP address
   - Explain how it helps
@@ -193,3 +194,11 @@ sudo ./runrole --reinstall network
   - Links from [#3264](https://github.com/iiab/iiab/issues/3264) and others
   - Link to these and/or incorporate key insights
   - Within ["Common Customizations"](#common-customizations) section especially
+- Contextualize or mention associated mini-docs like:
+  - https://github.com/iiab/iiab/tree/master/roles/network#readme
+  - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids?)
+  - FAQ.IIAB.IO -> [19 Can I create a Wi-Fi hotspot using an old laptop?](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop?)
+  - FAQ.IIAB.IO -> [20 How do I change the wireless network name?](https://wiki.iiab.io/go/FAQ#How_do_I_change_the_wireless_network_name?)
+  - FAQ.IIAB.IO -> [21 Can I name my server something other than http://BOX.LAN ?](https://wiki.iiab.io/go/FAQ#Can_I_name_my_server_something_other_than_http://BOX.LAN_?)
+  - FAQ.IIAB.IO -> [22 How do I set a static IP address?](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)
+  - FAQ.IIAB.IO -> [23 Any other networking tips?](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips?)
