@@ -191,9 +191,9 @@ sudo ./runrole --reinstall network
   - How do I add another device to the bridge?  (Ethernet device or WiFi device, once known as "slave" devices)
 - Refine [AP+STA mode](#common-customizations) (dual WiFi) explanations
 - Explanatory notes from other tickets
-  - Links from [#3264](https://github.com/iiab/iiab/issues/3264) and others
-  - Link to these and/or incorporate key insights
-  - Within ["Common Customizations"](#common-customizations) section especially
+  - Link to and/or incorporate key insights
+  - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
+  - For the ["Common Customizations"](#common-customizations) section especially?
 - Contextualize or mention associated mini-docs like:
   - https://github.com/iiab/iiab/tree/master/roles/network#readme
   - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids?)
