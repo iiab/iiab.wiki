@@ -182,13 +182,14 @@ sudo ./runrole --reinstall network
 - Simplify high-level explanations
   - Scope & audience
   - Can I opt out of networking?  (What does this mean?)
-  - Mention NetworkManager & systemd landscape
+  - Mention [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) & [systemd](https://en.wikipedia.org/wiki/Systemd) landscape
   - Mention past/future treneds
-- Define bridge / br0 (virtual device, once known as a "master" device)
+- Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Placekeeper for fixed IP address
   - Explain how it helps
   - How do I add another device to the bridge?  (Ethernet device or WiFi device, once known as "slave" devices)
-- AP+STA mode (dual WiFi)
+- [AP+STA mode](https://docs.raspap.com/ap-sta/) (dual WiFi)
 - Explanatory notes from other tickets
+  - Links from [#3264](https://github.com/iiab/iiab/issues/3264) and others
   - Link to these and/or incorporate key insights
   - Within ["Common Customizations"](#common-customizations) section especially
