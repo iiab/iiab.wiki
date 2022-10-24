@@ -202,3 +202,7 @@ sudo ./runrole --reinstall network
   - FAQ.IIAB.IO -> [21 Can I name my server something other than http://BOX.LAN ?](https://wiki.iiab.io/go/FAQ#Can_I_name_my_server_something_other_than_http://BOX.LAN_?)
   - FAQ.IIAB.IO -> [22 How do I set a static IP address?](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)
   - FAQ.IIAB.IO -> [23 Any other networking tips?](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips?)
+- Delineate advanced (lesser supported) networking options
+  - Make 100% clear these are AT YOUR OWN RISK
+  - Provide tips to lead people in the right direction
+- Delineate UNSUPPORTED options!
