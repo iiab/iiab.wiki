@@ -182,7 +182,7 @@ sudo ./runrole --reinstall network
 - Simplify high-level explanations
   - Scope & audience
   - Can I opt out of networking?  (What does this mean?)
-  - Mention [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) & [systemd](https://en.wikipedia.org/wiki/Systemd) landscape
+  - Paint the landscape: [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), others?
   - Mention past/future trends on Raspberry Pi and mainline OS's
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Placekeeper for fixed IP address
