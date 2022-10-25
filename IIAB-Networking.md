@@ -187,7 +187,7 @@ sudo ./runrole --reinstall network
   - Can I opt out of networking?  (What does this mean?)
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Explain how it helps
-  - Placekeeper for fixed IP address
+  - Placekeeper for fixed IP address: example?
   - How do I add another device(s) to the bridge?  (e.g. an Ethernet device or WiFi device, once known as "slave" devices)
 - Refine [AP+STA mode](#common-customizations) (dual WiFi) explanations
 - Explanatory notes from other tickets
