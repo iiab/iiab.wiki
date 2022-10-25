@@ -182,7 +182,7 @@ sudo ./runrole --reinstall network
 - Simplify high-level explanations
   - Scope & audience
   - Paint the landscape, as simply as possible
-  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), other key concepts?
+  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), etc &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
   - Mention past/future trends on Raspberry Pi & mainline OS's
   - Can I opt out of networking?  (What does this mean?)
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
