@@ -99,7 +99,7 @@ DNS (name resolution) for LAN clients is provided by [dnsmasq](https://thekelley
 
 However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/master/roles/network/tasks/enable_services.yml#L51-L69) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
 
-_Finally **after** your IIAB install is complete, you can monitor dnsmasq as follows:_
+Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
 
     systemctl status dnsmasq
 
