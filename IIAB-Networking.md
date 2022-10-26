@@ -1,20 +1,19 @@
 # Internet-in-a-Box (IIAB) Networking
 
-IIAB has [three possible modes of operation](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
+IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
 
-* **Appliance** - allows your server to behave like any other computer in the network, exposing the configured services. 
- Can have a single network interface (we refer to this as the 'WAN', whether or not it can reach the Internet).
-* **Gateway** - allows for creating a local area network, including dnsmasq, content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Requires two or more network interfaces ('WAN' side and 'LAN' side).
-* **LAN Controller** - allows for creating a local area network, only configures DNS and dnsmasq services.  Can have a single network interface (we refer to this as the 'LAN').
+* **Appliance** - <!-- allows your server to behave --> like any other computer on an already existing network, but exposing your IIAB's configured services to the network. 
+ Can have a single network interface (we refer to this as the **WAN**, whether or not it can reach the Internet).
+* **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Requires two or more network interfaces (**WAN** side and **LAN** side).
+* **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Can have a single network interface (we refer to this as the **LAN**).
 
-The install by default finds the WAN device, defaulting to the "Appliance" mode.
-The install will try to find other devices for use with the LAN and if found
-defaults to "Gateway" mode. You need to make some adjustments to be able to use
-"LAN Controller" as it will use all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
+The install by default finds the WAN interface, defaulting to _Appliance_ mode.  The install then tries to find other network interfaces for use with the LAN, and if found defaults to _Gateway_ mode.  You need to make some adjustments to be able to use _LAN Controller_, so it uses all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
 
 ### Know Your Topology (and IP Addresses)
 
-The IP address of the WAN device will normally be assigned by whatever device manages your network, though it is possible to set a fixed address.  The LAN in both Gateway and LAN Controller modes is a bridge with one or more devices, and always has the IP address 10.10.10.10.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and will be used by all devices in the bridge whether wireless or wired.
+IIAB's WAN-side IP address is normally assigned by whatever DHCP device manages your network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)).
+
+IIAB's LAN (regardless whether Gateway or LAN Controller mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) with one or more network interfaces, and always has the IP address 10.10.10.10.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
 WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
 
@@ -93,7 +92,7 @@ If you want this changed more permanently (so Ansible doesn't wipe out your sett
 
 ### DNS
 
-DNS (name resolution) for LAN clients is generally provided by the `dnsmasq` service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+DNS (name resolution) for LAN clients is generally provided by the [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
 However some Linux distributions do not function well with dnsmasq's default service.  Several of these systemd unit files have a timing problem.  As a result, IIAB uses the [iiab-dnsmasq](https://github.com/iiab/iiab/blob/master/roles/network/tasks/enable_services.yml#L51-L73) service instead &mdash; to start dnsmasq at the correct time during boot.  IIAB disables the OS's stock dnsmasq unit file across all distros to be safe.
 
