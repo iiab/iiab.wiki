@@ -6,17 +6,21 @@ IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/I
 * **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Your IIAB must have two or more network interfaces (**WAN** side and **LAN** side).
 * **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**).
 
-The install by default finds the WAN interface, defaulting to _Appliance_ mode.  The install then tries to find other network interfaces for use with the LAN, and if found defaults to _Gateway_ mode.  Finally, you need to make some adjustments to be able to use _LAN Controller_, so it uses all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
+IIAB's installer first seeks out the WAN interface, defaulting to _Appliance_ mode.  It then tries to find other network interfaces for use with the LAN, and if found defaults to _Gateway_ mode.
+
+Finally, you need to make some adjustments to be able to use _LAN Controller_ mode, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN a.k.a. bridge (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
 
 ### Know Your Topology (and IP Addresses)
 
 IIAB's WAN-side IP address is normally assigned by whatever DHCP device manages your network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)).
 
-IIAB's LAN (regardless whether Gateway or LAN Controller mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) with one or more network interfaces, and always has the IP address 10.10.10.10.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
+IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) containing one or more network interfaces, and always has the IP address 10.10.10.10.  Remember, as some are confused by this, that 10.10.10.10 (AKA box.lan, or simply box) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
-WARNING: before running IIAB's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (which is part of installing IIAB) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
+WARNING: before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (IIAB's network role) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
 
-EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.  ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
+EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.
+
+ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
 
 ### List of Ports / Services
 
