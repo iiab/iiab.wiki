@@ -76,9 +76,9 @@ On the WAN side, "campus access" to [10+ common IIAB services](https://github.co
     #ports_externally_visible: 4 # ssh + http-or-https + common IIAB services + Samba
     #ports_externally_visible: 5 # all but databases
 
-If your IIAB is already installed, run `cd /opt/iiab/iiab` followed by either [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network) or `./runrole network` &mdash; to put this firewall change into effect.
+If your IIAB is already installed, run [sudo iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network) to put this firewall change into effect.
 
-If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `cd /opt/iiab/iiab ; ./iiab-network` &mdash; to put your firewall changes into effect.
+If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `sudo iiab-network` to put your firewall changes into effect.
 
 To see your current firewall rules, look at file `/etc/iptables/rules.v4` and use commands like `iptables -L -n` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized below).
 
@@ -91,7 +91,7 @@ April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://g
 
 WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
 
-If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run `cd /opt/iiab/iiab ; ./iiab-network`
+If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
 
 ### DNS
 
