@@ -107,17 +107,17 @@ Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follo
 
 IN APPLIANCE MODE:
 
-(1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspbian only).
+(1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
 
-(1b) Ubuntu 18.04's systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
+(1b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
 
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
 
 OUTSIDE OF APPLIANCE MODE:
 
-(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the LAN clients.  On Raspbian, dnsmasq provides DNS lookups for the box itself.
+(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the LAN clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
-(2b) Ubuntu 18.04's systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN clients use dnsmasq.
+(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN clients use dnsmasq.
 
 <strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
 
@@ -128,7 +128,7 @@ OUTSIDE OF APPLIANCE MODE:
 <strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
 
-(3) On Raspbian, note that (a) systemd service `wpa_supplicant` is started by the above-mentioned `dhcpcd` service (b) your building's SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `raspi-config` command.
+(3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `raspi-config` command.
 
 ### Common Customizations
 
@@ -151,16 +151,16 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
     reserved_device: wlan0
 
-This is used to exclude the listed device during network detection, and for calculation of br0's (i.e. LAN-side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
+This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN-side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
 
-Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case "reserved_wifi: wlan0" just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
+Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_wifi: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 
-You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN-side &mdash; i.e. under the bridge (br0) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
+You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN-side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
 
 (5) These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) originating from mid-2017:
 
-* ports_externally_visible: 3 &nbsp; &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
-* iiab_gateway_enabled: False &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
+* `ports_externally_visible: 3` &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
+* `iiab_gateway_enabled: False` &nbsp; &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
 
 (6) Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
