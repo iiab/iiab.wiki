@@ -43,8 +43,8 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
    * If you need Moodle, Sugarizer or Lokole, read below:
-     * PHP 8.1 OS's like Ubuntu 22.04, Mint 21 and Debian 12 require [Moodle 4.1 LTS](https://moodle.org/mod/forum/discuss.php?d=437827) expected on 2022-11-28.  If you ask IIAB to install Moodle on this kind of OS, it will attempt to auto-install the [latest "weekly" Moodle 4.1dev](https://download.moodle.org/releases/development/) pre-release: [PR #3184](https://github.com/iiab/iiab/pull/3184) [PR #3382](https://github.com/iiab/iiab/pull/3382)
-     * As of 2022-05-08, if trying to install Sugarizer (and hence MongoDB) `sudo iiab` was blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
+     * PHP 8.1 OS's like Ubuntu 22.04, Mint 21 and Debian 12 require [Moodle 4.1 LTS](https://moodle.org/mod/forum/discuss.php?d=437827) expected on 2022-11-28.  Prior to then, if you ask IIAB to install Moodle on these OS's, it will attempt to auto-install the [latest "weekly" Moodle 4.1dev](https://download.moodle.org/releases/development/) pre-release: [PR #3184](https://github.com/iiab/iiab/pull/3184) [PR #3382](https://github.com/iiab/iiab/pull/3382)
+     * As of October 2022, if you install Sugarizer (and hence MongoDB), subsequent runs of `sudo iiab` will be blocked by `apt update` emitting warnings about `/etc/apt/trusted.gpg` &mdash; a partial workaround (so you can at least continue installing other things) is to run:
          ```
          apt-key list
          rm /etc/apt/sources.list.d/mongodb-org.list
