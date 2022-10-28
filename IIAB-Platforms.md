@@ -80,8 +80,8 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer)
        * sudo apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 10.x.y (for now &mdash; 12.x.y, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
        * sudo echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
-   * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(at your own risk!)_
-   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _at your own risk!_
+   * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
+   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _At Your Own Risk!_
 
 3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L56-L88) Lines 56-88 if necessary)_
 
