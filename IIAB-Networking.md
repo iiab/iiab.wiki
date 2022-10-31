@@ -186,11 +186,14 @@ sudo ./runrole --reinstall network
   - Paint the landscape, as simply as possible
   - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), etc &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
   - Mention past/future trends on Raspberry Pi & mainline OS's
-  - Can I opt out of networking?  (What does this mean?)
+  - Can I opt out of networking?  (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/master/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004)
+
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Explain how it helps
   - Placekeeper for fixed IP address: _example?_
+        Answer: To provide a constant virtual interface to attach dnsmasq's dhcp server that requires a static ip address to function correctly without knowing the all of the possible hardware interface names that once were known as "slaves" (eg wlan0, bnet0 eth1, enx0c37961e7ce1) that could become part of the LAN segment of the network layout to allow other machines which connect to the LAN to function as dhcp clients for ip/routing/dns purposes.
   - How do I add another device(s) to the bridge?  (e.g. an Ethernet device or WiFi device, once known as "slave" devices)
+      
 - Refine [AP+STA mode](#common-customizations) (dual WiFi) explanations
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
