@@ -36,8 +36,7 @@ In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Po
 
 In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  If so, just be careful to think through carefully whether (1) your IIAB will assign a DHCP IP address to your Wi-Fi device (recommended!) or (2) the other way around, i.e. your Wi-Fi device will assign a DHCP IP address to your IIAB (not recommended or supported!)
 
-FINALLY: Before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first. 
- ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
+FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) to your IIAB, per the final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" interface within bridge `br0`, for wired and/or wireless client [student] devices) connect all cables and turn everything on, before running `sudo iiab-network`.  ADDITIONAL WARNING: if your wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634).  <!-- after IIAB software is installed. -->
 
 ## List of Ports / Services
 
