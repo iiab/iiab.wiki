@@ -1,5 +1,13 @@
 # Internet-in-a-Box (IIAB) Networking
 
+# Simple Option: Learning Hotspot Inside
+
+If your Internet-in-a-Box (IIAB) device contains WiFi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a learning hotspot for your community, if you [installed IIAB software](https://download.iiab.io).  (This arrangement is by far the most common, especially on especially on Raspberry Pi's and laptops — and also many Mini PC's.)
+
+If however your IIAB _does not_ contain a WiFi hotspot capable of AP mode, consider the network modes below.
+
+# Three Network Modes
+
 IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
 
 * **Appliance** - your IIAB server acts as any other computer on an already existing network, but exposes its IIAB content and apps/services to the network.  Your IIAB can have a single network interface (we refer to this as the **WAN**, whether or not it can reach the Internet).
