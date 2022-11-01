@@ -36,7 +36,7 @@ WARNING: before running [sudo iiab-network](https://github.com/iiab/iiab/tree/ma
 
 EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.
 
-ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
+ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
 
 ## List of Ports / Services
 
