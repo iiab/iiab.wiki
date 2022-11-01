@@ -159,10 +159,10 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 (2) In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: Not all Wi-Fi firmware supports this, and bandwidth/security may suffer!  But if your IIAB is a Raspberry Pi, you can try these 3 commands at the Linux command-line:
 
   1. After IIAB's software is fully installed, run `sudo iiab-hotspot-off`
-  2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` if it's a Raspberry Pi, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.
+  2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` if it's a Raspberry Pi, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
   3. Run `sudo iiab-hotspot-on` then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/9e0ffcf5a7b06c3b407d3e740e46910f37f30dea/vars/local_vars_medium.yml#L85-L87)._
 
-(3) If you want to hard-code a Fixed IP Address on the WAN-side of your IIAB, please see "How do I set a static IP address?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+(3) If you want to hard-code a Fixed IP Address on the WAN-side of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 (4) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a LAN-side access point on the (for example) `wlan0` interface:
 
@@ -194,7 +194,7 @@ cd /opt/iiab/iiab
 sudo ./runrole --reinstall network
 ```
 
-**_Please also read "Any other networking tips?" within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
+**_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
 
