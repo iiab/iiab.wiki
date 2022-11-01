@@ -6,7 +6,7 @@ If your Internet-in-a-Box (IIAB) device _contains Wi-Fi hardware capable of [AP 
 
 If however your IIAB device _does not contain Wi-Fi hardware capable of AP mode,_ please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well learning about [common customizations](#common-customizations) in general.
 
-ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wifi-access-point-or-router) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
+ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wi-fi-access-point-or-router) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
 
 ## Three Network Modes
 
@@ -26,7 +26,7 @@ IIAB's WAN-side IP address is normally assigned by whatever DHCP device manages 
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) containing one or more network interfaces, and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the WAN side &mdash; but only on the LAN side &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
-### Optionally, Attach a WiFi Access Point or Router
+### Optionally, Attach a Wi-Fi Access Point or Router
 
 Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Many Mini PC's however (e.g. Intel NUC) are only capable of 12 Wi-Fi client [student] devices.
 
