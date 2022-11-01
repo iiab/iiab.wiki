@@ -28,15 +28,16 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ### Optionally, Attach a Wi-Fi Access Point or Router
 
-Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
+Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
-As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices, if a larger community library is necessary.
+As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and smartphones are all in use.
 
-WARNING: before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (IIAB's network role) you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" configuration, and ensure they're all turned on!
+In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Point or Wi-Fi Router, instead allowing IIAB's own DHCP service ([dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html)) to assign IP addresses to each Wi-Fi client [student] device.  Do this within your Wi-Fi device's own control panel (read the manufacturer's instructions if necessary!)
 
-EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first.
+In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  If so, just be careful to think through carefully whether (1) your IIAB will assign a DHCP IP address to your Wi-Fi device, or (2) the other way around, i.e. your Wi-Fi device will assign a DHCP IP address to your IIAB.
 
-ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
+FINALLY: Before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first. 
+ ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
 
 ## List of Ports / Services
 
