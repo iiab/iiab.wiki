@@ -128,7 +128,9 @@ IN APPLIANCE MODE:
 
 (1b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
 
+<!--
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
+-->
 
 OUTSIDE OF APPLIANCE MODE:
 
@@ -136,6 +138,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 (2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
 
+<!--
 <strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
 
 <strike>3) While LAN side clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
@@ -144,6 +147,7 @@ OUTSIDE OF APPLIANCE MODE:
 <strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
 <strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
+-->
 
 (3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
