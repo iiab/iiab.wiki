@@ -134,7 +134,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 (2a) dnsmasq provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
-(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN clients use dnsmasq.
+(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
 
 <strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
 
