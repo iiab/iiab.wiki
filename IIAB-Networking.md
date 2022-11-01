@@ -2,9 +2,9 @@
 
 # Simple Option: Learning Hotspot Inside
 
-If your Internet-in-a-Box (IIAB) device contains WiFi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a learning hotspot for your community, if you [installed IIAB software](https://download.iiab.io).  (This arrangement is by far the most common, especially on especially on Raspberry Pi's and laptops — and also many Mini PC's.)
+If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a "learning hotspot" for your community, if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F).  (This arrangement is by far the most common, especially on Raspberry Pi's and laptops — and also many Mini PC's.)
 
-If however your IIAB _does not_ contain a WiFi hotspot capable of AP mode, consider the network modes below.
+If however your IIAB device _does not_ contain a Wi-Fi hardware capable of AP mode, consider the network modes below.
 
 # Three Network Modes
 
@@ -151,7 +151,7 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
   1. After IIAB's software is fully installed, run `sudo iiab-hotspot-off`
   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` if it's a Raspberry Pi, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.
-  3. Run `sudo iiab-hotspot-on` then Reboot, to verify that "student" WiFi devices can once again connect to your IIAB!  _Note: "student" WiFi devices (i.e. your IIAB's WiFi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/9e0ffcf5a7b06c3b407d3e740e46910f37f30dea/vars/local_vars_medium.yml#L85-L87)._
+  3. Run `sudo iiab-hotspot-on` then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/9e0ffcf5a7b06c3b407d3e740e46910f37f30dea/vars/local_vars_medium.yml#L85-L87)._
 
 (3) If you want to hard-code a Fixed IP Address on the WAN-side of your IIAB, please see "How do I set a static IP address?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
@@ -200,9 +200,9 @@ sudo ./runrole --reinstall network
   - Explain how it helps
   - Placekeeper for fixed IP address: _example?_
         Answer: To provide a constant virtual interface to attach dnsmasq's dhcp server that requires a static ip address to function correctly without knowing the all of the possible hardware interface names that once were known as "slaves" (eg wlan0, bnet0 eth1, enx0c37961e7ce1) that could become part of the LAN segment of the network layout to allow other machines which connect to the LAN to function as dhcp clients for ip/routing/dns purposes.
-  - How do I add another device(s) to the bridge?  (e.g. an Ethernet device or WiFi device, once known as "slave" devices)
+  - How do I add another device(s) to the bridge?  (e.g. an Ethernet device or Wi-Fi device, once known as "slave" devices)
       
-- Refine [AP+STA mode](#common-customizations) (dual WiFi) explanations
+- Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
   - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
