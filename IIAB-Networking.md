@@ -82,9 +82,9 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 
 ### Firewall (iptables)
 
-On the LAN side, all ports except for [databases ports](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
+On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
 
-On the WAN side, "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
+On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
     #ports_externally_visible: 0 # none
     #ports_externally_visible: 1 # ssh only
@@ -103,8 +103,8 @@ And if you really want to get rid of all iptables firewall rules, you can [run t
 
 April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly turn Internet (IIAB's gateway behavior) on-or-off for student/client devices:
 
-* /usr/bin/iiab-internet-on
-* /usr/bin/iiab-internet-off
+* `sudo iiab-internet-on`
+* `sudo iiab-internet-off`
 
 WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
 
