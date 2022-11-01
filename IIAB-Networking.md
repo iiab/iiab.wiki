@@ -153,7 +153,7 @@ OUTSIDE OF APPLIANCE MODE:
 - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 - Run `sudo iiab-network`
 
-FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained in [local_vars.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml) around Line 82).
+FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained in [local_vars.yml](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L92-L93) around Line 92).
 
 (2) In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: Not all Wi-Fi firmware supports this, and bandwidth/security may suffer!  But if your IIAB is a Raspberry Pi, you can try these 3 commands at the Linux command-line:
 
