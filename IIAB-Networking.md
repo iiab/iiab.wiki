@@ -36,7 +36,7 @@ In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Po
 
 In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  If so, just be careful to think through carefully whether (1) your IIAB will assign a DHCP IP address to your Wi-Fi device, or (2) the other way around, i.e. your Wi-Fi device will assign a DHCP IP address to your IIAB.
 
-FINALLY: Before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first. 
+FINALLY: Before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first. 
  ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
 
 ## List of Ports / Services
@@ -162,22 +162,22 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
   3. Run [sudo iiab-hotspot-on](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
 
-(3) If you want to hard-code a Fixed IP Address on the WAN-side of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+(3) If you want to hard-code a Fixed IP Address on the [WAN side](#three-network-modes) of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
-(4) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a LAN-side access point on the (for example) `wlan0` interface:
+(4) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a [LAN side](#three-network-modes) access point on the (for example) `wlan0` interface:
 
     reserved_device: wlan0
 
-This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN-side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
+This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
 
 Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_wifi: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 
-You'd typically do this to force wlan0 onto the WAN-side (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN-side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
+You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
 
 (5) These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) originating from mid-2017:
 
 * `ports_externally_visible: 3` &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
-* `iiab_gateway_enabled: False` &nbsp; &nbsp; &nbsp; (blocks LAN-side users from reaching the Internet, while permitting them access to IIAB/local content)
+* `iiab_gateway_enabled: False` &nbsp; &nbsp; &nbsp; (blocks [LAN side](#three-network-modes) users from reaching the Internet, while permitting them access to IIAB/local content)
 
 (6) Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in: [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
