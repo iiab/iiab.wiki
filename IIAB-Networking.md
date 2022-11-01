@@ -28,7 +28,7 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ### Optionally, Attach a Wi-Fi Access Point or Router
 
-Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
+Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this, please then run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
 As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and smartphones are all in use.
 
@@ -82,9 +82,9 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 
 ### Firewall (iptables)
 
-On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
+On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
 
-On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
+On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
     #ports_externally_visible: 0 # none
     #ports_externally_visible: 1 # ssh only
@@ -154,7 +154,7 @@ OUTSIDE OF APPLIANCE MODE:
 - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 - Run `sudo iiab-network`
 
-FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).
+FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).
 
 (2) In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: Not all Wi-Fi firmware supports this, and bandwidth/security may suffer!  But if your IIAB is a Raspberry Pi, you can try these 3 commands at the Linux command-line:
 
@@ -203,7 +203,7 @@ sudo ./runrole --reinstall network
   - Paint the landscape, as simply as possible
   - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), etc &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
   - Mention past/future trends on Raspberry Pi & mainline OS's
-  - Can I opt out of networking?  (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/master/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004)
+  - Can I opt out of networking?  (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004)
 
 - Define [bridge](https://en.wikipedia.org/wiki/Network_bridge) / br0 (virtual device, once known as a "master" device)
   - Explain how it helps
