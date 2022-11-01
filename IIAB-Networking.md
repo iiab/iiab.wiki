@@ -2,7 +2,7 @@
 
 # Simple Option: Learning Hotspot Inside
 
-If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a "Learning Hotspot" for your community, if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F).  (This arrangement is by far the most common, especially on Raspberry Pi's and laptops — also many Mini PC's contain Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.)
+If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a "Learning Hotspot" for your community, if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F).  (This arrangement is by far the most common, especially on Raspberry Pi's and laptops — also many Mini PC's contain Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.)  Deepen your understanding by getting to know the [iiab-hotspot-off](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off) and [iiab-hotspot-on](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) commands, among other [Common Customizations](#common-customizations) below.
 
 If however your IIAB device _does not_ contain a Wi-Fi hardware capable of AP mode, read about the [three network modes](#three-network-modes) below.
 
