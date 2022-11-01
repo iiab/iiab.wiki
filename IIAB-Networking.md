@@ -6,7 +6,7 @@ If your Internet-in-a-Box (IIAB) device _contains Wi-Fi hardware capable of [AP 
 
 If however your IIAB device _does not contain Wi-Fi hardware capable of AP mode,_ please read about the [three network modes](#three-network-modes) below.  You'll definitely want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command, as well learning about [common customizations](#common-customizations) in general.
 
-ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wifi-access-point-or-router) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/configuration/installation/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (underpaid teachers especially, strongly prefer All-in-One self-contained devices, that are battle-tested!)
+ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wifi-access-point-or-router) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (underpaid teachers especially, strongly prefer All-in-One self-contained devices, that are battle-tested!)
 
 ## Three Network Modes
 
