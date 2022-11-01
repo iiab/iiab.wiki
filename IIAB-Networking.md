@@ -1,6 +1,6 @@
 # Internet-in-a-Box (IIAB) Networking
 
-# Simple Option: Learning Hotspot Inside
+## Simple Option: Learning Hotspot Inside
 
 If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of [AP mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F) (i.e. Access Point mode, to broadcast) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community, if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F).  (This arrangement is by far the most popular — especially with Raspberry Pi's and laptops — also for example with Intel NUC Mini PC's containing Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.)  You should be all set!  A few [common customizations](#common-customizations) are however possible, in which case get to know the [iiab-hotspot-off](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off) and [iiab-hotspot-on](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) commands.
 
@@ -8,7 +8,7 @@ If however your IIAB device _does not contain Wi-Fi hardware capable of AP mode,
 
 ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wifi-access-point-or-router).
 
-# Three Network Modes
+## Three Network Modes
 
 IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
 
@@ -38,7 +38,7 @@ EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slav
 
 ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB is installed.
 
-### List of Ports / Services
+## List of Ports / Services
 
 Many of the port numbers below can be changed when installing IIAB.  If you need to do this, look over the default ports in [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml), and then override those that are necessary within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
@@ -109,7 +109,7 @@ WARNING: The change will persist (as part of iptables' firewall rule set) throug
 
 If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
 
-### DNS
+## DNS
 
 DNS (name resolution) for LAN clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
 
@@ -119,7 +119,7 @@ Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follo
 
     systemctl status dnsmasq
 
-#### CLARIFICATIONS
+### CLARIFICATIONS
 
 IN APPLIANCE MODE:
 
@@ -146,7 +146,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 (3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `raspi-config` command.
 
-### Common Customizations
+## Common Customizations
 
 (1) You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
 
