@@ -28,13 +28,13 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ### Optionally, Attach a Wi-Fi Access Point or Router
 
-Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Many Mini PC's however (e.g. Intel NUC) are only capable of 12 Wi-Fi client [student] devices.
+Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
-As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices if your community needs that.
+As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices, if a larger community library is necessary.
 
-WARNING: before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (IIAB's network role) you need to connect your routers / access points per their final "in-field" configuration, and ensure they're all turned on!
+WARNING: before running [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role (IIAB's network role) you need to connect your Wi-Fi Access Point(s) and/or Wi-Fi Router(s) per their final "in-field" configuration, and ensure they're all turned on!
 
-EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a slave to the br0 bridge, for client devices) it needs to be connected during IIAB's install.
+EXAMPLE: If you're going to use a wired Ethernet on the LAN-side (i.e. as a "slave" to the `br0` bridge, for client devices) it needs to be connected first.
 
 ADDITIONAL WARNING: if that wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634) after IIAB software is installed.
 
