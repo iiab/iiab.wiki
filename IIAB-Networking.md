@@ -28,7 +28,7 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ### Optionally, Attach a WiFi Access Point or Router
 
-Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_medium.yml#L75-L90)).  Many Mini PC's however (e.g. Intel NUC) are only capable of 12 Wi-Fi client [student] devices.
+Many Raspberry Pi's support up to 32 Wi-Fi client [student] devices ([subject to configuration](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L90)).  Many Mini PC's however (e.g. Intel NUC) are only capable of 12 Wi-Fi client [student] devices.
 
 As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices if your community needs that.
 
