@@ -112,7 +112,7 @@ If you want this changed more permanently (so Ansible doesn't wipe out your sett
 
 ## DNS
 
-DNS (name resolution) for LAN clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
+DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
 
 However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/3e33569605be43d59aea4268277ce30acff1c453/roles/network/tasks/enable_services.yml#L51-L69) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
 
@@ -132,13 +132,13 @@ IN APPLIANCE MODE:
 
 OUTSIDE OF APPLIANCE MODE:
 
-(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the LAN clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
+(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
 (2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN clients use dnsmasq.
 
 <strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
 
-<strike>3) While LAN clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
+<strike>3) While LAN side clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
 
 <strike>`systemctl status dhcpcd              # Raspbian`</strike><br>
 <strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
