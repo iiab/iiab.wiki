@@ -100,12 +100,12 @@ To see your current firewall rules, look at file `/etc/iptables/rules.v4` and us
 
 And if you really want to get rid of all iptables firewall rules, you can [run these 3 commands](https://github.com/iiab/iiab/blob/4d41c1233804ef058198d242627ee94e8ec927b3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
 
-April 2021 FYI: With iptables v1.8.5+ (nf-tables) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly turn Internet on-or-off (IIAB's gateway behavior) for student/client devices:
+April 2021 FYI: With iptables v1.8.5+ ([nftables](https://en.wikipedia.org/wiki/Nftables)) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly enable or disable Internet for student/client devices: (IIAB's gateway behavior)
 
-* `sudo iiab-internet-on`
-* `sudo iiab-internet-off`
+* [`sudo iiab-internet-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-on)
+* [`sudo iiab-internet-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-off)
 
-WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) Ansible is run, which will default to using whatever `iiab-gateway-enabled` is currently set to.
+WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) an Ansible command like `sudo iiab-network` is run, which will use the `iiab-gateway-enabled` variable's value.
 
 If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
 
