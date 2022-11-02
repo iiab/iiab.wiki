@@ -204,7 +204,7 @@ sudo ./runrole --reinstall network
 - Simplify high-level explanations
   - Scope & audience
   - Paint the landscape, as simply as possible
-  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), etc &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
+  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
   - Mention past/future trends on Raspberry Pi & mainline OS's
   - Can I opt out of networking?  (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004)
 
