@@ -125,7 +125,7 @@ IN APPLIANCE MODE:
 
 (1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
 
-(1b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
+(1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
 
 <!--
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
