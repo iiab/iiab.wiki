@@ -179,7 +179,7 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
 This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
 
-Context: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_wifi: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
+CONTEXT: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_wifi: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 
 You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
 
