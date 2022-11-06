@@ -30,6 +30,14 @@ IIAB's WAN side IP address is normally assigned by whatever DHCP device manages 
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) containing one or more network interfaces, and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the [WAN side](#three-network-modes) &mdash; but only on the [LAN side](#three-network-modes) &mdash; and is used by all of the bridge's interfaces, whether wireless or wired. We use a bridge  (br0) to provide a constant virtual interface to attach dnsmasq's dhcp server that requires a static ip address to function correctly without knowing the all of the possible hardware interface names that once were known as "slaves" (eg wlan0, bnet0 eth1, enx0c37961e7ce1) that could become part of the LAN segment of the network layout to allow other machines which connect to the LAN to function as dhcp clients for ip/routing/dns purposes.
 
+## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
+  - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
+
+  - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations
+- Explanatory notes from other tickets
+  - Link to and/or incorporate key insights
+  - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
+
 ### Optionally, Attach a Wi-Fi Access Point or Router (e.g. an Ethernet device or Wi-Fi device, once known as "slave" devices) to the bridge? 
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
@@ -210,14 +218,11 @@ sudo ./runrole --reinstall network
 - Simplify high-level explanations
   - Scope & audience
   - Paint the landscape, as simply as possible
+## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
+  - For the ["Common Customizations"](#common-customizations) section especially?
   - Mention past/future trends on Raspberry Pi & mainline OS's
   - Can I opt out of networking?  (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004)
-  - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations
-- Explanatory notes from other tickets
-  - Link to and/or incorporate key insights
-  - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
-  - For the ["Common Customizations"](#common-customizations) section especially?
 - Contextualize or mention associated mini-docs like:
   - https://github.com/iiab/iiab/tree/master/roles/network#readme
   - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids?)
