@@ -32,7 +32,6 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
-
   - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
@@ -214,7 +213,6 @@ sudo ./runrole --reinstall network
 **_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
-
 - Simplify high-level explanations
   - Scope & audience
   - Paint the landscape, as simply as possible
