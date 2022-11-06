@@ -26,7 +26,7 @@ Finally, you need to make some adjustments to be able to use _LAN Controller_ mo
 
 ### Know Your Topology (and IP Addresses)
 
-IIAB's WAN side IP address is normally assigned by whatever DHCP device manages your network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)).
+IIAB's WAN side IP address is normally assigned by whatever DHCP device manages your building's network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)).
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) containing one or more network interfaces, and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the [WAN side](#three-network-modes) &mdash; but only on the [LAN side](#three-network-modes) &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
