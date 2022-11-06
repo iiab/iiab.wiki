@@ -10,7 +10,7 @@ Optionally a few [common customizations](#common-customizations) are possible, i
 
 <u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well learning about [common customizations](#common-customizations) in general.
 
-ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Wi-Fi router](#optionally-attach-a-wi-fi-access-point-or-router) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
+ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
 
 ## Three Network Modes
 
@@ -39,11 +39,11 @@ CONTEXT: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/4586
   - Link to and/or incorporate key insights
   - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
 
-### Optionally, Attach a Wi-Fi Access Point or Router (e.g. an Ethernet device or Wi-Fi device, once known as "slave" devices) to the bridge? 
+### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
-As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.
+As such, attaching an external Wi-Fi Access Point or Router (e.g. using an Ethernet cable) is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.  The Access Point or Router (once known as "slave" devices) will live under the [LAN side](#three-network-modes) bridge (br0) of your IIAB.
 
 In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Point or Wi-Fi Router, instead allowing IIAB's own DHCP service ([dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html)) to assign [10.x.x.x IP addresses](https://en.wikipedia.org/wiki/Private_network#Private_IPv4_addresses) to each Wi-Fi client [student] device.  Do this within your Wi-Fi device's own control panel (read the manufacturer's instructions if necessary!)
 
