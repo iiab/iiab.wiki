@@ -28,9 +28,9 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 ### Optionally, Attach a Wi-Fi Access Point or Router
 
-Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this, please then run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
+Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
-As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and smartphones are all in use.
+As such, attaching an external Wi-Fi Access Point or Router is one way to expand the number of Wi-Fi client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.
 
 In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Point or Wi-Fi Router, instead allowing IIAB's own DHCP service ([dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html)) to assign [10.x.x.x IP addresses](https://en.wikipedia.org/wiki/Private_network#Private_IPv4_addresses) to each Wi-Fi client [student] device.  Do this within your Wi-Fi device's own control panel (read the manufacturer's instructions if necessary!)
 
