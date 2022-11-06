@@ -34,7 +34,7 @@ CONTEXT: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/4586
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
-  - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations [What else does Common Customizations (3) need?]
+  - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations [What else does [Common Customizations (3)](#common-customizations) need?]
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
   - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
