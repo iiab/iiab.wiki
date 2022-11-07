@@ -73,6 +73,21 @@ OUTSIDE OF APPLIANCE MODE:
 
 (3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
+## How is bridge (br0) created?
+
+3 options:
+
+1) Raspberry Pi OS
+   - dhcpcd launches br0
+2) systemd-networkd
+   - systemd launches br0
+3) NetworkManager does it
+
+### Netplan.io
+
+- Comment / Uncomment bridge stuff... if you want gateway?
+- Supports either systemd-networkd NetworkManager
+
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
   - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations [What else does [Common Customizations (3)](#common-customizations) need?]
