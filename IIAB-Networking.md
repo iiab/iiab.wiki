@@ -89,12 +89,12 @@ IIAB's [LAN side](#three-network-modes) bridge (br0) is created and configured i
 
 ### Netplan
 
+If you're new to networking with Ubuntu, please read [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) explanations.
+
 [Netplan](https://netplan.io) is a new / cloud-focused approach (mainlined by Ubuntu 18.04 in 2018) allowing systemd networking essentials to be templated (put in place) during boot:
 
-- Comment / Uncomment bridge stuff &mdash; e.g. if you want a gateway?
-- Supports either systemd-networkd or NetworkManager !
-
-If you're new to networking on Ubuntu, see their document summarizing [key concepts](https://ubuntu.com/server/docs/network-configuration).
+- You can comment or uncomment bridge stuff in a [YAML](https://en.wikipedia.org/wiki/YAML) file &mdash; e.g. if you want a gateway?
+- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) !
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
 - Explanatory notes from other tickets
