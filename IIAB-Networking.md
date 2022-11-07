@@ -17,7 +17,7 @@ ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Ether
 IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
 
 * **Appliance** - your IIAB server acts as any other computer on an already existing network, but exposes its IIAB content and apps/services to this network.  Your IIAB can have a single network interface (we refer to this as the **WAN**, whether or not it can reach the Internet).
-* **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Your IIAB must have two or more network interfaces (**WAN** side and **LAN** side).
+* **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Your IIAB must have two or more network interfaces (**WAN side** and **LAN side**).
 * **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**).
 
 IIAB's installer (or the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command) first seeks out the WAN interface, defaulting to _Appliance_ mode.  It then tries to find other network interfaces for use with the LAN, and if found defaults to _Gateway_ mode.
