@@ -77,7 +77,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 ## How is the Bridge (br0) Created?
 
-IIAB [LAN side](#three-network-modes) bridge (br0) is created and configured in one of 2 (or 3) ways:
+IIAB's [LAN side](#three-network-modes) bridge (br0) is created and configured in one of 2 (or 3) ways:
 
 1) With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates br0.
 2) On OS's with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html), [systemd](https://en.wikipedia.org/wiki/Systemd) creates br0.
@@ -93,8 +93,6 @@ IIAB [LAN side](#three-network-modes) bridge (br0) is created and configured in 
 If you're new to networking on Ubuntu, see their document summarizing [key concepts](https://ubuntu.com/server/docs/network-configuration).
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
-  - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
-  - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations [What else does [Common Customizations (3)](#common-customizations) need?]
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
   - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
