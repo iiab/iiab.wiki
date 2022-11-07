@@ -32,6 +32,47 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 CONTEXT: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface, to attach dnsmasq's DHCP server that requires a static IP address to function correctly, without knowing all possible hardware interface names.  These interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1 &mdash; as part of the [LAN side](#three-network-modes) of IIAB) to allow devices which connect to the LAN, to function as DHCP "student" clients for IP/routing/DNS purposes.
 
+## DNS
+
+DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
+
+However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
+
+Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
+
+    systemctl status dnsmasq
+
+### CLARIFICATIONS
+
+IN APPLIANCE MODE:
+
+(1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
+
+(1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
+
+<!--
+<strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
+-->
+
+OUTSIDE OF APPLIANCE MODE:
+
+(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
+
+(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
+
+<!--
+<strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
+
+<strike>3) While LAN side clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
+
+<strike>`systemctl status dhcpcd              # Raspbian`</strike><br>
+<strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
+<strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
+<strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
+-->
+
+(3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
+
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
   - Refine [AP+STA mode](#common-customizations) (dual Wi-Fi) explanations [What else does [Common Customizations (3)](#common-customizations) need?]
@@ -121,47 +162,6 @@ April 2021 FYI: With iptables v1.8.5+ ([nftables](https://en.wikipedia.org/wiki/
 WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) an Ansible command like `sudo iiab-network` is run, using the `iiab-gateway-enabled` variable's value.
 
 RECAP: If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
-
-## DNS
-
-DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
-
-However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
-
-Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
-
-    systemctl status dnsmasq
-
-### CLARIFICATIONS
-
-IN APPLIANCE MODE:
-
-(1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
-
-(1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
-
-<!--
-<strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
--->
-
-OUTSIDE OF APPLIANCE MODE:
-
-(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
-
-(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
-
-<!--
-<strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
-
-<strike>3) While LAN side clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
-
-<strike>`systemctl status dhcpcd              # Raspbian`</strike><br>
-<strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
-<strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
-<strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
--->
-
-(3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
 ## Common Customizations
 
