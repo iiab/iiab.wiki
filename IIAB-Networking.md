@@ -32,6 +32,8 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 CONTEXT: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface, to attach dnsmasq's DHCP server that requires a static IP address to function correctly, without knowing all possible hardware interface names.  These interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1 &mdash; as part of the [LAN side](#three-network-modes) of IIAB) to allow devices which connect to the LAN, to function as DHCP "student" clients for IP/routing/DNS purposes.
 
+See [How is the Bridge (br0) Created?](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.
+
 ## DNS
 
 DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
@@ -73,7 +75,7 @@ OUTSIDE OF APPLIANCE MODE:
 
 (3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
-## How is the bridge (br0) created?
+## How is the Bridge (br0) Created?
 
 IIAB [LAN side](#three-network-modes) bridge (br0) is created and configured in one of 2 (or 3) ways:
 
