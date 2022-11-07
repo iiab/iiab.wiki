@@ -85,7 +85,7 @@ IIAB's [LAN side](#three-network-modes) bridge (br0) is created and configured i
 
 ### Netplan
 
-[Netplan](https://netplan.io) is a new / cloud-focused approach (mainlined in 2018, with Ubuntu 18.04) allowing systemd networking essentials to be templated (put in place) during boot:
+[Netplan](https://netplan.io) is a new / cloud-focused approach (mainlined by Ubuntu 18.04 in 2018) allowing systemd networking essentials to be templated (put in place) during boot:
 
 - Comment / Uncomment bridge stuff &mdash; e.g. if you want a gateway?
 - Supports either systemd-networkd or NetworkManager !
