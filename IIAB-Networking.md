@@ -75,18 +75,22 @@ OUTSIDE OF APPLIANCE MODE:
 
 ## How is bridge (br0) created?
 
-3 options:
+In one of 3 ways:
 
 1) Raspberry Pi OS
    - dhcpcd launches br0
 2) systemd-networkd
-   - systemd launches br0
-3) NetworkManager does it
+   - [systemd](https://en.wikipedia.org/wiki/Systemd) launches br0
+3) [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) does it
 
-### Netplan.io
+### Netplan
 
-- Comment / Uncomment bridge stuff... if you want gateway?
-- Supports either systemd-networkd NetworkManager
+[Netplan](https://netplan.io) is a new / cloud-focused approach (mainlined in 2018, with Ubuntu 18.04) allowing systemd networking essentials to be templated (put in place) during boot:
+
+- Comment / Uncomment bridge stuff &mdash; e.g. if you want a gateway?
+- Supports either systemd-networkd or NetworkManager !
+
+If you're new to networking on Ubuntu, see their document summarizing [key concepts](https://ubuntu.com/server/docs/network-configuration).
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
   - Outline how we use [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) with configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration)?
