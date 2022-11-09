@@ -20,9 +20,13 @@ IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/I
 * **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Your IIAB must have two or more network interfaces (**WAN side** and **LAN side**).
 * **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**).
 
-IIAB's installer (or the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command) first seeks out the WAN interface, defaulting to _Appliance_ mode.  It then tries to find other network interfaces for use with the LAN, and if found defaults to _Gateway_ mode.
+GURU TIP:
 
-Finally, you need to make some adjustments to be able to use _LAN Controller_ mode, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN a.k.a. bridge (August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
+1. IIAB's installer (or the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command) first seeks out the WAN interface, as required for _Appliance_ mode.
+
+2. Then, if it finds other network interfaces (for the LAN), it sets your IIAB to _Gateway_ mode.
+
+3. Finally, to use _LAN Controller_ mode, you need to make some adjustments, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN a.k.a. bridge / br0 (e.g. August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).
 
 ### Know Your Topology (and IP Addresses)
 
