@@ -20,7 +20,7 @@ IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/I
 * **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), content filtering using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2)) and traffic shaping.  Your IIAB must have two or more network interfaces (**WAN side** and **LAN side**).
 * **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**).
 
-GURU TIP:
+GURU TIPS:
 
 1. IIAB's installer (or the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command) first seeks out the WAN interface, as required for _Appliance_ mode.
 
