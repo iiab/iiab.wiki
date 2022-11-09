@@ -105,7 +105,7 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 
 🍒 GURU TIP 🍒
 
-You can learn a lot by reading [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) explanations, and looking over their [Netplan examples](https://netplan.io/examples).
+You can learn a lot by reading [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, and looking over their [Netplan examples](https://netplan.io/examples).
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
 - Explanatory notes from other tickets
