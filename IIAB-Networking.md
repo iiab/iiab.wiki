@@ -52,7 +52,7 @@ Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follo
 
 IN APPLIANCE MODE:
 
-(1a) dnsmasq provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
+(1a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
 
 (1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
 
@@ -62,9 +62,9 @@ IN APPLIANCE MODE:
 
 OUTSIDE OF APPLIANCE MODE:
 
-(2a) dnsmasq provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
+(2a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
-(2b) Ubuntu 18.04+ systemd-resolved runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
+(2b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
 
 <!--
 <strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
@@ -77,7 +77,7 @@ OUTSIDE OF APPLIANCE MODE:
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
 -->
 
-(3) On Raspberry Pi OS, note that (a) systemd service `wpa_supplicant` is started by the `dhcpcd` service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
+(3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) is started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
 ## How is the Bridge (br0) Created?
 
