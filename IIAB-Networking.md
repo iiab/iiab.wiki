@@ -10,7 +10,7 @@ Optionally a few [common customizations](#common-customizations) are possible, i
 
 <u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well learning about [common customizations](#common-customizations) in general.
 
-ADVANCED: You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
+GURU TIP: You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
 
 ## Three Network Modes
 
@@ -30,7 +30,7 @@ IIAB's WAN side IP address is normally assigned by whatever DHCP device manages 
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) (br0) containing one or more network interfaces, and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the [WAN side](#three-network-modes) &mdash; but only on the [LAN side](#three-network-modes) &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
-CONTEXT: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface, to attach dnsmasq's DHCP server that requires a static IP address to function correctly, without knowing all possible hardware interface names.  These interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1 &mdash; as part of the [LAN side](#three-network-modes) of IIAB) to allow devices which connect to the LAN, to function as DHCP "student" clients for IP/routing/DNS purposes.
+GURU TIP: IIAB uses a bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface, for dnsmasq's DHCP server that requires a static IP address, without knowing network hardware interface names.  These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes.
 
 See [How is the Bridge (br0) Created?](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.
 
