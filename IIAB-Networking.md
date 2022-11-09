@@ -91,16 +91,17 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates `br0`.
 2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.
 3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd.
-   * **EXPLAIN MORE?**
-   * **DEFER TO 2. JUST ABOVE?**
-   * **IS NETPLAN SOMETIMES INVOLVED?**
-   * **WHERE SHOULD NETWORKMANAGER BE EXPLAINED?**
+   - **EXPLAIN MORE?**
+   - **DEFER TO 2. JUST ABOVE?**
+   - **IS NETPLAN SOMETIMES INVOLVED?**
+   - **WHERE SHOULD NETWORKMANAGER BE EXPLAINED?**
 
 ### Netplan
 
 [Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during boot:
 
 - You can comment or uncomment bridge stuff in a [YAML](https://en.wikipedia.org/wiki/YAML) file &mdash; e.g. if you want a gateway?
+   - **EXPLAIN?**
 - Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) !
 
 🍒 GURU TIP 🍒
