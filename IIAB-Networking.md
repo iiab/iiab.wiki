@@ -27,6 +27,7 @@ GURU TIP:
 2. Then, if it finds other network interfaces (for the LAN), it sets your IIAB to _Gateway_ mode.  NOTE: If "student" client machines (on the LAN side) should have "passthrough" access to Internet (on the WAN side), you also need to set `iiab_gateway_enabled: True` a priori, within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
 3. Finally, to use _LAN Controller_ mode, you need to make some adjustments, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN side "bridge" a.k.a. `br0` (e.g. August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).  See also [common customizations (5) and (7)](#common-customizations).
+   - **DOES SIDE DOC https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters NEED OVERHAUL?**
 
 ### Know Your Topology (and IP Addresses)
 
