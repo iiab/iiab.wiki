@@ -53,7 +53,7 @@ Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follo
 
     systemctl status dnsmasq
 
-### CLARIFICATIONS
+🍒 GURU TIPS 🍒
 
 IN APPLIANCE MODE:
 
@@ -86,11 +86,11 @@ OUTSIDE OF APPLIANCE MODE:
 
 ## How is the Bridge (br0) Created?
 
-IIAB's [LAN side](#three-network-modes) bridge (br0) is created and configured in one of 2 (or 3) ways:
+IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 2 (or 3) ways:
 
-1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates br0.
-2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates br0.
-3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), br0 is in fact created by systemd.
+1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates `br0`.
+2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.
+3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd.
    * **EXPLAIN MORE?**
    * **DEFER TO 2. JUST ABOVE?**
    * **IS NETPLAN SOMETIMES INVOLVED?**
