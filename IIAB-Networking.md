@@ -4,15 +4,17 @@
 
 <u>If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of AP mode</u> ([Access Point mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), e.g. to broadcast to many students) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community (i.e. if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F)). You should be all set and in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
 
-<!--CONTEXT: The above layout is by far the most popular — especially with Raspberry Pi's and refurbished laptops — also for example with Intel NUC Mini PC's containing Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.-->
+<!--CONTEXT: The above layout is by far the most popular — especially with Raspberry Pi's and refurbished laptops — also for example with Intel NUC Mini PC's containing Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.
 
-<!--Optionally a few [common customizations](#common-customizations) are possible, in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.-->
+<!--Optionally a few [common customizations](#common-customizations) are possible, in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
+-->
 
 <u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well learning about [common customizations](#common-customizations) in general.
 
 <!-- 🍒 GURU TIP 🍒
 
-You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)-->
+You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
+-->
 
 ## Three Network Modes
 
@@ -29,7 +31,8 @@ IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/I
 2. Then, if it finds other network interfaces (for the LAN), it sets your IIAB to _Gateway_ mode.  NOTE: If "student" client machines (on the LAN side) should have "passthrough" access to Internet (on the WAN side), you also need to set `iiab_gateway_enabled: True` a priori, within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
 3. Finally, to use _LAN Controller_ mode, you need to make some adjustments, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN side "bridge" a.k.a. `br0` (e.g. August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).  See also [common customizations (5) and (7)](#common-customizations).
-   - **DOES SIDE DOC https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters NEED OVERHAUL?** -->
+   - **DOES SIDE DOC https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters NEED OVERHAUL?** 
+-->
 
 ### Know Your Topology (and IP Addresses)
 
@@ -37,17 +40,20 @@ IIAB's WAN side IP address is normally assigned by whatever DHCP device manages 
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) (br0) containing one or more network interfaces, and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the [WAN side](#three-network-modes) &mdash; but only on the [LAN side](#three-network-modes) &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
-🍒 GURU TIP 🍒
+
+<!-- 🍒 GURU TIP 🍒 -->
+
 
 IIAB uses a bridge <!--([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface))--> to provide a constant virtual interface, for dnsmasq's DHCP server that requires a static IP address, without knowing network hardware interface names.  These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes.
 
-<!--See [How is the Bridge (br0) Created?](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.
+<!--See [How is the Bridge (br0) Created?](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more. -->
 
-## DNS
+<!--## DNS
 
-DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
+DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+-->
 
-However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
+<!--However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot.  And IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe.
 
 Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
 
@@ -60,7 +66,7 @@ IN APPLIANCE MODE:
 (1a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
 
 (1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
-
+-->
 <!--
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
 
@@ -80,7 +86,7 @@ OUTSIDE OF APPLIANCE MODE:
 <strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
 <strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
--->
+
 
 (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) is started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 -->
