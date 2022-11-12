@@ -53,7 +53,6 @@ See [How is the Bridge (br0) Created](https://github.com/iiab/iiab/wiki/IIAB-Net
 DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
 
 However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot and IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe. Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
-
     systemctl status dnsmasq
 
 🍒 GURU TIPS 🍒
@@ -66,10 +65,10 @@ IN APPLIANCE MODE:
 
 <!--
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
-
+-->
 
 OUTSIDE OF APPLIANCE MODE:
--->
+
 (2a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
 (2b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
@@ -90,31 +89,27 @@ OUTSIDE OF APPLIANCE MODE:
 
 IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 2 (or 3) ways:
 
-1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates `br0`.
-2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.
-3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd.
-   - **EXPLAIN MORE?**
-   - **DEFER TO 2. JUST ABOVE?**
-   - **IS NETPLAN SOMETIMES INVOLVED?**
-   - **WHERE SHOULD NETWORKMANAGER BE EXPLAINED?**
+1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates `br0`. See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`. See: [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd. See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 
 ### Netplan
 
-[Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during boot:
+[Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during installation:
 
-- You can comment or uncomment bridge stuff in a [YAML](https://en.wikipedia.org/wiki/YAML) file &mdash; e.g. if you want a gateway?
-   - **EXPLAIN?**
-- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) !
+- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) !
 
 🍒 GURU TIP 🍒
 
 You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, looking over their [Netplan examples](https://netplan.io/examples), and reading the [Netplan FAQ](https://netplan.io/faq).
 
-## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
+<!--## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
 - Explanatory notes from other tickets
   - Link to and/or incorporate key insights
   - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
 
+TODO Move Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side) to be part of Common Customizations
+-->
 ### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
