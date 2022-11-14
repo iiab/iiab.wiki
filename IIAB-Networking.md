@@ -1,5 +1,16 @@
 # Internet-in-a-Box (IIAB) Networking
 
+* [Simple Option: Learning Hotspot Inside](#simple-option--learning-hotspot-inside)
+* [Three Network Modes](#three-network-modes)
+  + [Know Your Topology (and IP Addresses)](#know-your-topology--and-ip-addresses-)
+* [DNS](#dns)
+* [How is the Bridge (br0) Created?](#how-is-the-bridge--br0--created-)
+  + [Netplan](#netplan)
+* [Common Customizations](#common-customizations)
+* [List of Ports / Services](#list-of-ports---services)
+  + [Firewall (iptables)](#firewall--iptables-)
+  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally--attach-a-wi-fi-access-point-or-ethernet-router--lan-side-)
+
 ## Simple Option: Learning Hotspot Inside
 
 <u>If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of AP mode</u> ([Access Point mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), e.g. to broadcast to many students) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community (i.e. if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F)). You should be all set and in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
