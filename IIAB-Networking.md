@@ -9,7 +9,7 @@
 * [Common Customizations](#common-customizations)
 * [List of Ports / Services](#list-of-ports--services)
   + [Firewall (iptables)](#firewall-iptables)
-  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
+* [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
 
 ## Simple Option: Learning Hotspot Inside
 
@@ -240,7 +240,7 @@ RECAP: If you want this changed more permanently (so Ansible doesn't wipe out yo
 
 **_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
 
-### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
+## Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
