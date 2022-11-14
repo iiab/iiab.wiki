@@ -1,15 +1,15 @@
 # Internet-in-a-Box (IIAB) Networking
 
-* [Simple Option: Learning Hotspot Inside](#simple-option--learning-hotspot-inside)
+* [Simple Option: Learning Hotspot Inside](#simple-option-learning-hotspot-inside)
 * [Three Network Modes](#three-network-modes)
-  + [Know Your Topology (and IP Addresses)](#know-your-topology--and-ip-addresses-)
+  + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
 * [DNS](#dns)
-* [How is the Bridge (br0) Created?](#how-is-the-bridge--br0--created-)
+* [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
   + [Netplan](#netplan)
 * [Common Customizations](#common-customizations)
-* [List of Ports / Services](#list-of-ports---services)
-  + [Firewall (iptables)](#firewall--iptables-)
-  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally--attach-a-wi-fi-access-point-or-ethernet-router--lan-side-)
+* [List of Ports / Services](#list-of-ports--services)
+  + [Firewall (iptables)](#firewall-iptables)
+  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
 
 ## Simple Option: Learning Hotspot Inside
 
