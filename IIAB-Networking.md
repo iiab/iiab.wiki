@@ -18,7 +18,7 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
   + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
   + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
 * [Common Customizations](#common-customizations)
-  + [Can I opt out of networking?](#Can-I-opt-out-of-networking?) 
+  + [Can I opt out of networking?](#Can-I-opt-out-of-networking-?) 
   + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
   + [Netplan](#netplan)
 * [DNS](#dns)
@@ -109,6 +109,7 @@ cd /opt/iiab/iiab
 sudo ./runrole --reinstall network
 ```
 -->
+
 ## Can I opt out of networking?
 
 (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). Now one can **add** to local_vars.yml 'enable_network: False' to skip the network configuration step but install all the prerequisites needed to run iiab-network. One can also skip installing the prerequisites by adding 'install_network: False' to local_vars.yml **_before you begin installing iiab or stop the install to edit local_vars.yml when asked if you want to edit local_vars.yml_**. In either case there is just enough of the network role remaining to record what is detected but no configuration takes place. 
