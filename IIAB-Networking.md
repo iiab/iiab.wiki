@@ -18,7 +18,7 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
   + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
   + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
 * [Common Customizations](#common-customizations)
-  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Switch (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
+  + [Optionally, Attach a Wi-Fi Access Point or Ethernet RouterRouter (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
   + [Netplan](#netplan)
 * [DNS](#dns)
 * [List of Ports / Services](#list-of-ports--services)
@@ -107,7 +107,7 @@ Or if necessary:
 cd /opt/iiab/iiab
 sudo ./runrole --reinstall network
 ```
-## Optionally, Attach an Wi-Fi Access Point or Ethernet Switch (LAN Side)
+## Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
