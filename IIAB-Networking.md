@@ -52,9 +52,9 @@ IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [brid
 
 IIAB uses a bridge br0 ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes. -->
 
-See [How is the Bridge (br0) Created](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.
+<!--See [How is the Bridge (br0) Created](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.-->
 
-<!--### How is the Bridge (br0) Created?-->
+### How is the Bridge (br0) Created?
 
 IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 2 (or 3) ways:
 
