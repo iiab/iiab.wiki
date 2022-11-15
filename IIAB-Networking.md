@@ -18,12 +18,11 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
   + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
   + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
 * [Common Customizations](#common-customizations)
-  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
+  + [Optionally, Attach a Wi-Fi Access Point or Ethernet Switch (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
   + [Netplan](#netplan)
 * [DNS](#dns)
 * [List of Ports / Services](#list-of-ports--services)
   + [Firewall (iptables)](#firewall-iptables)
-
 
 ## Three Network Modes
 
@@ -49,14 +48,13 @@ IIAB's WAN side IP address is normally assigned by whatever DHCP device manages 
 
 IIAB's LAN (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge](https://en.wikipedia.org/wiki/Network_bridge) (br0) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address, without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes and always has the IP address `10.10.10.10`.  Remember, as some are confused by this, that 10.10.10.10 (AKA `box.lan`, or simply `box`) is not visible on the [WAN side](#three-network-modes) &mdash; but only on the [LAN side](#three-network-modes) &mdash; and is used by all of the bridge's interfaces, whether wireless or wired.
 
-
 <!-- 🍒 GURU TIP 🍒 
 
 IIAB uses a bridge br0 ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes. -->
 
 See [How is the Bridge (br0) Created](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.
 
-### How is the Bridge (br0) Created?
+<!--### How is the Bridge (br0) Created?-->
 
 IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 2 (or 3) ways:
 
@@ -64,18 +62,11 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`. See: [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd. See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 
-<!--## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
-- Explanatory notes from other tickets
-  - Link to and/or incorporate key insights
-  - e.g. important links from [#3264](https://github.com/iiab/iiab/issues/3264) ETC
--->
 ## Common Customizations
 
 (1) You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
-
 - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 - Run `sudo iiab-network`
-
 FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).
 
 (2) IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`
@@ -89,35 +80,34 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 (4) If you want to hard-code a Fixed IP Address on the [WAN side](#three-network-modes) of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 (5) If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a [LAN side](#three-network-modes) access point on the (for example) `wlan0` interface:
-
     reserved_device: wlan0
-
 This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
 
 CONTEXT: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_wifi: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
-
-You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `brctl show` (or try `bridge -d link`).  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
+You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `bridge -d link`.  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
 
 (6) These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) originating from mid-2017:
-
-* `ports_externally_visible: 3` &nbsp; &nbsp; &nbsp; (read [above](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
+* `ports_externally_visible: 3` &nbsp; &nbsp; &nbsp; (read [below](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
 * `iiab_gateway_enabled: False` &nbsp; &nbsp; &nbsp; (blocks [LAN side](#three-network-modes) users from reaching the Internet, while permitting them access to IIAB/local content)
 
+April 2021 FYI: With iptables v1.8.5+ ([nftables](https://en.wikipedia.org/wiki/Nftables)) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly enable or disable Internet for student/client devices: (IIAB's gateway behavior)
+* [`sudo iiab-internet-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-on)
+* [`sudo iiab-internet-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-off)
+
+WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) an Ansible command like `sudo iiab-network` is run, using the `iiab-gateway-enabled` variable's value.
+RECAP: If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
+
 (7) Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in: [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-
 <!-- If `./iiab-install` has already completed, --> To (re)configure networking after IIAB is installed, run:
-
 ```
 sudo iiab-network
 ```
-
 Or if necessary:
-
 ```
 cd /opt/iiab/iiab
 sudo ./runrole --reinstall network
 ```
-## Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
+## Optionally, Attach an Wi-Fi Access Point or Ethernet Switch (LAN Side)
 
 Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
@@ -237,17 +227,7 @@ To see your current firewall rules, look at file `/etc/iptables/rules.v4` and us
 
 And if you really want to get rid of all iptables firewall rules, you can [run these 3 commands](https://github.com/iiab/iiab/blob/4d41c1233804ef058198d242627ee94e8ec927b3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
 
-April 2021 FYI: With iptables v1.8.5+ ([nftables](https://en.wikipedia.org/wiki/Nftables)) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly enable or disable Internet for student/client devices: (IIAB's gateway behavior)
-
-* [`sudo iiab-internet-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-on)
-* [`sudo iiab-internet-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-off)
-
-WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) an Ansible command like `sudo iiab-network` is run, using the `iiab-gateway-enabled` variable's value.
-
-RECAP: If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
-
 **_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
-
 
 
 ## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
