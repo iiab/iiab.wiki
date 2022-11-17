@@ -112,7 +112,17 @@ sudo ./runrole --reinstall network
 
 ### Can I opt out of networking?
 
-(What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). Now one can **add** to local_vars.yml 'enable_network: False' to skip the network configuration step but install all the prerequisites needed to run iiab-network. One can also skip installing the prerequisites by adding 'install_network: False' to local_vars.yml **_before you begin installing iiab or stop the install to edit local_vars.yml when asked if you want to edit local_vars.yml_**. In either case there is just enough of the network role remaining to record what is detected but no configuration takes place. 
+Sometimes when installing IIAB on a VM (Virtual Machine) or VPS (Virtual Private Server), you might prefer to avoid running [IIAB's network role](https://github.com/iiab/iiab/tree/master/roles/network#readme).
+
+<!-- Attempts to install outside the usual basic network layout, where one would have to resort to [commenting out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). -->
+
+One way to do this is to add `network_enabled: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to skip the network configuration step, while still installing all the prerequisites needed to later run [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme).
+
+One can also skip installing these prerequisites entirely, by adding `network_install: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+
+(Either way, remember that it's _ALWAYS_ a good idea to customize /etc/iiab/local_vars.yml _PRIOR_ to installing IIAB!)  <!-- **_before you begin installing IIAB or stop the install to edit local_vars.yml when asked if you want to edit local_vars.yml_**. -->
+
+<!-- In either case, there is just enough of the network role remaining to record what is detected, but no network configuration takes place. -->
 
 ### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
