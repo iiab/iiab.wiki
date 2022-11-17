@@ -127,6 +127,7 @@ In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  I
 FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s), Wi-Fi Router(s) and/or Switches to your IIAB, per the final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" interface within bridge `br0`, for wired and/or wireless client [student] devices) connect all cables and turn everything on, before running `sudo iiab-network`.  ADDITIONAL WARNING: if your wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634).  <!-- after IIAB software is installed. --> 
 🍒 GURU TIP 🍒
 If you are expanding the LAN via an Ethernet cable with Netplan in the mix see https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330
+
 ### Netplan
 
 [Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during installation:
