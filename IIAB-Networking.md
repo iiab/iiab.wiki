@@ -144,8 +144,8 @@ If you are expanding the LAN via an Ethernet cable with Netplan in the mix, see:
 
 [Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during installation:
 
-- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) !
-You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, looking over their [Netplan examples](https://netplan.io/examples), and reading the [Netplan FAQ](https://netplan.io/faq).
+- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager).
+- You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, looking over their [Netplan examples](https://netplan.io/examples), and reading the [Netplan FAQ](https://netplan.io/faq).
 
 ## DNS
 
