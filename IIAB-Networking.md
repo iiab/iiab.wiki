@@ -110,11 +110,11 @@ sudo ./runrole --reinstall network
 ```
 -->
 
-## Can I opt out of networking?
+### Can I opt out of networking?
 
 (What does this mean? Answer:) Attempts to install outside the usual basic network layout, where one would have to resort to [comment out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). Now one can **add** to local_vars.yml 'enable_network: False' to skip the network configuration step but install all the prerequisites needed to run iiab-network. One can also skip installing the prerequisites by adding 'install_network: False' to local_vars.yml **_before you begin installing iiab or stop the install to edit local_vars.yml when asked if you want to edit local_vars.yml_**. In either case there is just enough of the network role remaining to record what is detected but no configuration takes place. 
 
-## Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
+### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 <!--Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).  Mini PC's however (e.g. Intel NUC) can often handle no more than 12 Wi-Fi client [student] devices.
 
