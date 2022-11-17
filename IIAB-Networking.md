@@ -116,7 +116,7 @@ Sometimes when installing IIAB on a VM (Virtual Machine) or VPS (Virtual Private
 
 <!-- Attempts to install outside the usual basic network layout, where one would have to resort to [commenting out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). -->
 
-One way to do this is to add `network_enabled: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to skip the network configuration step, while still installing all the prerequisites needed to later run [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme).
+One way to do this is to add `network_enabled: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to skip the network configuration step, while still installing all the prerequisites needed to later run: [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme)
 
 One can also skip installing these prerequisites entirely, by adding `network_install: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
