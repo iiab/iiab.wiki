@@ -18,7 +18,7 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
   + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
   + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
 * [Common Customizations](#common-customizations)
-  + [Can I opt out of networking?](#Can-I-opt-out-of-networking) 
+  + [Can I Opt Out of Networking?](#can-i-opt-out-of-networking) 
   + [Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
   + [Netplan](#netplan)
 * [DNS](#dns)
@@ -110,7 +110,7 @@ sudo ./runrole --reinstall network
 ```
 -->
 
-### Can I opt out of networking?
+### Can I Opt Out of Networking?
 
 Sometimes when installing IIAB on a VM (Virtual Machine) or VPS (Virtual Private Server), you might prefer to avoid running [IIAB's network role](https://github.com/iiab/iiab/tree/master/roles/network#readme).
 
