@@ -86,7 +86,7 @@ Here is the complete list of the steps required.  Some may already be done.
 ```
    apt update
    apt -y dist-upgrade
-   apt -y clean
+   apt -y autoremove
 
    reboot
 
