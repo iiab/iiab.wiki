@@ -49,7 +49,7 @@ IIAB's **WAN side** IP address is normally assigned by whatever DHCP device mana
 
 IIAB's **LAN side** (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge (br0)](https://en.wikipedia.org/wiki/Network_bridge) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address, without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes.
 
-Remember, as some are confused by this, that IIAB's LAN side always has IP address `10.10.10.10` (also known as `box.lan`, or simply `box`).  This IP address is not visible on the [WAN side](#three-network-modes) &mdash; it's only visible on the [LAN side](#three-network-modes).  This IP address is used by all of the bridge's interfaces, whether wireless or wired.
+Remember, as some are confused by this, that IIAB's LAN side always has IP address `10.10.10.10` (also known as `box.lan`, or simply `box`).  This IP address is not visible on the [WAN side](#three-network-modes) &mdash; it's only visible on the [LAN side](#three-network-modes).  This IP address is used by all of the bridge's interfaces (whether wireless or wired) and is often useful when testing browsers (e.g. http://10.10.10.10, http://box.lan, http://box).
 
 <!-- 🍒 GURU TIP 🍒 
 
