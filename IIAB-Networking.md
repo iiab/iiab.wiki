@@ -142,7 +142,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 - IIAB intentionally does not support attaching Wi-Fi Access Points or Ethernet Routers to Raspberry Pi OS.  The reason is that field operators prefer hassle-free ad hoc updates using Ethernet cables (i.e. from the Raspberry Pi to any nearby/live cablemodem).  If you must attach a Wi-Fi device to your Raspberry Pi IIAB using an Ethernet cable, install Ubuntu Server instead of Raspberry Pi OS from the beginning, before you [install IIAB](https://download.iiab.io).
 
-- If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see: [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
+- If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
 
 ### Netplan
 
