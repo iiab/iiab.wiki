@@ -94,9 +94,9 @@ Here is the complete list of the steps required.  Some may already be done.
 
    mkdir -p /opt/iiab
    cd /opt/iiab/
-   git clone https://github.com/iiab/iiab --depth 1
-   git clone https://github.com/iiab/iiab-admin-console --depth 1
-   git clone https://github.com/iiab/iiab-factory --depth 1
+   git clone https://github.com/iiab/iiab
+   git clone https://github.com/iiab/iiab-admin-console
+   git clone https://github.com/iiab/iiab-factory
 
    mkdir -p /etc/iiab/
    cd /opt/iiab/iiab/vars/
