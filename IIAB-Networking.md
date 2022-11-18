@@ -127,8 +127,8 @@ One can also skip installing these prerequisites entirely, by adding `network_in
 ### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
 Schools tell us they are profoundly unhappy with the Wi-Fi limit built into many Intel NUC Mini PC's, that prevents 12+ simultaneous Wi-Fi client [student] devices from connecting.  So what options do they have?
-
-Attaching external Wi-Fi Access Points, Routers or Switches using an Ethernet cable will live under the [LAN side](#three-network-modes) is one way to expand the number of client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use. The Access Points, Routers or Switches will be part of the bridge (br0) of your IIAB.
+ 
+Attaching external Wi-Fi Access Points, Routers or Switches using an Ethernet cable is one way to expand the number of client [student] devices &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.  The Access Points, Routers or Switches will be part of the [LAN side](#three-network-modes) bridge (br0) of your IIAB.
 
 In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Point or Wi-Fi Router, instead allowing IIAB's own DHCP service ([dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html)) to assign [10.x.x.x IP addresses](https://en.wikipedia.org/wiki/Private_network#Private_IPv4_addresses) to each Wi-Fi client [student] device. Do this within your Wi-Fi device's own control panel (read the manufacturer's instructions if necessary!)
 
