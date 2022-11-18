@@ -128,7 +128,7 @@ One can also skip installing these prerequisites entirely, by adding `network_in
 
 ### Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
-Schools tell us they are profoundly unhappy with the Wi-Fi limit built into many Intel NUC Mini PC's, that prevents 12+ simultaneous Wi-Fi client [student] devices from connecting.  So what options do they have?
+Schools tell us they are very unhappy with the Wi-Fi limit built into many Intel NUC Mini PC's, that prevents 12+ simultaneous Wi-Fi client [student] devices from connecting.  So what options do they have?
 
 Attaching external Wi-Fi Access Points, Routers or Switches using an Ethernet cable is one way to expand this number &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.  The Access Points, Routers or Switches will become part of the [LAN side](#three-network-modes) bridge (br0) of your IIAB.
 
