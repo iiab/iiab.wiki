@@ -1,14 +1,15 @@
 # Internet-in-a-Box (IIAB) Networking
+
 ## Simple Option: Learning Hotspot Inside
 
-<u>If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of AP mode</u> ([Access Point mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), e.g. to broadcast to many students) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community (i.e. if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F)).  Get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands in the [common customizations](#common-customizations) section below.
+<u>If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of AP mode</u> ([Access Point mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), e.g. to broadcast to many students) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community (i.e. if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F)).  You'll want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands in the [common customizations](#common-customizations) section below.
 
 <!--CONTEXT: The above layout is by far the most popular — especially with Raspberry Pi's and refurbished laptops — also for example with Intel NUC Mini PC's containing Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.
 
 <!--Optionally a few [common customizations](#common-customizations) are possible, in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
 -->
 
-<u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well learning about [common customizations](#common-customizations) in general.
+<u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well as learning about [common customizations](#common-customizations) in general.
 
 <!-- 🍒 GURU TIP 🍒
 
