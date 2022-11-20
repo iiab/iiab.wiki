@@ -188,7 +188,7 @@ However some Linux distributions do not function well with dnsmasq's default ser
 
 🍒 GURU TIPS 🍒
 
-IN APPLIANCE MODE:
+IN [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes):
 
  &nbsp; &nbsp; (1a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
 
@@ -198,7 +198,7 @@ IN APPLIANCE MODE:
 <strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
 -->
 
-OUTSIDE OF APPLIANCE MODE:
+OUTSIDE OF [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes):
 
  &nbsp; &nbsp; (2a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
 
