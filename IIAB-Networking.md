@@ -73,6 +73,14 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd.  See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 
+### Bluetooth
+
+[2022-11-23: JV will help fill this out.]
+
+## NetworkManager
+
+[2022-11-23: JV will help fill this out.]
+
 ## Common Customizations
 
 ### 1. Wi-Fi Country Code
