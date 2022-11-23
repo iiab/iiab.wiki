@@ -18,6 +18,8 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
 * [Three Network Modes](#three-network-modes)
   + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
   + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
+  + [Bluetooth](#bluetooth)
+* [NetworkManager](#networkmanager)<br>
 * [Common Customizations](#common-customizations)<br>
  &nbsp;&nbsp; [1. Wi-Fi Country Code](#1-wi-fi-country-code)<br>
  &nbsp;&nbsp; [2. Raspberry Pi Wi-Fi Firmware](#2-raspberry-pi-wi-fi-firmware)<br>
