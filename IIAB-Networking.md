@@ -174,7 +174,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 ### 10. Netplan
 
-[Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing networking essentials to be pre-seeded during OS installation &mdash; and every subsequent boot:
+[Netplan](https://netplan.io) is a new approach (originally designed for the cloud, mainlined by Ubuntu 18.04 in 2018, made authoritative by Ubuntu 20.04 in 2020) allowing networking essentials to be pre-seeded during OS installation &mdash; and every subsequent boot:
 
 - Supports [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager).
 - Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems).
