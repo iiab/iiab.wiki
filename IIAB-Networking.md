@@ -168,7 +168,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 - Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).
 
-- IIAB intentionally does not support attaching Wi-Fi Access Points or Ethernet Routers to Raspberry Pi OS.  The reason is that field implementers prefer hassle-free Internet using ad hoc Ethernet cables (e.g. from the Raspberry Pi IIAB to any nearby/live cablemodem).  If you must attach a Wi-Fi device to your Raspberry Pi IIAB using an Ethernet cable, install Ubuntu Server instead of Raspberry Pi OS from the beginning, _before you [install IIAB](https://download.iiab.io)._
+- IIAB intentionally does not support attaching Wi-Fi Access Points or Ethernet Routers to Raspberry Pi OS.  The reason is that field implementers prefer hassle-free Internet using ad hoc Ethernet cables (e.g. from the Raspberry Pi IIAB to any nearby/live cablemodem).  If you must attach a Wi-Fi device to your Raspberry Pi IIAB using an Ethernet cable, consider installing [64-bit Ubuntu Server](https://ubuntu.com/download/raspberry-pi) instead of Raspberry Pi OS from the beginning, _before you [install IIAB](https://download.iiab.io)._
 
 - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see also: [#3330](https://github.com/iiab/iiab/issues/3330), [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
 
