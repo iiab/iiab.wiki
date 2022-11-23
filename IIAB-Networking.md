@@ -39,8 +39,8 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
 
 IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
 
-* **Appliance** - your IIAB server acts as any other computer on an already existing network, but exposes its IIAB content and apps/services to this network.  Your IIAB can have a single network interface (we refer to this as the **WAN**),<!-- whether or not it can reach the Internet).--> and it is the network interface that you installed IIAB over. 
-* **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**) once IIAB is fully installed and internet access in no longer required to gather content.
+* **Appliance** - your IIAB server acts as any other computer on an already existing network, but exposes its IIAB content and apps/services to this network.  Your IIAB can have a single network interface (we refer to this as the **WAN**).<!-- whether or not it can reach the Internet).-->  This is the interface that you used to install IIAB. 
+* **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**) once IIAB is fully installed and internet access in no longer required.
 * **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), optionally caching content using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2))<!--and traffic shaping.-->.  Your IIAB must have two or more network interfaces (**WAN side** and **LAN side**).
 
 <!--🍒 GURU TIPS 🍒
