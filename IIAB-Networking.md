@@ -90,7 +90,8 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 <!-- 1. <a name="wi-fi-country-code"></a> -->You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
    - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    - Run `sudo iiab-network`
-FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).  CONTEXT: IIAB always uses `ap0` as the name of the Wi-Fi interface (when cloning the hardware interface name, with a new/synthesized MAC address starting with "02").
+FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).
+     - CONTEXT: IIAB always uses `ap0` as the name of the Wi-Fi interface (when cloning the hardware interface name).  Its newly synthesized MAC address will always start with "02".
 
 ### 2. Raspberry Pi Wi-Fi Firmware
 
