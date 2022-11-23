@@ -174,9 +174,9 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 ### 10. Netplan
 
-[Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing systemd networking essentials to be templated (put in place) during installation:
+[Netplan](https://netplan.io) is a new approach (mainlined by Ubuntu 18.04 in 2018, originally designed for the cloud) allowing networking essentials to be templated (put in place) during installation:
 
-- Supports either [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager).
+- Supports [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager).
 - Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems).
 - During every boot, `/etc/netplan` files takes precedence over all other networking files.
 - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [#3330](https://github.com/iiab/iiab/issues/3330), [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
