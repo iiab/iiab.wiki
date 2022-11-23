@@ -9,7 +9,7 @@
 <!--Optionally a few [common customizations](#common-customizations) are possible, in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
 -->
 
-<u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well as learning about common customizations:
+<u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well as learning about common customizations:
 
 <!-- 🍒 GURU TIP 🍒
 
