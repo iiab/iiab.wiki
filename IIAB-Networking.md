@@ -189,7 +189,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 - Supports [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html) and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager).
 - Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems).
-- During every boot, `/etc/netplan` files takes precedence over all other networking files.
+- During every boot, `/etc/netplan/*.yaml` files takes precedence over all other networking files.
 - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [PR #2380](https://github.com/iiab/iiab/pull/2380), [#3330](https://github.com/iiab/iiab/issues/3330), [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
 - You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, by looking over their [Netplan examples](https://netplan.io/examples), and reading their [Netplan FAQ](https://netplan.io/faq).
 
