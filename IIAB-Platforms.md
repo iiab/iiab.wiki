@@ -43,7 +43,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
    * If you need Sugarizer, Internet Archive or Lokole, read below:
-     * As of November 2022, if you install Sugarizer (and hence MongoDB), subsequent runs of `sudo iiab` are no longer blocked by `apt update` warnings, e.g. warnings about `/etc/apt/trusted.gpg` in this case.  Still, if you feel you must eliminate these apt warnings, run:
+     * As of November 2022, if you install Sugarizer (and hence MongoDB), subsequent runs of `sudo iiab` are no longer blocked by `apt update` warnings (e.g. warnings about `/etc/apt/trusted.gpg` in this case) thanks to [PR iiab/iiab-factory#236](https://github.com/iiab/iiab-factory/pull/236).  Still, if you feel you must eliminate these apt warnings, run:
          ```
          apt-key list
          rm /etc/apt/sources.list.d/mongodb-org.list
