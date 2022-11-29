@@ -42,24 +42,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
          ```
          (You might need to change `wlan0` above, to the actual Wi-Fi interface name shown by the `ip addr` command.)
        * Further details within _[#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598)_
-   * If you need Sugarizer, Internet Archive or Lokole, read below:
-     * As of November 2022, if you install Sugarizer (and hence MongoDB), subsequent runs of `sudo iiab` are no longer blocked by `apt update` warnings (e.g. warnings about `/etc/apt/trusted.gpg` in this case) thanks to [PR iiab/iiab-factory#236](https://github.com/iiab/iiab-factory/pull/236).  Still, if you feel you must eliminate these apt warnings, run:
-         ```
-         apt-key list
-         rm /etc/apt/sources.list.d/mongodb-org.list
-         apt-key del 90CF B1F5
-         ```
-         Likewise run these 2 lines, if you installed roles/internetarchive: (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install)
-         ```
-         rm /etc/apt/sources.list.d/yarn.list
-         apt-key del 86E5 0310
-         ```
-         It will delete the key and warn you:
-         ```
-         Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
-         ```
-         If you don't do this, commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
-     * As of 2021-11-25, http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047)
    * [Linux Mint 21](https://linuxmint.com/) <!--https://linuxmint.com/rel_ulyana_cinnamon.php--> works very well too (it builds on Ubuntu 22.04) if your community needs a graphical desktop on the very same machine as Internet-in-a-Box: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501)_.  IIAB's Admin Console too, thanks to: _[PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_
    * [Debian 11 (Bullseye)](https://www.debian.org/releases/bullseye/), as was released [2021-08-14](https://www.debian.org/News/2021/20210814) ([installer](https://www.debian.org/releases/bullseye/debian-installer/), [release notes](https://www.debian.org/releases/bullseye/amd64/release-notes/)).  <!--is "fully frozen" since [2021-07-17](https://lists.debian.org/debian-devel-announce/2021/07/msg00002.html) and its final release is scheduled for [2021-08-14](https://release.debian.org/).  Please try a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64:--> <!--(1) Prior to the OS's final release, you might need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional-->  Install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582) (since Oct 2020) and [#2749](https://github.com/iiab/iiab/issues/2749) (since Apr 2021).
      * _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._
@@ -76,7 +58,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * 2022-11-28: For now, comment out these [networkd-dispatcher](https://tracker.debian.org/pkg/networkd-dispatcher) lines:
          * [Line 29 of roles/network/tasks/install.yml](https://github.com/iiab/iiab/blob/4c4ce7fa3217edb6d49a231d2af04f18d3160da2/roles/network/tasks/install.yml#L29)
          * [Lines 82-84 of roles/network/tasks/main.yml](https://github.com/iiab/iiab/blob/4c4ce7fa3217edb6d49a231d2af04f18d3160da2/roles/network/tasks/main.yml#L82-L84)
-     * Optional/FYI: See `apt-key list` and `apt-key del` tips (in the Ubuntu 22.04 section above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings.
+     <!-- * Optional/FYI: See `apt-key list` and `apt-key del` tips (above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings. -->
    * Raspberry Pi Desktop for PC a.k.a. [Debian Buster with Raspberry Pi Desktop](https://downloads.raspberrypi.org/rpd_x86/images/) _(for PC, x86_64 VM, or Mac)_ will NOT work with modern Node.js apps — as a result of this distro's hybrid 32-bit and 64-bit CPU arch legacy (specifically, i386-instead-of-amd64 versions of python3 packages) which lead to serious Node.js 10.x problems across the board.  Sugarizer can be made to work if absolutely necessary.  But this is ENTIRELY AT YOUR OWN RISK.  Extensive details written up on 2021-07-21: [#2873](https://github.com/iiab/iiab/issues/2873)
      * Manually install Node.js and npm, running these 2 lines as root: (for roles/internetarchive, roles/jupyterhub, roles/nodered, roles/pbx i.e. Asterisk/FreePBX and/or roles/sugarizer)
        * sudo apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 10.x.y (for now &mdash; 12.x.y, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
@@ -128,6 +110,28 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Fedora 18 (32-bit)](http://wiki.laptop.org/go/Releases) for legacy support of One Laptop per Child's (OLPC) XO laptops
 
 _**[Contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](https://internet-in-a-box.org/contributing.html) strengthening everyone's community product!**_
+
+### /etc/apt/trusted.gpg Legacy Keyring Warnings
+
+These warnings are harmless, but FYI if you've installed IIAB Apps like Sugarizer or Internet Archive, then commands like `apt update` will warn you every time: "Key is stored in legacy trusted.gpg keyring (/etc/apt/trusted.gpg), see the DEPRECATION section in apt-key(8) for details."
+
+* Subsequent runs of `sudo iiab` are no longer blocked (by `apt update` warnings about `/etc/apt/trusted.gpg`) as of November 2022, thanks to [PR iiab/iiab-factory#236](https://github.com/iiab/iiab-factory/pull/236).
+* Still, if you want to eliminate these apt warnings after installing Sugarizer (and hence MongoDB), run:
+  ```
+  apt-key list
+  rm /etc/apt/sources.list.d/mongodb-org.list
+  apt-key del 90CF B1F5
+  ```
+  It will delete the key and warn you:
+  ```
+  Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
+  ```
+* Likewise if you installed [roles/internetarchive](https://github.com/iiab/iiab/tree/master/roles/internetarchive) and hence yarn (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install), you can run:
+  ```
+  rm /etc/apt/sources.list.d/yarn.list
+  apt-key del 86E5 0310
+  ```
+<!-- * As of 2021-11-25, http://box.lan/lokole showed "502 Bad Gateway" : [#3047](https://github.com/iiab/iiab/issues/3047) -->
 
 ## Hardware Platforms
 
