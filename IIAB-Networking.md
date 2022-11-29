@@ -185,7 +185,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 ### 10. Netplan
 
-[Netplan](https://netplan.io) allows networking essentials to be pre-seeded during Ubuntu installation &mdash; and every subsequent boot.  (Netplan was originally designed for the cloud, was mainlined by Ubuntu 18.04 in 2018, and made authoritative starting with Ubuntu 20.04 in 2020.  Netplan should generally work with Linux Mint too.)
+[Netplan](https://netplan.io) allows pre-configuring of network interfaces during Ubuntu installation &mdash; and every subsequent boot.  (Netplan was originally designed for the cloud, was mainlined by Ubuntu 18.04 in 2018, and made authoritative starting with Ubuntu 20.04 in 2020.  Netplan should generally work with Linux Mint too.)
 
 - Supports [systemd-networkd](https://manpages.ubuntu.com/manpages/jammy/man5/systemd.network.5.html)<!-- https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html --> and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager)<!-- https://help.ubuntu.com/community/NetworkManager -->.
 - Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems).
