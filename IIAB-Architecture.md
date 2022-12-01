@@ -2,7 +2,7 @@
 
 ## Anatomy 101: Critical Server Internals & Configuration Overview
 
-Installing and configuring [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) software, apps/services (and finally content) usually involved 3 steps:
+Installing and configuring [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) software, apps/services (and finally content) usually involves 3 steps:
 
 1. Choice of OS (operating system) and <!-- keyboard layout, --> disk layout, in keeping with IIAB's [partitioning requirements](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning).
 
