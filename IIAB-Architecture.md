@@ -23,7 +23,7 @@ In the past, most IIAB Apps/Services were installed during Step 2., to be enable
 
 ### Ansible Variables
 
-See [IIAB Variables](https://github.com/iiab/iiab/wiki/IIAB-Variables) for a more detailed explanation.  In summary:
+See [IIAB Variables](https://github.com/iiab/iiab/wiki/IIAB-Variables) for a more detailed explanation.  Quick summary:
 
 - [`/opt/iiab/iiab/vars/default_vars.yml`](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) (DO NOT CHANGE THIS)
 - [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (CUSTOMIZE IIAB HERE, TO OVERRIDE THE ABOVE &mdash; PREFERABLY DO THIS BEFORE BEGINNING YOUR IIAB INSTALL)
