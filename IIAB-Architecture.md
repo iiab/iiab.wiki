@@ -8,9 +8,9 @@ Building an IIAB server requires a number of steps, and there is usually some co
 
   2. IIAB takes over after the OS is functioning on the target hardware.  This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS.  (If all the requirements are in place, this step can be as simple as typing "cd /opt/iiab/iiab" then "./iiab-install", formerly "./runansible").
 
- There is some automatic configuration built into IIAB, during this text mode phase.  There will almost always be a network connection to the internet left over from the first step.  If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance".  See the [Networking document](https://github.com/iiab/iiab/wiki/IIAB-Networking) which reviews **three possible modes of operation.**
+ There is some automatic configuration built into IIAB, during this text mode phase.  There will almost always be a network connection to the internet left over from the first step.  If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance".  See the [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) doc which reviews IIAB's [three network modes](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes).
 
- There is also the option of setting a large array of variables that govern the detailed installation process.  In most cases, the supplied defaults will be sufficient.  Any changes to defaults should be placed in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) within /opt/iiab/iiab (See details of [variable precedence](#variable-precedence) below).
+ There is also the option of setting a large array of variables that govern the detailed installation process.  In most cases, the supplied defaults will be sufficient.  Any changes to defaults should be placed in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (see details of [variable precedence](#variable-precedence) below).
 
   3. The Admin Console is the Graphical User Interface (when you log in to [http://box/admin](http://box/admin)) for making most configuration changes.  There is also a HELP menu system in the Admin Console itself, reproduced in full here:
      1. [Overview](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Overview.rst)
@@ -19,24 +19,28 @@ Building an IIAB server requires a number of steps, and there is usually some co
      4. [Install Content](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/InstContent.rst)
      5. [Utilities](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Utilities.rst)
 
-By default, most software required by the IIAB server is installed during the text mode (step #2), but not enabled.  Then the enabling of services, and loading of content, is done during step #3.
+In the past, most IIAB Apps/Services were installed during Step 2., to be enabled on demand later as needed, e.g. during Step 3.  In more recent years, IIAB Apps/Services tend to be installed and enabled at the very same time.
 
-### Detailed Description of Ansible control variables
+### Ansible Variables
 
-Please see the [IIAB Variables](https://github.com/iiab/iiab/wiki/IIAB-Variables) document, for a more comprehensive take than the 2 sections below.
+See [IIAB Variables](https://github.com/iiab/iiab/wiki/IIAB-Variables) for a more detailed explanation.  In summary:
 
-The ./vars/default_vars.yml (typically within /opt/iiab/iiab) is the first place to look for variables that might control the install process.  But the place to make any changes is in /etc/iiab/local_vars.yml.  Any variable assignments you make in local_vars.yml will override values in default_vars.yml
+- [`/opt/iiab/iiab/vars/default_vars.yml`](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) (DO NOT CHANGE THIS)
+- [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (CUSTOMIZE IIAB HERE, TO OVERRIDE THE ABOVE &mdash; PREFERABLY DO THIS BEFORE BEGINNING YOUR IIAB INSTALL)
 
-In general, there is a `<role name>_install` and a `<role name>_enabled` variable for each role.  (The roles can be found in the directories under /opt/iiab/iiab/roles/).  For most roles, during the text mode install phase, the install variable is set to `True`, and the enabled variable is set to `False`.
+In general, each role has a `<role name>_install` and a `<role name>_enabled` variable.  (All [roles](https://github.com/iiab/iiab/tree/master/roles) can be found in /opt/iiab/iiab/roles/).
+
+In the past, IIAB installs set most `_install` variables to `True`, and most `_enabled` variables to `False`.  In more recent years, both of a role's variable are generally set to `True` at the very same time.
 
 #### Variable Precedence
-There is a hierarchy of places to define variables in Ansible, _progressing from lowest precedence to highest:_
 
-  1. Ansible explores hardware and OS, definining a large number of variables with the prefix: `ansible_`
+In order of execution, here's the summary: ([detailed version](https://github.com/iiab/iiab/wiki/IIAB-Variables#order-of-execution-and-precedence)
+
+  1. Ansible explores hardware and OS, defining a [large number of variables](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html#ansible-facts) with prefix `ansible_` (aside: Ansible's [special, magic and connection variables](https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html) are similar).
   2. Variable defaults can be set in each role, with the existence of a `<role name>/defaults/main.yml` file.
   3. [`/opt/iiab/iiab/vars/default_vars.yml`](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) gives initial values for IIAB-wide settings, and also many role specific ones.  **Note:** this file may be overwritten by later releases, and should not be modified by the end user.
-  4. Operators should place changes in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) in /opt/iiab/iiab using a text editor such as vi, nano, or emacs.  Remember to then run "cd /opt/iiab/iiab" followed by "./iiab-install --reinstall", formerly "./runansible" (takes ~30min to complete on RPi3, done!)  Or, the essential 6 "post-install" roles of Ansible's 9 overall roles can be run from Admin Console (http://box/admin) -> Configure menu -> Install Configured Options button.  Then monitor the progress (~25min on RPi3) within Utilities menu -> Display Job Status.
-  5. Changes made in the Admin Console ([http://box/admin](http://box/admin)) take precedence over all above &mdash; **this is the preferred place for field operators to make changes.**  Remember to enact these changes, using Configure menu -> Install Configured Options then monitor/confirm within Utilities menu -> Display Job Status (~25min on RPi3).
+  4. Implementers should place changes in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) using a text editor such as vi, nano, or emacs.  It's best to make all such changes prior to installing IIAB.  Or if that's not possible, remember to then enact your changes, e.g. by running `cd /opt/iiab/iiab` then [`sudo ./runrole <role>`](https://github.com/iiab/iiab/blob/master/runrole)
+     - Alternatively, the more important IIAB Apps/Services can be installed and enabled using IIAB's Admin Console ([http://box/admin](http://box/admin)), which will modify the appropriate variables within your `/etc/iiab/local_vars.yml`.  Remember to also enact those changes, using [**Configure > Install Configured Options**](https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/Config.rst#actions) then monitor/confirm progress within [**Utilities > Display Job Status**](https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/Utilities.rst#iiab-admin-console---utilities) (can take many minutes on a Raspberry Pi!)
 
 ### Documentation
 
