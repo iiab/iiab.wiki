@@ -6,13 +6,13 @@ Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#dis
 
 Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://download.iiab.io) will add the packages you need.
 
-1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use.3F))_
+1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F))_
 
    * Raspberry Pi OS
      * [Raspberry Pi OS "Bullseye" (64-bit)](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) ([ANNC](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) works on Raspberry Pi Zero 2 W, 3, 3 B+, 4 and 400.  It's available in a [Lite (headless)](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) version or [with desktop](https://downloads.raspberrypi.org/raspios_arm64/images/), and has come a long way since its [2020-05-28 beta](https://www.raspberrypi.org/forums/viewtopic.php?t=275370).
        * ADVANTAGES: ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit) than 32-bit.  Your IIAB microSD card will also work in newer $15 Zero 2 W computers (if you don't overstress its 512MB RAM!)  Also, Calibre e-book software can be installed, making essential commands like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) and [ebook-convert](https://manual.calibre-ebook.com/generated/en/ebook-convert.html) available to schools building thoughtful e-book collections (whereas it's [no longer possible](https://www.mobileread.com/forums/showthread.php?t=343422) to run `sudo apt install calibre` on 32-bit Raspberry Pi OS "Bullseye").
        * DISADVANTAGE: 64-bit IIAB microSD cards won't work in older 32-bit machines like the $10 Raspberry Pi Zero W.
-       <!-- * Known Issue from 2020, that seems to be resolved as of April 2021: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but later on web pages may load 10X or 100X more slowly (if at all) e.g. when using [firmware 7.45.18.0](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) for 32 Wi-Fi client devices.  If you do not need more than ~6 Wi-Fi client devices, one possible workaround is to set `wifi_hotspot_capacity_rpi_fix: False` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F), to instead use firmware 7.45.206 -> 7.45.229  _[#2422 (comment)](https://github.com/iiab/iiab/issues/2422#issuecomment-723350403)_ -->
+       <!-- * Known Issue from 2020, that seems to be resolved as of April 2021: the Raspberry Pi's internal Wi-Fi hotspot may work initially, but later on web pages may load 10X or 100X more slowly (if at all) e.g. when using [firmware 7.45.18.0](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) for 32 Wi-Fi client devices.  If you do not need more than ~6 Wi-Fi client devices, one possible workaround is to set `wifi_hotspot_capacity_rpi_fix: False` in [/etc/iiab/local_vars.yml](http://wiki.laptop.org/go/IIAB/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F), to instead use firmware 7.45.206 -> 7.45.229  _[#2422 (comment)](https://github.com/iiab/iiab/issues/2422#issuecomment-723350403)_ -->
        * HEADLESS OPTION: If you choose Raspberry Pi OS "Lite" (instead of "with desktop") and want to install IIAB using a WiFi connection to the Internet (instead of using an Ethernet cable to the Internet) here are instructions to [set up WiFi up via the command-line](https://www.raspberrypi.org/documentation/computers/configuration.html#wireless-networking-command-line) &mdash; which expands on the [basic headless instructions](https://www.raspberrypi.org/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi).
        * HISTORICAL: Consider the [64-bit forum discussion](https://forums.raspberrypi.com/viewtopic.php?t=275372&sd=d) and IIAB install tips evolving off [#2422](https://github.com/iiab/iiab/issues/2422).
      * [Raspberry Pi OS "Bullseye" (32-bit)](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-32-bit) if you really want the original (slower!) Raspberry Pi OS:
@@ -111,7 +111,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Debian 8.x](https://www.debian.org/releases/jessie/debian-installer/) "Jessie" LTS
    * [Fedora 18 (32-bit)](http://wiki.laptop.org/go/Releases) for legacy support of One Laptop per Child's (OLPC) XO laptops
 
-_**[Contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support.3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](https://internet-in-a-box.org/contributing.html) strengthening everyone's community product!**_
+_**[Contact us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) if you can help, as [user-driven testing & co-design are greatly appreciated,](https://internet-in-a-box.org/contributing.html) strengthening everyone's community product!**_
 
 ### /etc/apt/trusted.gpg Legacy Keyring Warnings
 
@@ -128,7 +128,7 @@ These warnings are harmless, but FYI if you've installed IIAB Apps like Sugarize
   ```
   Warning: apt-key is deprecated. Manage keyring files in trusted.gpg.d instead (see apt-key(8)).
   ```
-* Likewise if you installed [roles/internetarchive](https://github.com/iiab/iiab/tree/master/roles/internetarchive) and hence yarn (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation?) IIAB install), you can run:
+* Likewise if you installed [roles/internetarchive](https://github.com/iiab/iiab/tree/master/roles/internetarchive) and hence yarn (e.g. as part of a [LARGE-sized](https://wiki.iiab.io/go/FAQ#What_services_(IIAB_apps)_are_suggested_during_installation%3F) IIAB install), you can run:
   ```
   rm /etc/apt/sources.list.d/yarn.list
   apt-key del 86E5 0310
@@ -139,7 +139,7 @@ These warnings are harmless, but FYI if you've installed IIAB Apps like Sugarize
 
 Theoretically [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) should run on any machine that can run Ubuntu, Debian or close derivatives (like Raspberry Pi OS, Linux Mint, Ubermix, etc).<!--  CentOS 7 and Fedora are not nearly as well supported, as of February 2019 ([#1434](https://github.com/iiab/iiab/issues/1434)).-->
 
-In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use.3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+In practice, IIAB has been tested on the platforms and configurations below.  For more detail, see ["What hardware should I use?"](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 #### Raspberry Pi 3, 3 B+, 4 or 400
 
@@ -180,7 +180,7 @@ On a 1+ TB disk, we recommend the following 2-to-4 partitions, such as: (traditi
 * /library - the remainder (optional partition, can protect your content during major upgrades)
 
 On smaller disks and SD cards, also consider:
-1) reducing (or altogether eliminating) the swap partition &mdash; see variable `pi_swap_file_size` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it.3F)
+1) reducing (or altogether eliminating) the swap partition &mdash; see variable `pi_swap_file_size` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 2) avoiding a separate partition for /library &mdash; far better to keep your content directory (/library) within the main partition!
 
 ## Network Adapters
