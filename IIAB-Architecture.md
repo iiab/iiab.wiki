@@ -34,7 +34,7 @@ In the past, IIAB installs set most `_install` variables to `True`, and most `_e
 
 #### Variable Precedence
 
-In order of execution, here's the summary: ([detailed version](https://github.com/iiab/iiab/wiki/IIAB-Variables#order-of-execution-and-precedence)
+In order of execution, here's the summary: ([detailed version](https://github.com/iiab/iiab/wiki/IIAB-Variables#order-of-execution-and-precedence))
 
   1. Ansible explores hardware and OS, defining a [large number of variables](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html#ansible-facts) with prefix `ansible_` (aside: Ansible's [special, magic and connection variables](https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html) are similar).
   2. Variable defaults can be set in each role, with the existence of a `<role name>/defaults/main.yml` file.
