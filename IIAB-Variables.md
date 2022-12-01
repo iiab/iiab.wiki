@@ -1,5 +1,7 @@
 # _**[THIS DOC'S CURRENTLY BEING REWRITTEN IN 2022! SUGGESTIONS APPRECIATED!]**_
 
+# Internet-in-a-Box (IIAB) Variables
+
 Configuration Variables
 =======================
 
