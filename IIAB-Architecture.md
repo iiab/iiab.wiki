@@ -19,7 +19,7 @@ Installing and configuring [Internet-in-a-Box (IIAB)](https://internet-in-a-box.
    4. [Install Content](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/InstContent.rst)
    5. [Utilities](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Utilities.rst)
 
-   In the past, most IIAB Apps/Services were installed during Step 2., to be enabled on demand later as needed, e.g. during Step 3.  In more recent years, IIAB Apps/Services tend to be installed and enabled at the very same time.
+(In the past, most IIAB Apps/Services were installed during Step 2., to be enabled on demand later as needed, e.g. during Step 3.  In more recent years, IIAB Apps/Services tend to be installed and enabled at the very same time, regardless whether during Step 2. of Step 3.)
 
 ### Ansible Variables
 
