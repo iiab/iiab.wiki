@@ -55,7 +55,7 @@ IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/I
 
 ### Know Your Topology (and IP Addresses)
 
-IIAB's **WAN side** IP address is normally assigned by whatever DHCP device manages your building's network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)).  Of course there is no WAN side (and WAN side IP address) if your IIAB is set up in _LAN Controller_ mode!
+IIAB's **WAN side** IP address is normally assigned by whatever DHCP device manages your building's network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F)).  Of course there is no WAN side (and WAN side IP address) if your IIAB is set up in _LAN Controller_ mode!
 
 IIAB's **LAN side** (regardless whether in _Gateway_ or _LAN Controller_ mode) is a [bridge (br0)](https://en.wikipedia.org/wiki/Network_bridge) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address, without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes.
 
@@ -305,12 +305,12 @@ And if you really want to get rid of all iptables firewall rules, you can [run t
   - Mention past/future trends on Raspberry Pi & mainline OS's
 - Contextualize or mention associated mini-docs like:
   - https://github.com/iiab/iiab/tree/master/roles/network#readme
-  - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids?)
-  - FAQ.IIAB.IO -> [19 Can I create a Wi-Fi hotspot using an old laptop?](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop?)
-  - FAQ.IIAB.IO -> [20 How do I change the wireless network name?](https://wiki.iiab.io/go/FAQ#How_do_I_change_the_wireless_network_name?)
-  - FAQ.IIAB.IO -> [21 Can I name my server something other than http://BOX.LAN ?](https://wiki.iiab.io/go/FAQ#Can_I_name_my_server_something_other_than_http://BOX.LAN_?)
-  - FAQ.IIAB.IO -> [22 How do I set a static IP address?](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address?)
-  - FAQ.IIAB.IO -> [23 Any other networking tips?](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips?)
+  - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids%3F)
+  - FAQ.IIAB.IO -> [19 Can I create a Wi-Fi hotspot using an old laptop?](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F)
+  - FAQ.IIAB.IO -> [20 How do I change the wireless network name?](https://wiki.iiab.io/go/FAQ#How_do_I_change_the_wireless_network_name%3F)
+  - FAQ.IIAB.IO -> [21 Can I name my server something other than http://BOX.LAN ?](https://wiki.iiab.io/go/FAQ#Can_I_name_my_server_something_other_than_http://BOX.LAN_%3F)
+  - FAQ.IIAB.IO -> [22 How do I set a static IP address?](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F)
+  - FAQ.IIAB.IO -> [23 Any other networking tips?](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F)
 - Delineate advanced (lesser supported) networking options
   - Make 100% clear these are AT YOUR OWN RISK
   - Provide tips to lead people in the right direction
