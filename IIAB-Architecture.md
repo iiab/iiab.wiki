@@ -4,22 +4,22 @@
 
 Building an IIAB server requires a number of steps, and there is usually some configuration required at each step:
 
-  1. Choice of OS (operating system), keyboard layout, disk format, and partitioning.  IIAB has [partitioning requirements](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning).
+1. Choice of OS (operating system), keyboard layout, disk format, and partitioning.  IIAB has [partitioning requirements](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning).
 
-  2. IIAB takes over after the OS is functioning on the target hardware.  This step is usually done at a terminal console or via a ssh remote connection to the newly installed OS.  (If all the requirements are in place, this step can be as simple as typing "cd /opt/iiab/iiab" then "./iiab-install", formerly "./runansible").
+2. IIAB takes over after the OS is functioning on the target hardware.  This step is usually done at a terminal console or via an ssh remote connection to the newly installed OS.  (If all the requirements are in place, this step can be as simple as typing `cd /opt/iiab/iiab` then `./iiab-install`).
 
- There is some automatic configuration built into IIAB, during this text mode phase.  There will almost always be a network connection to the internet left over from the first step.  If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance".  See the [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) doc which reviews IIAB's [three network modes](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes).
+   There is some automatic configuration built into IIAB, during this text mode phase.  There will almost always be a network connection to the internet left over from the first step.  If a second Ethernet or Wi-Fi adapter is discovered, "Gateway" mode will be chosen.  If not, the mode selected will be "Appliance".  See the [IIAB Networking](https://github.com/iiab/iiab/wiki/IIAB-Networking) doc which reviews IIAB's [three network modes](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes).
 
- There is also the option of setting a large array of variables that govern the detailed installation process.  In most cases, the supplied defaults will be sufficient.  Any changes to defaults should be placed in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (see details of [variable precedence](#variable-precedence) below).
+   There is also the option of setting a large array of variables that govern the detailed installation process.  In most cases, the supplied defaults will be sufficient.  Any changes to defaults should be placed in [`/etc/iiab/local_vars.yml`](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (see details of [variable precedence](#variable-precedence) below).
 
-  3. The Admin Console is the Graphical User Interface (when you log in to [http://box/admin](http://box/admin)) for making most configuration changes.  There is also a HELP menu system in the Admin Console itself, reproduced in full here:
-     1. [Overview](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Overview.rst)
-     2. [Control](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Control.rst)
-     3. [Configuration](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Config.rst)
-     4. [Install Content](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/InstContent.rst)
-     5. [Utilities](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Utilities.rst)
+3. The Admin Console is the Graphical User Interface (when you log in to [http://box/admin](http://box/admin)) for making most configuration changes.  There is also a HELP menu system in the Admin Console itself, reproduced in full here:
+   1. [Overview](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Overview.rst)
+   2. [Control](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Control.rst)
+   3. [Configuration](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Config.rst)
+   4. [Install Content](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/InstContent.rst)
+   5. [Utilities](https://github.com/iiab/iiab-admin/blob/master/roles/console/files/help/Utilities.rst)
 
-In the past, most IIAB Apps/Services were installed during Step 2., to be enabled on demand later as needed, e.g. during Step 3.  In more recent years, IIAB Apps/Services tend to be installed and enabled at the very same time.
+   In the past, most IIAB Apps/Services were installed during Step 2., to be enabled on demand later as needed, e.g. during Step 3.  In more recent years, IIAB Apps/Services tend to be installed and enabled at the very same time.
 
 ### Ansible Variables
 
