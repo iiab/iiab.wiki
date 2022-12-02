@@ -54,7 +54,7 @@ To install [IIAB 8.0 Preview 4](https://github.com/iiab/iiab/releases) from 2022
 
 7. Open your laptop's browser to: http://box.lan
 
-   In the above doesn't work, try: http://10.10.10.10 (or http://172.18.96.1, if image pre-dates July 2022)
+   In the above doesn't work, try: http://10.10.10.10 <!-- (or http://172.18.96.1, if image pre-dates July 2022) -->
 
 8. If your laptop is a Mac or Linux, run the command `ssh iiab-admin@box.lan` to log in to the Raspberry Pi.
 
