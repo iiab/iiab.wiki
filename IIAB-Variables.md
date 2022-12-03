@@ -12,6 +12,8 @@
 
 When [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#understanding-ansible) starts it gathers a long list of ['facts'](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html) about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB and IIAB apps.
 
+Ansible explores hardware and OS, setting a [large number of variables](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html#ansible-facts) with prefix `ansible_` (aside: Ansible's [special, magic and connection variables](https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html) are similar).
+
 ## Variable Files
 
 Two var files are most important:
