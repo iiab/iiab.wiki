@@ -2,20 +2,17 @@
 
 # Internet-in-a-Box (IIAB) Variables
 
-Configuration Variables
-=======================
+## Configuration Variables
 
 [Internet-in-a-Box](https://internet-in-a-box.org) (IIAB) uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) playbooks to install IIAB software and any IIAB apps you choose.  A sequence of operations and a set of conventions define variables of differing scope[*] to organize your IIAB installation(s).
 
 [*] Though most IIAB/Ansible variables are global variables, as a practical matter.
 
-Facts
-=====
+## Facts
 
 When Ansible starts it gathers a long list of ['facts'](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html) about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB and IIAB apps.
 
-Variable Files
-==============
+## Variable Files
 
 Two var files are most important:
 
@@ -34,26 +31,23 @@ When installation is carried out using the [Admin Console](https://github.com/ii
 -->
 
 <!-- Computed or Derived Variables -->
-local_facts.fact
-================
+## local_facts.fact
 
 After Ansible has gathered its facts and loaded the variables files, it starts running roles in the order given in the top-level playbook.
 
 For IIAB the first role is [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init).  It runs **/etc/ansible/facts.d/local_facts.fact** [*] to establish about a dozen variables that will be broadly useful, when installing or configuring IIAB and any needed IIAB apps.
 
-[*] Copied from [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) by [iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install).
+[*] Copied from [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to `/etc/ansible/facts.d/` by [iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install).
 
 <!-- the local_facts module and then sets any variables that are derived from any of the above in computed_vars.yml.  For this reason the prep tag needs to be included any time an install is done using tags only. -->
 
-Role Variables
-==============
+## Role Variables
 
 Each [Ansible role](https://github.com/iiab/iiab/tree/master/roles) can declare variables within its defaults/main.yml.  These variables have the lowest level of precedence &mdash; essentially only taking effect when no value was set anywhere else.
 
 Our convention is to define variables in this file to softcode parameters and to make sure the variable will not be undefined if used elsewhere.  These may be thought of as role-specific constants (and are particular useful during software development and QA!)
 
-Install and Enable
-==================
+## Install and Enable
 
 Almost every role <!-- except those that are dependencies of other roles, like mysql, --> has 2 global variables `<role name>_install` and `<role name>_enabled`, that specify whether the role should be installed / enabled (or disabled!)
 
@@ -61,8 +55,7 @@ NOTE: IIAB does NOT currently support uninstalling of roles a.k.a. apps or servi
 
 NOTE: If an IIAB app has been successfully installed, that will be recorded within **/etc/iiab/iiab_state.yml** &mdash; do NOT manually edit that file!
 
-Hostname and Domain
-===================
+## Hostname and Domain
 
 Hostname and Domain variables default to:
 
@@ -74,14 +67,12 @@ Hostname defaults to `box` but in the past was `schoolserver` because that's wha
 You can change these variables in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (preferably prior to installing IIAB) and also after IIAB is installed, e.g. using IIAB's Admin Console.
 
 <!--
-Variables in YML Files
-======================
+## Variables in YML Files
 
 Ansible supports a set_fact command that can be used for variable assignment inside a particular yml file.  By convention these should only be local variables except for the use of this command in computed_vars.yml.
 -->
 
-Use of Variables in Ansible Playbooks
-=====================================
+## Use of Variables in Ansible Playbooks
 
 Here are the main IIAB playbooks in [/opt/iiab/iiab](https://github.com/iiab/iiab):
 
@@ -93,8 +84,7 @@ Here are the main IIAB playbooks in [/opt/iiab/iiab](https://github.com/iiab/iia
 * <strike>iiab-from-console.yml - run by Admin Console’s “Install Configured Options” using config_vars.yml</strike> [No longer used as of July 2022?]
 * [Admin Console might generate others on-the-fly, then throw them away]
 
-Settings Files in /etc/iiab
-===========================
+## Settings Files in /etc/iiab
 
 Customize this file so that [iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (and others) correctly install IIAB and install/enable/disable your chosen IIAB apps:
 
@@ -110,8 +100,7 @@ Please do NOT touch other files in `/etc/iiab` but feel free to take a look &mda
 <!-- * openvpn_handle - human-readable machine identifier used by OpenVPN -->
 * kiwix_catalog.json - downloaded from Kiwix.org when you click “Refresh Kiwix Catalog” in Admin Console
 
-Order of Execution and Precedence
-=================================
+## Order of Execution and Precedence
 
 In order of execution:
 
@@ -127,8 +116,7 @@ In order of execution:
 
 If you want to understand the "22 levels" of variable precedence at a deeper level, please see [Ansible's official doc](https://docs.ansible.com/ansible/latest/user_guide/playbooks_variables.html#understanding-variable-precedence).
 
-Related Docs
-============
+## Related Docs
 
 - [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture)
 - [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)
