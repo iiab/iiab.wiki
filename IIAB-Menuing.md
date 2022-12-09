@@ -56,7 +56,7 @@ Earlier (in 2017) [_menudef-template.json](https://github.com/iiab/iiab-menu/blo
 
 As of mid-2019 Menu Item Definition files have the following fields:
 
-* [intended_use](https://github.com/iiab/iiab-admin-console/blob/master/roles/js-menu/files/menu-files/js/js-menu.js#L340-L372) - May be one of azuracast, calibre, calibreweb, cups, download, external, html, info, internetarchive, kalite, kolibri, map, nodered, webroot, zim
+* [intended_use](https://github.com/iiab/iiab-admin-console/blob/master/roles/js-menu/files/menu-files/js/js-menu.js#L340-L372) - May be one of [azuracast?,](https://github.com/iiab/iiab-admin-console/pull/518) calibre, calibreweb, cups, download, external, html, info, internetarchive, kalite, kolibri, map, nodered, webroot, zim
 * lang - 2 or 3 char code of the language of the menu item, not necessarily the target content
 * logo_url - An image file in `/library/www/html/js-menu/menu-files/images`
 * moddir - The name of a directory under <webroot>/modules, for intended_use webroot or download it is relative to <webroot>
