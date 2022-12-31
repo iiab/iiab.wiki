@@ -201,7 +201,7 @@ We recommend you install the latest version of [Raspberry Pi OS](https://www.ras
 
 WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
-As of August 2022, IIAB can also be (experimentally) installed on Ubuntu on Raspberry Pi.
+Since 2021, IIAB can also be installed (experimentally) on Ubuntu on Raspberry Pi.
 
 Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
 
