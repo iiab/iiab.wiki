@@ -112,8 +112,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
    cd /opt/iiab/iiab/scripts/
    ./ansible
-   # Installs latest Ansible, Ansible Collections, and Python 3 / venv apt
-   # packages: https://github.com/iiab/iiab/blob/master/scripts/ansible.md
+   # Installs latest Ansible and ~4 Ansible Collections
 
    cd /opt/iiab/iiab/
    ./iiab-install
@@ -137,7 +136,7 @@ Finally, please browse our [install script](https://github.com/iiab/iiab-factory
 
 **In general, beware ./iiab-install (formerly "./runansible") runs slowly (1) the 1st time you run it (2) if you permit your Raspberry Pi CPU to rise above 80C on a hot day without active ventilation (3) if you're using a slower/older SD card and/or (4) if you have a slow Internet connection.**
 
-**Whereas subsequent runs (e.g. via Admin Console -> Configure -> Install Configured Options) can take as little as 10-to-20 minutes on a modern Raspberry Pi.**
+Whereas subsequent runs (e.g. via **Admin Console > Configure > Install Configured Options**) can take as little as 10 minutes on a modern Raspberry Pi.
 
 <!--Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
 
