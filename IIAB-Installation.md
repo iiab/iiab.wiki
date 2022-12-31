@@ -67,7 +67,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
 3. While installing over Wi-Fi is possible, an Ethernet (live Internet) cable is **strongly recommended** during installation!
 
-   If you have no choice but to install over Wi-Fi, you can use use "sudo raspi-config" (on Raspberry Pi OS) -> Network Options -> Wi-Fi to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
+   If you have no choice but to install over Wi-Fi, you can use use "sudo raspi-config" (on Raspberry Pi OS) **> Network Options > Wi-Fi** to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
 
    _No matter what your OS, log into your machine with an attached monitor/keyboard or via ssh.  Before proceeding, verify your Internet connection by typing:_
 
@@ -130,7 +130,7 @@ STRONGLY RECOMMENDED: The above commands happen automatically if you run our [1-
    curl iiab.io/install.txt | bash
 ```
 
-_This 1-line installer [requires](https://github.com/iiab/iiab/wiki/IIAB-Platforms) the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4) &mdash; or Ubuntu 22.04+, Mint 21+ or Debian 11+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi &mdash; even with a fast Internet connection &mdash; so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) to help you make your choice.
+_This 1-line installer [requires](https://github.com/iiab/iiab/wiki/IIAB-Platforms) the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+ or 4) &mdash; or Ubuntu 22.04+, Mint 21+ or Debian 11+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi (even with a fast Internet connection) so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
@@ -220,7 +220,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 #### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
 
 * Install [OLPC OS 13.2.11](https://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
-* In ``My Settings -> Power`` turn off Automatic Power Management
+* In **My Settings > Power** turn off **Automatic Power Management**
 * Connect all the network interfaces and reboot
 * Install git and Ansible: (for dependencies)
 
@@ -279,7 +279,7 @@ Once the password has been set you should start with the Configure menu item.  T
 1. Select each sub-menu item and enter any desired parameters.  **Help** is available for each screen and parameter.
 2. Click **Save Configuration**
 3. Click **Install Configured Options** 
-4. Monitor the progress of the Configuration job in Utilities -> Display Job Status.
+4. Monitor the progress of the Configuration job in **Utilities > Display Job Status**.
 5. ***Note*** that after Display Job Status shows "Success", it may be necessary to reboot, to enable all the selected changes.
 
 This job can take a substantial amount of time depending on the capacity of the platform involved and how much of the software was included in the initial image.
@@ -302,11 +302,11 @@ The IIAB installation attempts to determine the network topology based on the nu
 
 It's best to choose your IIAB Apps (services) prior to installing IIAB, by configuring [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F), as the 1-line installer asks you to do.
 
-Some of these apps/service can also be enabled after IIAB software is installed, by checking boxes in Admin Console (http://box.lan/admin) -> Configure menu -> Enable Services.
+Some of these apps/service can also be enabled after IIAB software is installed, by checking boxes in **Admin Console** (http://box.lan/admin) **> Configure menu > Enable Services**.
 
-If you attempt this, remember to then click Save Configuration -> Install Configured Options.
+If you attempt this, remember to then click **Save Configuration > Install Configured Options**.
 
-Finally, confirm that it has completed in the coming minutes, within Utilities menu -> Display Job Status -> Refresh Status.
+Finally, confirm that it has completed in the coming minutes, within **Utilities > Display Job Status > Refresh Status**.
 
 _If you're new to the Admin Console, please read "What are the default passwords?" in http://FAQ.IIAB.IO_
 
@@ -326,17 +326,17 @@ To begin, [log in](https://wiki.iiab.io/go/FAQ#What_are_the_default_passwords%3F
 
 ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs, generally prepared by https://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and many other educational/reference materials in multiple languages.  Download and install these as follows:
 
-1. Within Admin Console -> Install Content, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org.
+1. Within **Admin Console > Install Content**, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org.
 
-2. Within Install Content, take menu option **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, use buttons Select Languages -> More Languages to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
+2. Within **Install Content**, click **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, use buttons **Select Languages > More Languages** to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
 3. Carefully finalize your selection of ZIM Content Packs, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
 4. Hit button **Install Selected ZIMs** to begin downloading and installing them onto your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) while it's working!_
 
-5. Monitor progress within Admin Console -> Utilities -> **Display Job Status**.  Each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIMs, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
+5. Monitor progress within **Admin Console > Utilities > **Display Job Status**.  Each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIMs, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
 
-WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run Admin Console -> Install Content -> **Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
+WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run **Admin Console > Install Content > **Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
 
 Reminder: you can always click **Help** near the top-right on any page within IIAB's Admin Console, then click on help section **Install Content**.
 
@@ -344,15 +344,15 @@ Reminder: you can always click **Help** near the top-right on any page within II
 
 RACHEL maintains a large number of Content Packs at https://rachel.worldpossible.org/content.  They include HTML, PDF, and other web materials in multiple languages.  Download and install these as follows:
 
-1. Within Admin Console -> Install Content, hit button **Refresh OER2Go Catalog** to update your list of available modules.
+1. Within **Admin Console > Install Content**, hit button **Refresh OER2Go Catalog** to update your list of available modules.
 
-2. Within Install Content, take menu option **Get OER2Go(RACHEL) Modules**.  Before making your selection of modules, use buttons Select Languages -> More Languages to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
+2. Within **Install Content**, click **Get OER2Go(RACHEL) Modules**.  Before making your selection of modules, use buttons **Select Languages > More Languages** to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
 3. Carefully finalize your selection of OER2Go modules, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
 4. Hit button **Install Selected Modules** to begin downloading and installing them onto your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) while it's working!_
 
-5. Monitor progress within Admin Console -> Utilities -> **Display Job Status**.  Each module spawns 2 jobs which (1) download, then (2) move the pieces into position within /library/www/html/modules.
+5. Monitor progress within **Admin Console > Utilities > Display Job Status**.  Each module spawns 2 jobs which (1) download, then (2) move the pieces into position within /library/www/html/modules.
 
 Reminder: you can always click **Help** near the top-right on any page within IIAB's Admin Console, then click on help section **Install Content**.
 
@@ -362,7 +362,7 @@ KA Lite is the most popular platform to experience Khan Academy videos, and a hu
 
 To download the Khan Academy videos of your choosing, in various languages, use KA Lite's downloader available in these places:
 
-* Admin Console -> Install Content -> Download Khan Academy Videos -> Launch KA Lite
+* **Admin Console > Install Content > Download Khan Academy Videos > Launch KA Lite**
 * [http://box:8008](http://box:8008) (or [http://box.lan:8008](http://box.lan:8008) on non-standard devices/browsers)
 * [http://10.10.10.10:8008](http://10.10.10.10:8008) on much older devices/browsers
 
