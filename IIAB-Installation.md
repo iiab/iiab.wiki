@@ -77,7 +77,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
 4. **Verify you don't have an old/troublesome version of Ansible installed!**
 
-   _Read ["What is Ansible and what version should I use?"](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO) (or suffer the consequences :-)_
+   _Read ["What is Ansible and what version should I use?"](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) (or suffer the consequences :-)_
 
 5. Escalate to root using "sudo su -" or similar.  If you prefer to use "sudo" with each of the commands below, that is OK too.
 
@@ -179,7 +179,7 @@ You will need tools to unpack or decompress these files and then burn/flash them
 
 #### Tools
 
-For the latest, please also see "How do I back up, shrink & copy IIAB microSD cards?" at http://FAQ.IIAB.IO
+For the latest, please also see "How do I back up, shrink & copy IIAB microSD cards?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 * Windows
   * [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
@@ -258,13 +258,13 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 At this point you should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan, http://localhost or http://10.10.10.10 may instead be necessary.
 
-To begin configuring the server, connect to its Admin Console at [http://box.lan/admin](http://box.lan/admin) (username: **iiab-admin** password: **g0adm1n** -- note the numbers 0, 1).  In general, all default/initial passwords are documented at "What are the default passwords?" within: http://FAQ.IIAB.IO
+To begin configuring the server, connect to its Admin Console at [http://box.lan/admin](http://box.lan/admin) (username: **iiab-admin** password: **g0adm1n** -- note the numbers 0, 1).  In general, all default/initial passwords are documented at "What are the default passwords?" within: [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 This permits selection of options, services, languages, etc to permit additional services, and educational resources to be enabled and selected for download.
 
 Please click on the **Help** link to get detailed information on configuration options.
 
-_If you're new to the Admin Console, please read "What are the default passwords?" in http://FAQ.IIAB.IO_
+_If you're new to the Admin Console, please read "What are the default passwords?" in [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_
 
 ### Server Security
 
@@ -308,11 +308,11 @@ If you attempt this, remember to then click **Save Configuration > Install Confi
 
 Finally, confirm that it has completed in the coming minutes, within **Utilities > Display Job Status > Refresh Status**.
 
-_If you're new to the Admin Console, please read "What are the default passwords?" in http://FAQ.IIAB.IO_
+_If you're new to the Admin Console, please read "What are the default passwords?" in [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_
 
 ## Add Content
 
-**Please see "[How do I customize my Internet-in-a-Box home page?](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F)" at [FAQ.IIAB.IO](http://FAQ.IIAB.IO) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
+**Please see "[How do I customize my Internet-in-a-Box home page?](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F)" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and watch the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) (several available as [.mp4 and .webm](https://iiab.io/content/videos)) to get moving downloading & arranging content on your IIAB (Internet-in-a-Box).**
 
 Since IIAB/XSCE 6.0, many kinds of content can be downloaded and installed through your IIAB server's Admin Console (http://box.lan/admin).
 
@@ -370,7 +370,7 @@ Username/password is Admin/changeme [upon installation](https://wiki.iiab.io/go/
 
 KA Lite's English exercises and subtitles (about 1 GB) MUST be downloaded and installed, even if you are not using English videos, starting with KA Lite 0.17.0 early in 2017.  Thankfully IIAB's [1-line install script](https://download.iiab.io/) installs this essential piece for you.
 
-_See also ["KA Lite Administration: What tips & tricks exist?"](https://wiki.iiab.io/go/FAQ#KA_Lite_Administration:_What_tips_.26_tricks_exist%3F) within [FAQ.IIAB.IO](http://FAQ.IIAB.IO)._
+_See also ["KA Lite Administration: What tips & tricks exist?"](https://wiki.iiab.io/go/FAQ#KA_Lite_Administration:_What_tips_.26_tricks_exist%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)._
 
 ### Add Content Manually
 
@@ -432,7 +432,7 @@ For legacy support of the LibraryBox and PirateBox communities, teachers may als
 
 Bonus: after the lesson, teachers should feel free to remove their USB sticks/drives without warning, as the IIAB server should unmount USB sticks/drives automagically.
 
-See "[Can teachers display their own content?](https://wiki.iiab.io/go/FAQ#Can_teachers_display_their_own_content%3F)" within our Frequently Asked Questions ([FAQ.IIAB.IO](http://FAQ.IIAB.IO)) and "[usb_lib README](https://github.com/iiab/iiab/blob/master/roles/usb_lib/README.rst)" for more info.
+See "[Can teachers display their own content?](https://wiki.iiab.io/go/FAQ#Can_teachers_display_their_own_content%3F)" within our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and "[usb_lib README](https://github.com/iiab/iiab/blob/master/roles/usb_lib/README.rst)" for more info.
 
 ## Remove Content
 
