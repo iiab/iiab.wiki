@@ -67,7 +67,7 @@ Here is the complete list of the steps required.  Some may already be done.
 
 3. While installing over Wi-Fi is possible, an Ethernet (live Internet) cable is **strongly recommended** during installation!
 
-   If you have no choice but to install over Wi-Fi, you can use use "sudo raspi-config" (on Raspberry Pi OS) **> Network Options > Wi-Fi** to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do "sudo reboot" and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
+   If you have no choice but to install over Wi-Fi, you can run `sudo raspi-config` (on Raspberry Pi OS) **> Network Options > Wi-Fi** to set the SSID and passphrase that will get you on the Internet (this happens in /etc/wpa_supplicant/wpa_supplicant.conf).  Then do `sudo reboot` and verify your Internet connection.<!--  REMEMBER: after you are completely done installing Internet-in-a-Box over Wi-Fi, you'll later need to run "sudo iiab-hotspot-on" to convert your Raspberry Pi's internal Wi-Fi to AP mode (i.e. Access Point, so it acts as a knowledge hotspot).  Of course if you do this prematurely, you'll need to run "iiab-hotspot-off" to recover your Wi-Fi connection to the Internet.-->
 
    _No matter what your OS, log into your machine with an attached monitor/keyboard or via ssh.  Before proceeding, verify your Internet connection by typing:_
 
@@ -220,7 +220,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 #### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
 
 * Install [OLPC OS 13.2.11](https://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
-* In **My Settings > Power** turn off **Automatic Power Management**
+* In **My Settings > Power**, turn off **Automatic Power Management**
 * Connect all the network interfaces and reboot
 * Install git and Ansible: (for dependencies)
 
