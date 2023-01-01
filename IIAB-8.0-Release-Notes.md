@@ -71,6 +71,39 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 - [ansible-core 2.14](https://github.com/ansible/ansible/blob/stable-2.14/changelogs/CHANGELOG-v2.14.rst#ansible-core-214-cmon-everybody-release-notes) as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[PR #3432](https://github.com/iiab/iiab/pull/3432)
 - "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[#3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
+### What might future versions bring?
+
+- "Fieldback" Community Analytics
+  - (1) Friendly for village librarians, (2) Actionable for IT implementers, (3) Thorough for education/medical researchers  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
+  - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
+  - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
+- IIAB out-of-box guided discovery
+  - Automatic installation of "Learning Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
+  - Updating & Versioning Infra for:
+    1. Learning Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
+    3. IIAB software (effectively point releases like 7.2.1?)
+  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>  
+  - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
+  - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
+  - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
+- Local Search Engine across most/all IIAB Content  <sub><sub>[#2429](https://github.com/iiab/iiab/issues/2429)</sub></sub>
+- For a more detailed list, see the [Internet-in-a-Box (IIAB) 8.1 Milestone](https://github.com/iiab/iiab/milestone/9)
+
+### Credits
+
+Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To serve One & All.
+
+Building on this software and designs contributed by Mohamad Abu-ElHaggag, Nzolantima Swasisa, Nathan Koops, Shanti Bhardwa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, Denis Lafontant, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
+
+_Not just in your own community &mdash; but by keeping in touch with our [global volunteer community network](https://internet-in-a-box.org/pages/contributing.html) ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
+
+<!--[[Many Contributors TBA](https://internet-in-a-box.org/pages/contributing.html)]-->
+
+Join our Thursday calls if you too can help: [MINUTES.IIAB.IO](http://MINUTES.IIAB.IO)
+
+Frequently Asked Questions: [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+
 ### Known Issues
 
 - JupyterHub and Calibre-Web require wheels / cryptography (and Rust >=1.48.0) which are currently missing from 32-bit Raspberry Pi OS, as of 2022-11-10: [PR #3421](https://github.com/iiab/iiab/pull/3421) [PR #3422](https://github.com/iiab/iiab/pull/3422)
