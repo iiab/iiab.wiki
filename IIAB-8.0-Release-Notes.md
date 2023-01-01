@@ -4,18 +4,17 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_ -->
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 8.0 was released on December 31, 2022 building on [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)) for DIY digital libraries in schools, clinics and communities across all corners of the planet.
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.0 was released December 31, 2022 ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)).  <!-- building on [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)) for DIY digital libraries in schools, clinics and communities across all corners of the planet. -->
 
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing it today:
+Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
+
+Install Internet-in-a-Box (IIAB) 8.0 using its [1-line installer](https://download.iiab.io/8.0) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY (Frequently Asked Questions at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) an amazing digital library for any school, clinic or community on this planet:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-<!--
-<p align="center">
-# 🍓 <b><a href=https://download.iiab.io>download.iiab.io</a></b> 🍓
-</p>
--->
-  <!--[download.iiab.io](https://download.iiab.io)-->
+**Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.5, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
+
+_The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
 
 ### About
 
