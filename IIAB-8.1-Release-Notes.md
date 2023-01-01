@@ -8,12 +8,11 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
 
-<p align="center">
-  <b><a href=https://download.iiab.io>download.iiab.io</a></b>
-  <!--[download.iiab.io](https://download.iiab.io)-->
-</p>
+# &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-Please [join us in making this major release happen!](https://internet-in-a-box.org/pages/contributing.html)
+Do you have great ideas for [helpful Internet-in-a-Box videos?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
+
+Please do connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### About
 
