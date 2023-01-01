@@ -205,7 +205,7 @@ WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
 Since 2021, IIAB can also be installed (experimentally) on Ubuntu on Raspberry Pi.
 
-Either way ([review the latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)).  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
+Either way, please review the [latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
 
 #### Mini PC's like Intel NUC and Gigabyte BRIX
 
