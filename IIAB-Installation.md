@@ -134,20 +134,22 @@ _This 1-line installer [requires](https://github.com/iiab/iiab/wiki/IIAB-Platfor
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
-**In general, beware ./iiab-install (formerly "./runansible") runs slowly (1) the 1st time you run it (2) if you permit your Raspberry Pi CPU to rise above 80C on a hot day without active ventilation (3) if you're using a slower/older SD card and/or (4) if you have a slow Internet connection.**
+**In general, beware ./iiab-install <!-- (formerly "./runansible") --> runs slowly (1) the 1st time you run it (2) if you permit your Raspberry Pi CPU to rise above 80C on a hot day without active ventilation (3) if you're using a slower/older SD card and/or (4) if you have a slow Internet connection.**
 
 Whereas subsequent runs (e.g. via **Admin Console > Configure > Install Configured Options**) run quickly, sometimes completing in as little as 5-to-10 minutes on a modern Raspberry Pi.
 
-<!--Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
+<!-- Similarly, if you want to help test CentOS, you might consider [improving on](https://github.com/iiab/iiab/issues/89) these 2 older recipes from 2017:
 
 ```
    https://download.iiab.io/6.2/x86/centos-load.txt
    https://github.com/iiab/iiab-factory/blob/master/curl-me
-```-->
+``` -->
 
-As explained in the above "curl" script, a reboot is generally necessary before IIAB becomes fully functional, e.g. to put Hostname change into effect, etc.
+<!-- As explained in the above "curl" script, -->
 
-**Please note that if you need to upgrade from a recent version, and it has been some time since you cloned IIAB, you may want to consider the following instead of a fresh install:** _(upgrades are at your own risk)_
+**A reboot is generally necessary before IIAB becomes fully functional, e.g. to put Hostname change into effect, etc.**
+
+<!-- Please note that if you need to upgrade from a recent version, and it has been some time since you cloned IIAB, you may want to consider the following instead of a fresh install: _(upgrades are at your own risk)_
 
 ```
    cd /opt/iiab/iiab/
@@ -157,7 +159,7 @@ As explained in the above "curl" script, a reboot is generally necessary before 
 
 Also At Your Own Risk: On Raspberry Pi OS, Ubuntu or Debian, download and install the latest security/package revisions by running `apt update` followed by `apt dist-upgrade` (might upgrade your kernel) and then rebooting &mdash; per the recommendations at https://wiki.iiab.io/go/Security (on CentOS, run `yum update` and on more recent versions of Fedora run `dnf upgrade`).
 
-_Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._
+_Please note that if SELinux was enabled it will be disabled and the server will reboot at the end of the install.  In that case the server may get a new IP address, usually one higher than the previous one.  The server may also disconnect during the install in which case you will need to reconnect in order to continue._ -->
 
 You can see the log of the last install by typing:
 
