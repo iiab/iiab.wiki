@@ -184,14 +184,14 @@ You will need tools to unpack or decompress these files and then burn/flash them
 For the latest, please also see "How do I back up, shrink & copy IIAB microSD cards?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 * Windows
-  * [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
-  * [Etcher](https://etcher.io) or [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) &mdash; burn/flash an image onto a microSD card
+  * [Raspberry Pi Imager](https://www.raspberrypi.com/software/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
+  * [Etcher](https://www.balena.io/etcher/) or [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) &mdash; burn/flash an image onto a microSD card
   * [7-Zip](https://www.7-zip.org) &mdash; unpacks compressed files of almost any kind
   * [FileZilla](https://filezilla-project.org) or [WinSCP](https://winscp.net) &mdash; if {SCP, FTP, FTPS, SFTP} are needed to download/upload
 
 * MacOS and Linux
   * [Raspberry Pi Imager](https://www.raspberrypi.com/software/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
-  * [Etcher](https://etcher.io) &mdash; burn/flash an image onto a microSD card
+  * [Etcher](https://www.balena.io/etcher/) &mdash; burn/flash an image onto a microSD card
   * [dd](https://www.linuxnix.com/what-you-should-know-about-linux-dd-command/) &mdash; command-line "data duplicator"
   * tar, unzip, gunzip, bzip2, xz &mdash; unpack compressed files & archives
 
