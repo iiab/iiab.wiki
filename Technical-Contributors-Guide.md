@@ -196,7 +196,7 @@ Contributions, field reports, and feature requests are welcome!
 
 ## Show Your Support
 
-Give a ⭐️ if you like this project!
+Give a ⭐️ (top-right of https://github.com/iiab/iiab) if you like this project!
 
 ## Acknowledgements
 
