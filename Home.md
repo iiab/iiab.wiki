@@ -28,7 +28,8 @@ Consider also IIAB's [global community videos](https://www.youtube.com/channel/U
 
 ## Past Releases
 
-* [Release Notes 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) - DRAFT
+* [Release Notes 8.1](https://github.com/iiab/iiab/wiki/IIAB-8.1-Release-Notes) - DRAFT
+* [Release Notes 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes) - December 31, 2022
 * [Release Notes 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) - December 31, 2021
 * [Release Notes 7.1](https://github.com/iiab/iiab/wiki/IIAB-7.1-Release-Notes) - June 6, 2020
 * [Release Notes 7.0](https://github.com/iiab/iiab/wiki/IIAB-7.0-Release-Notes) - September 30, 2019
