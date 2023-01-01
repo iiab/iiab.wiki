@@ -233,7 +233,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of December 2022, [ansible-core 2.14.1+ was recommended](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) &mdash; please verify Ansible's version number by running:_
+  _As of January 2023, [ansible-core 2.14.1+ was recommended](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
@@ -254,11 +254,11 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * From the iiab directory, run initial setup.  The XO will automatically reboot early in the install and must be restarted with "./iiab-install (formerly "./runansible") to complete the install process: (increases size of /tmp so installs will complete successfully)
 
-        ./iiab-install        (formerly "./runansible", try to rerun this if it fails!)
+        ./iiab-install        (try to rerun this if it fails!)
 
-## Configure the Server
+## Configure Your IIAB Server
 
-At this point you should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan, http://localhost or http://10.10.10.10 may instead be necessary.
+At this point you should be able to connect to [http://box](http://box) from a browser.  In certain cases http://box.lan, http://schoolserver.lan, http://localhost or http://10.10.10.10 may instead be needed.
 
 To begin configuring the server, connect to its Admin Console at [http://box.lan/admin](http://box.lan/admin) (username: **iiab-admin** password: **g0adm1n** -- note the numbers 0, 1).  In general, all default/initial passwords are documented at "What are the default passwords?" within: [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
@@ -266,7 +266,7 @@ This permits selection of options, services, languages, etc to permit additional
 
 Please click on the **Help** link to get detailed information on configuration options.
 
-_If you're new to the Admin Console, please read "What are the default passwords?" in [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_
+_If you're new to Admin Console, please read "What are the default passwords?" in [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_
 
 ### Server Security
 
@@ -296,7 +296,7 @@ Operator can select one of [three modes of operation](https://github.com/iiab/ii
    * **Gateway** - Issues IP addresses (dhcpd or similar), name lookup (DNS), firewall, local web page cache for faster retrieval the second time, content filtering to reduce porn (DansGuardian), and site "whitelists" if wanted.
    * **LAN Controller** (Local Area Network) - In this mode, the server configures clients with IP addresses (e.g. dhcpd - dynamic host configuration protocol), name resolution (defines "box" and "schoolserver" for all clients, etc).
 
-Based upon selection of the above mode in the Admin Console, IIAB's [network role](https://github.com/iiab/iiab/tree/master/roles/network) will attempt to set up network connections.  If "Appliance" mode is wanted, the network adapter will be set up. If "Gateway" is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector.  If "LAN Controller" is selected, any adapter found will be act as server to any clients that might ask to connect.
+Based upon selection of the above mode in the Admin Console, IIAB's [network role](https://github.com/iiab/iiab/tree/master/roles/network) will attempt to set up network connections.  If "Appliance" mode is wanted, the network adapter will be set up.  If "Gateway" is selected, and one of the adapters discovers that it is connected to a source of IP addresses, that adapter will be the internet, and the other the Wi-Fi connector.  If "LAN Controller" is selected, any adapter found will be act as server to any clients that might ask to connect.
 
 The IIAB installation attempts to determine the network topology based on the number and types of connections it discovers.  In general, it looks to see if there is a connection to a gateway and whether other wireless or wired connections are present.
 
@@ -322,23 +322,23 @@ WARNING: some of these Content Packs are quite large and you should pay attentio
 
 ### Add with Admin Console
 
-To begin, [log in](https://wiki.iiab.io/go/FAQ#What_are_the_default_passwords%3F) to the Admin Console (http://box.lan/admin), take the **Install Content** menu item, and view relevant **Help**.
+To begin, [log in](https://wiki.iiab.io/go/FAQ#What_are_the_default_passwords%3F) to your IIAB's Admin Console (http://box.lan/admin), click **Install Content**, and view relevant **Help**.
 
 #### ZIM Files
 
 ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs, generally prepared by https://kiwix.org.  They include Wikipedia, Wiktionary, TED Talks, and many other educational/reference materials in multiple languages.  Download and install these as follows:
 
-1. Within **Admin Console > Install Content**, hit button **Refresh Kiwix Catalog** to update your list of available ZIMs with the very latest from Kiwix.org.
+1. Within **Admin Console > Install Content**, hit button **Refresh Kiwix Catalog** to update your list of available ZIM files with the very latest from Kiwix.org.
 
-2. Within **Install Content**, click **Get ZIM Files from Kiwix**.  Before making your selection of ZIM Content Packs, use buttons **Select Languages > More Languages** to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
+2. Within **Install Content**, click **Get ZIM Files from Kiwix**.  Before making your selection of ZIM files, use buttons **Select Languages > More Languages** to be sure you're viewing all relevant choices, in many more languages than just {English, Spanish, French, Portuguese, Arabic and Hindi}.
 
-3. Carefully finalize your selection of ZIM Content Packs, among the many choices.  _Avoid downloading/installing more than 10 at once!_
+3. Carefully finalize your selection of ZIM files, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
 4. Hit button **Install Selected ZIMs** to begin downloading and installing them onto your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) while it's working!_
 
-5. Monitor progress within **Admin Console > Utilities > **Display Job Status**.  Each ZIM spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIMs, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
+5. Monitor progress within **Admin Console > Utilities > **Display Job Status**.  Each ZIM file spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIM files, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
 
-WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM failed to install its index) where you need to run **Admin Console > Install Content > **Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
+WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM file failed to install its index) where you need to run **Admin Console > Install Content > **Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
 
 Reminder: you can always click **Help** near the top-right on any page within IIAB's Admin Console, then click on help section **Install Content**.
 
