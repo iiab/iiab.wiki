@@ -177,7 +177,7 @@ If you want to install a [pre-built disk image (ISO file, .img file or similar)]
 
 In general the process of using one of these files ([summarized here](https://github.com/iiab/iiab/wiki/Raspberry-Pi-IIAB-Images)) is to download it to a separate computer and then write it to storage media for the target machine.  What happens next depends on the specific file downloaded.
 
-You will need tools to unpack or decompress these files and then burn/flash them to portable media.  On Windows you can download the graphical tools listed below.  On MacOS and Linux you also have the option to use powerful command-line tools (like dd) that come with the OS.-->
+You will need tools to unpack or decompress these files and then burn/flash them to portable media.  On Windows you can download the graphical tools listed below.  On macOS and Linux you also have the option to use powerful command-line tools (like dd) that come with the OS.-->
 
 #### Tools
 
@@ -189,7 +189,7 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
   * [7-Zip](https://www.7-zip.org) &mdash; unpacks compressed files of almost any kind
   * [FileZilla](https://filezilla-project.org) or [WinSCP](https://winscp.net) &mdash; if {SCP, FTP, FTPS, SFTP} are needed to download/upload
 
-* MacOS and Linux
+* Linux and macOS
   * [Raspberry Pi Imager](https://www.raspberrypi.com/software/) &mdash; friendly way to burn/flash an image, directly from the Internet to your microSD card
   * [Etcher](https://www.balena.io/etcher/) &mdash; burn/flash an image onto a microSD card
   * [dd](https://www.linuxnix.com/what-you-should-know-about-linux-dd-command/) &mdash; command-line "data duplicator"
@@ -205,7 +205,7 @@ WARNING: IIAB DOES NOT SUPPORT THE NOOBS OS!
 
 Since 2021, IIAB can also be installed (experimentally) on Ubuntu on Raspberry Pi.
 
-Either way, please review the [latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
+**Either way, please review the [latest OS recommendations!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)**  Then, after you've installed your chosen OS, proceed to install IIAB from https://download.iiab.io
 
 #### Mini PC's like Intel NUC and Gigabyte BRIX
 
@@ -219,7 +219,7 @@ Note that these images will write two partitions to a USB stick (thumb drive).  
 
 Finally, while these images have been developed on the Intel NUC, they may well work on other Intel machines too (do let us know!)
 
-#### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
+<!-- #### Installation on OLPC XO laptops is not fully supported with release-6.2+, due to lack of time to test the following general strategy:
 
 * Install [OLPC OS 13.2.11](https://wiki.laptop.org/go/Release_notes/13.2.11) or similar onto the XO laptop
 * In **My Settings > Power**, turn off **Automatic Power Management**
@@ -254,7 +254,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
 * From the iiab directory, run initial setup.  The XO will automatically reboot early in the install and must be restarted with "./iiab-install (formerly "./runansible") to complete the install process: (increases size of /tmp so installs will complete successfully)
 
-        ./iiab-install        (try to rerun this if it fails!)
+        ./iiab-install        (try to rerun this if it fails!) -->
 
 ## Configure Your IIAB Server
 
@@ -334,11 +334,11 @@ ZIM files (ZIMs) are compressed and indexed (rapidly searchable) Content Packs, 
 
 3. Carefully finalize your selection of ZIM files, among the many choices.  _Avoid downloading/installing more than 10 at once!_
 
-4. Hit button **Install Selected ZIMs** to begin downloading and installing them onto your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) while it's working!_
+4. Click button **Install Selected ZIMs** to begin downloading and installing them onto your server.  _This can take a very long time, during which time your server may appear unresponsive (within the first hour especially) while it's working!_
 
-5. Monitor progress within **Admin Console > Utilities > **Display Job Status**.  Each ZIM file spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIM files, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
+5. Monitor progress within **Admin Console > Utilities > Display Job Status**.  Each ZIM file spawns 3 jobs which (1) download, (2) unzip, then (3) move the pieces into position within /library/zims/content and /library/zims/index.  In the past, after installing ZIM files, you also needed to run "iiab-make-kiwix-lib; systemctl restart kiwix-serve" &mdash; but this is no longer necessary since IIAB/XSCE 6.2.
 
-WARNING: there are certain situations (particularly if you've removed a ZIM from /library/zims, e.g. to clean house or when a malformed ZIM file failed to install its index) where you need to run **Admin Console > Install Content > **Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIMs you truly have installed (and which others are truly downloadable!)
+WARNING: there are certain situations (particularly if you've removed a ZIM file from /library/zims/content, e.g. to clean house or when a malformed ZIM file failed to install its index) where you need to run **Admin Console > Install Content > Restart Kiwix Server**.  This will fix the listing within the above "Get ZIM Files from Kiwix" downloader, so it correctly shows which ZIM files you truly have installed (and which others are truly downloadable!)
 
 Reminder: you can always click **Help** near the top-right on any page within IIAB's Admin Console, then click on help section **Install Content**.
 
