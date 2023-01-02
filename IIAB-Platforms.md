@@ -6,7 +6,7 @@ Read the [partition scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#dis
 
 Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://download.iiab.io) will add the packages you need.
 
-1) **Please choose one of these 4 GNU/Linux OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F))_
+1) **PLEASE CHOOSE ONE OF THESE 4 GNU/LINUX OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F))_
 
    * Raspberry Pi OS
      * [Raspberry Pi OS "Bullseye" (64-bit)](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) ([ANNC](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) works on Raspberry Pi Zero 2 W, 3, 3 B+, 4 and 400.  It's available in a [Lite (headless)](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) version or [with desktop](https://downloads.raspberrypi.org/raspios_arm64/images/), and has come a long way since its [2020-05-28 beta](https://www.raspberrypi.org/forums/viewtopic.php?t=275370).
@@ -48,7 +48,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * [Debian 11 (Bullseye)](https://www.debian.org/releases/bullseye/), as was released [2021-08-14](https://www.debian.org/News/2021/20210814) ([download](https://www.debian.org/download), <!-- (https://www.debian.org/releases/bullseye/debian-installer/) --> [release notes](https://www.debian.org/releases/bullseye/amd64/release-notes/)).  <!--is "fully frozen" since [2021-07-17](https://lists.debian.org/debian-devel-announce/2021/07/msg00002.html) and its final release is scheduled for [2021-08-14](https://release.debian.org/).  Please try a [daily build](http://cdimage.debian.org/cdimage/daily-builds/daily/arch-latest/amd64/) for amd64:--> <!--(1) Prior to the OS's final release, you might need to add the line `VERSION_ID="11"` to `/etc/os-release` (2) That should do it, but additional-->  Install tips are at [PR #2582](https://github.com/iiab/iiab/pull/2582) (since Oct 2020) and [#2749](https://github.com/iiab/iiab/issues/2749) (since Apr 2021).
      * _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._
 
-2) The following OS's are theoretically possible, but may require extensive babysitting to get right: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L92) Lines 59-92 if necessary)_
+2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L92) Lines 59-92 if necessary)_
 
    * [Ubuntu 22.10 (Kinetic Kudu)](https://www.omgubuntu.co.uk/2022/08/ubuntu-22-10-release-new-features) ([release notes](https://discourse.ubuntu.com/t/kinetic-kudu-release-notes/27976)) was released [2022-10-20](https://wiki.ubuntu.com/Releases#Current) for [PC (amd64)](https://releases.ubuntu.com/22.10/), and more experimentally for [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
      * 2022-10-24 INSTALL TIPS: [#3343](https://github.com/iiab/iiab/issues/3343) [#3408](https://github.com/iiab/iiab/issues/3408)
@@ -71,7 +71,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _At Your Own Risk!_
 
-3) The following OS's are **no longer recommended** at this time: _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L92) Lines 59-92 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L92) Lines 59-92 if necessary)_
 
    * [Ubuntu 20.04.5+](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (amd64)](https://releases.ubuntu.com/20.04/), or more experimentally on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
      * REQUIRED: Manually revert `plocate` to `mlocate` in `/opt/iiab/iiab/roles/2-common/tasks/packages.yml` [#3365](https://github.com/iiab/iiab/pull/3365) [#3377](https://github.com/iiab/iiab/pull/3377)
