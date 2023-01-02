@@ -88,7 +88,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
   - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
   - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
 - Local Search Engine across most/all IIAB Content  <sub><sub>[#2429](https://github.com/iiab/iiab/issues/2429)</sub></sub>
-- For a more detailed list, see the [Internet-in-a-Box (IIAB) 8.1 Milestone](https://github.com/iiab/iiab/milestone/9)
+- See also the [Internet-in-a-Box (IIAB) 8.1 Milestone](https://github.com/iiab/iiab/milestone/9)
 
 ### Credits
 
