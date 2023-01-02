@@ -16,13 +16,13 @@ Install Internet-in-a-Box (IIAB) 8.0 using its [1-line installer](https://downlo
 
 _The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
 
-### About
+<!-- ### About
 
 Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and the very best of the World’s Free Knowledge (Wikipedia, Khan Academy, OpenStreetMap, E-Books, etc) to those who are burning for learning — but just happen to be offline.
 
 Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
 
-**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?_**
+**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?_** -->
 
 ### What's New?
 
