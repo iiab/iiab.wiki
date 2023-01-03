@@ -61,7 +61,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit).
 2. If your Raspberry Pi is ["headless"](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) (i.e. doesn't have an attached screen) you need to [set up its username and password in advance](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-a-user) within `userconf.txt` on the boot partition of the microSD card.
    - If so, also pre-enable [ssh](https://www.baeldung.com/cs/ssh-intro) by placing a [file named `ssh` without any extension](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server), onto the boot partition of the microSD card.
-   - Or use Raspberry Pi Imager's Advanced Options (gear button in the bottom-right) to pre-configure all these files onto your microSD card automatically!
+   - Or use [Raspberry Pi Imager's](https://www.raspberrypi.com/software/) Advanced Options (gear button in the bottom-right) to pre-configure both above files onto your microSD card automatically!
 3. Insert the microSD card into the Raspberry Pi and turn it on.
 4. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
    - If an Ethernet cable is not possible, and your Raspberry Pi doesn't have an attached screen, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) in advance (similar to Step 2. above).
