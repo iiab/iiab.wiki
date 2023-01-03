@@ -7,6 +7,8 @@ An IIAB can be built using an old laptop or PC, but more commonly is built using
 * [Raspberry Pi Beginner's Guide](https://magazines-attachments.raspberrypi.org/books/full_pdfs/000/000/038/original/BeginnersGuide-4thEd-Eng_v2.pdf) (4th Edition, 2020, 248 pages, 34 MB)
 * [Raspberry Pi User Guide](https://archive.org/15/items/other_doc/other_doc.pdf) (4th Edition, 2016, 315 pages, 29 MB)
 
+Check out our [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide) to get moving quickly!
+
 Read about [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) for a high-level system view.
 
 See [IIAB Platforms](https://github.com/iiab/iiab/wiki/IIAB-Platforms) for more OS and hardware choices, as well as the [partitioning scheme](https://github.com/iiab/iiab/wiki/IIAB-Platforms#disk-partitioning).
