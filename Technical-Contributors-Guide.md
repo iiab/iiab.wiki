@@ -9,7 +9,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 # :bookmark_tabs: Table of Contents
 
-1. [Before You Begin](#googles-before-you-begin)
+1. [Before You Begin](#goggles-before-you-begin)
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
@@ -194,7 +194,7 @@ Please post bug reports and feature requests to GitHub here:
 
 https://github.com/iiab/iiab/issues _(click **New issue**)_
 
-## :man_mechanic: Contributing
+## :mechanic: Contributing
 
 Contributions, field reports, and feature requests are welcome!
 
