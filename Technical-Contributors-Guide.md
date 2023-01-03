@@ -7,28 +7,28 @@ This document is a step-by-step guide on how to install and get to know [Interne
 ### **_A small compassionate act enlarges the scope of community ~ Mary Anne Radmacher_**
 <!--## **_Tolerance is the first principle of community; it is the spirit which conserves the best that all men think. - Helen Keller_**-->
 
-# Table of Contents
+# :bookmark_tabs: Table of Contents
 
-1. [Before You Begin](#before-you-begin)
+1. [Before You Begin](#googles-before-you-begin)
 2. [Requirements](#hammer-requirements)
 3. [Getting Started Examples](#construction_worker-getting-started-examples)
    1. [Install IIAB on Raspberry Pi](#install-iiab-on-raspberry-pi)
    2. [Install IIAB on an old laptop/PC](#install-iiab-on-an-old-laptoppc)
    3. [Install IIAB on a Virtual Machine](#install-iiab-on-a-virtual-machine)
-4. [Understanding Ansible](#understanding-ansible)
-5. [Low-Bandwidth Screen Sharing](#low-bandwidth-screen-sharing)
-6. [Report a Bug](#report-a-bug)
-7. [Contributing](#contributing)
-8. [Show Your Support](#show-your-support)
+4. [Understanding Ansible](#female_detective-understanding-ansible)
+5. [Low-Bandwidth Screen Sharing](#technologist-low-bandwidth-screen-sharing)
+6. [Report a Bug](#bowtie-report-a-bug)
+7. [Contributing](#mechanic_contributing)
+8. [Show Your Support](#open_hands-show-your-support)
 9. [Acknowledgements](#acknowledgements)
 
-## Before You Begin
+## :goggles: Before You Begin
 
 IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86_64 PC/laptop. Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB microSD card. 
 
-Also consider installing IIAB on an x86_64 PC/laptop or VM (Virtual Machine), e.g. for testing purposes. On PC-like hardware especially (x86_64) note the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.
+Also consider installing IIAB on an x86_64 PC/laptop or VM (Virtual Machine), e.g. for testing purposes. On PC-like hardware, in particular, (x86_64), refer to the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.
 
 Please avoid Docker, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
 
@@ -115,7 +115,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    6. Reboot by running: `sudo reboot`
 5. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
-## Understanding Ansible
+## :female_detective: Understanding Ansible
 
 IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
 
@@ -167,7 +167,7 @@ Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB
 
 For details on how IIAB installs the very latest Ansible, see: [/opt/iiab/iiab/scripts/iiab](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 
-## Low-Bandwidth Screen Sharing
+## :technologist: Low-Bandwidth Screen Sharing
 
 Live collaboration with developing countries over low-bandwidth connections is possible!
 
@@ -188,19 +188,19 @@ Instructions:
    - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) during future screen sessions, run: `echo "defshell -bash" >> ~/.screenrc`
 6. If you want to end the screen sharing session for everyone, run: `exit`
 
-## Report a Bug
+## :bowtie: Report a Bug
 
 Please post bug reports and feature requests to GitHub here:
 
 https://github.com/iiab/iiab/issues _(click **New issue**)_
 
-## Contributing
+## :man_mechanic: Contributing
 
 Contributions, field reports, and feature requests are welcome!
 
 **_Please also see ["How can I help?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and consider [contacting us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directly, Thanks!_**
 
-## Show Your Support
+## :open_hands: Show Your Support
 
 Give a ⭐️ (top-right of https://github.com/iiab/iiab) if you like this project!
 
