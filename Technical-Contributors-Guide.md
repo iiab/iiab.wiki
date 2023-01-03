@@ -18,7 +18,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 4. [Understanding Ansible](#female_detective-understanding-ansible)
 5. [Low-Bandwidth Screen Sharing](#technologist-low-bandwidth-screen-sharing)
 6. [Report a Bug](#bowtie-report-a-bug)
-7. [Contributing](#mechanic_contributing)
+7. [Contributing](#mechanic-contributing)
 8. [Show Your Support](#open_hands-show-your-support)
 9. [Acknowledgements](#acknowledgements)
 
