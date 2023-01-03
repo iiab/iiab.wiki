@@ -204,7 +204,7 @@ Contributions, field reports, and feature requests are welcome!
 
 ## :open_hands: Show Your Support
 
-Give a ⭐️ (top-right of https://github.com/iiab/iiab) if you like this project!
+Give a ⭐️ (top of https://github.com/iiab/iiab) if you like this project!
 
 ## Acknowledgements
 
