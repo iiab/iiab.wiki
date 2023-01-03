@@ -64,14 +64,15 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    - If an Ethernet cable is not possible, and your Raspberry Pi doesn't have an attached screen, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi).
 4. [Enable ssh](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server) on your Raspberry Pi if you'll be using an [ssh](https://www.baeldung.com/cs/ssh-intro) remote connection to your Raspberry Pi (instead of an attached screen and keyboard).
    - If so, figure out your Raspberry Pi's IP Address (e.g. on your home's network).  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also excellent!)
-5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
+5. If your Raspberry Pi is headless, also set up file [userconf.txt that needs to contain string username:encryptedpassword](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server)
+6. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl iiab.io/install.txt | bash`
    3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
    4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk/temperature and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/9c9af77f1d5353ababcf443771ee0028170124c4/iiab#L579-L605).  See also: [How to Find your [IIAB's] IP Address.](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address)
    6. Reboot by running: `sudo reboot`
-6. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
+7. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
 ### Install IIAB on an old laptop/PC
 <!--(or another Linux OS with a graphical desktop)-->
