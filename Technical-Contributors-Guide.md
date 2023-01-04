@@ -58,22 +58,22 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ### Install IIAB on Raspberry Pi
 
-1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit).
-2. If your Raspberry Pi is ["headless"](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) (i.e. doesn't have an attached screen) you need to [set up its username and password in advance](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-a-user) within `userconf.txt` on the boot partition of the microSD card.
-   - If so, also pre-enable [ssh](https://www.baeldung.com/cs/ssh-intro) by placing a [file named `ssh` without any extension](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server), onto the boot partition of the microSD card.
-   - Or use [Raspberry Pi Imager's](https://www.raspberrypi.com/software/) Advanced Options (gear button in the bottom-right) to pre-configure both above files onto your microSD card automatically!
-3. Insert the microSD card into the Raspberry Pi and turn it on.
-4. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
-   - If an Ethernet cable is not possible, and your Raspberry Pi doesn't have an attached screen, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) in advance (similar to Step 2. above).
-5. If your Raspberry Pi is headless, figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also excellent!)
-6. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
+1. Install [Raspberry Pi OS](https://www.raspberrypi.com/software/) onto a microSD card using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit):
+   - **_EAST WAY:_** Do this with [Raspberry Pi Imager's](https://www.raspberrypi.com/software/) **Advanced Options (gear button in the bottom-right)** to pre-configure your microSD card: (1) Create a username and password (2) Enable ssh (3) IF AN ETHERNET CABLE (to the Internet) IS NOT AVAILABLE FOR YOUR Raspberry Pi, then also enter a valid Wi-Fi SSID and password.
+   - MANUAL ALTERNATIVE FOR (1): If your Raspberry Pi is ["headless"](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) (i.e. doesn't have an attached screen) you need to [set up its username and password in advance](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-a-user) within `userconf.txt` on the boot partition of the microSD card.
+   - MANUAL ALTERNATIVE FOR (2): If your Raspberry Pi is "headless", pre-enable [ssh](https://www.baeldung.com/cs/ssh-intro) by placing a [file named `ssh` without any extension](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server), onto the boot partition of the microSD card.
+   - MANUAL ALTERNATIVE FOR (3): IF AN ETHERNET CABLE (to the Internet) IS NOT AVAILABLE FOR YOUR Raspberry Pi, you can set up [wpa_supplicant.conf for headless WiFi](https://www.raspberrypi.com/documentation/computers/configuration.html#setting-up-a-headless-raspberry-pi) in advance.
+2. Insert the microSD card into the Raspberry Pi and turn it on.
+3. Connect your Raspberry Pi to the Internet, using Ethernet or WiFi.
+4. If your Raspberry Pi is headless, figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also excellent!)
+5. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh pi@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl iiab.io/install.txt | bash`
    3. Follow the on-screen instructions carefully!  Read ["What services (IIAB apps) are suggested during installation?"](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) if you want to know more about (1) SMALL, (2) MEDIUM and (3) LARGE-sized IIAB installs.
    4. You might need to run `sudo iiab` several times, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk/temperature and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    5. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/9c9af77f1d5353ababcf443771ee0028170124c4/iiab#L579-L605).  See also: [How to Find your [IIAB's] IP Address.](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address)
    6. Reboot by running: `sudo reboot`
-7. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
+6. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
 ### Install IIAB on an old laptop/PC
 <!--(or another Linux OS with a graphical desktop)-->
