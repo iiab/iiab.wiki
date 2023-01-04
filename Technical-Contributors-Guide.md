@@ -64,7 +64,8 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    - MANUAL ALTERNATIVE FOR (2): If your Raspberry Pi is "headless", pre-enable ssh by placing a [file named `ssh` without any extension](https://www.raspberrypi.com/documentation/computers/remote-access.html#enabling-the-server), onto the boot partition of the microSD card.
    - MANUAL ALTERNATIVE FOR (3): IF AN ETHERNET CABLE (to the Internet) IS NOT AVAILABLE FOR YOUR Raspberry Pi, you can set up [wpa_supplicant.conf for headless Wi-Fi](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2) in advance.
 2. Insert the microSD card into the Raspberry Pi and turn it on.
-3. Connect your Raspberry Pi to the Internet using an Ethernet cable if possible!  (If that's impossible, use Wi-Fi instead.)
+3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible (this allows an internal IIAB hotspot to be set up without confusion!)
+   - If Ethernet is impossible in your situation, use Wi-Fi instead (to connect your Raspberry Pi to the Internet).
    - If your Raspberry Pi is "headless", figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["How to Find your [IIAB's] IP Address"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also excellent!)
 4. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh username@192.168.0.x`).  Then run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
