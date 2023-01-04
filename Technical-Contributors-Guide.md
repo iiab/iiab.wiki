@@ -199,7 +199,7 @@ https://github.com/iiab/iiab/issues _(click **New issue**)_
 
 ## :mechanic: Contributing
 
-Contributions, field reports, and feature requests are welcome!
+Contributions, field reports, and feature requests are WELCOME !
 
 **_Please also see ["How can I help?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and consider [contacting us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directly, Thanks!_**
 
