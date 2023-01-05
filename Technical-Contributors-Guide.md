@@ -40,7 +40,7 @@ Or if you're impatient, have a Raspberry Pi handy, and don't mind older software
 
 Conversely if you're a traditionalist, you can install IIAB [step-by-step from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
-Regardless: after IIAB software is installed, please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
+_Regardless:_ after IIAB software is installed, please be patient when downloading content over a slow Internet connection, which can sometimes take many hours indeed!
 
 ## :hammer: Requirements
 
