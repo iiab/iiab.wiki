@@ -1,4 +1,9 @@
 * [Frequently Asked Questions](https://wiki.iiab.io/go/FAQ)
+* [Technical Contributors Guide](./Technical-Contributors-Guide)
+* Raspberry Pi Images
+  * [Summary](./Raspberry-Pi-Images:-Summary)
+  * [Installation](./Raspberry-Pi-Images:-Installation)
+  * [Features](./Raspberry-Pi-Images:-Features)
 * IIAB Tech Docs
   * [Platforms (OS's)](./IIAB-Platforms)
   * [Installation](./IIAB-Installation)
@@ -7,11 +12,6 @@
   * [Menuing](./IIAB-Menuing)
   * [Maps](./IIAB-Maps)
   * [Architecture](./IIAB-Architecture)
-  * [Contributors Guide](./Technical-Contributors-Guide)
-* Raspberry Pi Images
-  * [Summary](./Raspberry-Pi-Images:-Summary)
-  * [Installation](./Raspberry-Pi-Images:-Installation)
-  * [Features](./Raspberry-Pi-Images:-Features)
 * Release Notes
   * [8.1 - DRAFT](./IIAB-8.1-Release-Notes)
   * [8.0 - Dec 31, 2022](./IIAB-8.0-Release-Notes)
