@@ -2,11 +2,11 @@
 
 <!--**_APOLOGIES THIS PAGE IS A BIT STALE AS [OS'S ARE CHANGING](https://github.com/iiab/iiab/issues/823) THEIR [WIFI FIRMWARES](https://github.com/raspberrypi/firmware/issues/1403) RECENTLY!_**
 
-**_UPDATES EMERGING @ https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary_**
+**_UPDATES EMERGING @ https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary_**
 
 **_THIS PAGE SHOULD BE REFINED FOR 2022!_**-->
 
-If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images:-Summary).
+If you want to quickly install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org/) onto a Raspberry Pi, please start by reading [IIAB Images for Raspberry Pi](./Raspberry-Pi-Images-~-Summary).
 
 The pros and cons of different OS's (below) serve as a supplement to the above.
 
