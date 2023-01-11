@@ -49,7 +49,7 @@ There are basically three ways to install IIAB software:
 
    1. **_Strongly Recommended in 2023: use our new [1-line installer script](https://download.iiab.io/) which does essentially everything!_**
    2. Do everything from scratch, manually, following the instructions below.
-   3. Take a short cut if you have access to an [IIAB "image" file](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary#iiab-images-for-raspberry-pi) from someone else who did everything from scratch, or at least some of the steps.  <!-- Here are some [older suggestions](http://tinyurl.com/iiabimages) on how to create short cut image files, towards helping others. -->
+   3. Take a short cut if you have access to an [IIAB "image" file](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) from someone else who did everything from scratch, or at least some of the steps.  <!-- Here are some [older suggestions](http://tinyurl.com/iiabimages) on how to create short cut image files, towards helping others. -->
 
 The _advantage_ of doing everything from scratch is that you will get exactly what you want, and learn about the inner workings of Internet-in-a-Box.  (The _disadvantage_ is that it's more work!)
 
@@ -171,7 +171,7 @@ You can see the log of the last install by typing:
 
 ### Take a Short Cut
 
-If you want to install a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) onto a Raspberry Pi microSD card, follow these instructions: https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary
+If you want to install a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) onto a Raspberry Pi microSD card, follow these instructions: https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary
 
 <!--This step applies if you've been given a [pre-built disk image (ISO file, .img file or similar)](https://archive.org/search.php?query=iiab%20.img&sort=-publicdate) for a particular configuration and even content i.e. if everything from the steps listed above has already been completed for you.
 
