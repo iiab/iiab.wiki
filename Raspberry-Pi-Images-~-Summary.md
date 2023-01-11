@@ -10,11 +10,11 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 To install [IIAB 8.0 Preview 4](https://github.com/iiab/iiab/releases) from 2022-12-02:
 
-1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) onto your favorite Windows, macOS, or Linux computer.
+1. [Install Raspberry Pi Imager](./Raspberry-Pi-Images-~-Installation) onto your favorite Windows, macOS, or Linux computer.
 
 2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $5-10)._
 
-3. Run **`rpi-imager --repo http://iiab.io/fast.json`**  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images:-Installation) doc) then:-->
+3. Run **`rpi-imager --repo http://iiab.io/fast.json`**  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](./Raspberry-Pi-Images-~-Installation) doc) then:-->
 
    1. Click **CHOOSE OS** to pick an IIAB image.  <!--2. Pick 1 of the 3 choices in the table below.-->
 
@@ -34,7 +34,7 @@ To install [IIAB 8.0 Preview 4](https://github.com/iiab/iiab/releases) from 2022
 
 <!--## Detailed Instructions <!--Steps to Install an Image on a Raspberry Pi-->
 
-<!--1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images:-Installation)-->
+<!--1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](./Raspberry-Pi-Images-~-Installation)-->
 
 
 <!--3. Run `rpi-imager --repo http://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.-->  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
@@ -78,7 +78,7 @@ To install [IIAB 8.0 Preview 4](https://github.com/iiab/iiab/releases) from 2022
 
 ## IIAB Image Choices
 
-Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images:-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
+Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](./Raspberry-Pi-Images-~-Features) <!--Image Choices: [For more information — Which Image is for Me?]-->
 
 | OS | [IIAB Apps](https://wiki.iiab.io/go/FAQ#What_services_%28IIAB_apps%29_are_suggested_during_installation%3F) | Size | MAX WI-FI CLIENTS ([OS's are changing](https://github.com/iiab/iiab/issues/823#issuecomment-662285202) their [Wi-Fi firmwares](https://github.com/raspberrypi/firmware/issues/1403); see [#3103](https://github.com/iiab/iiab/pull/3103)) | Features |
 | :--- | :--- | :--- | :--- | :--- |
