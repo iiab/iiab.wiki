@@ -1,9 +1,9 @@
 * [Frequently Asked Questions](https://wiki.iiab.io/go/FAQ)
 * [Technical Contributors Guide](./Technical-Contributors-Guide)
 * Raspberry Pi Images
-  * [Summary](./Raspberry-Pi-Images:-Summary)
-  * [Installation](./Raspberry-Pi-Images:-Installation)
-  * [Features](./Raspberry-Pi-Images:-Features)
+  * [Summary](./Raspberry-Pi-Images-~-Summary)
+  * [Installation](./Raspberry-Pi-Images-~-Installation)
+  * [Features](./Raspberry-Pi-Images-~-Features)
 * IIAB Tech Docs
   * [Platforms (OS's)](./IIAB-Platforms)
   * [Installation](./IIAB-Installation)
