@@ -24,7 +24,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 ## :goggles: Before You Begin
 
-IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as [Raspberry Pi OS, Ubuntu, Debian, Linux Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as Raspberry Pi OS, Ubuntu, Debian, Linux Mint &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400 or an x86_64 PC/laptop. Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB microSD card. 
 
@@ -45,7 +45,7 @@ _Regardless:_ after IIAB software is installed, please be patient when downloadi
 ## :hammer: Requirements
 
 * Hardware: A $35+ Raspberry Pi, or a fresh x86_64 laptop/PC/VM
-* OS: A very recent version of Raspberry Pi OS, Ubuntu, Linux Mint or Debian
+* OS: A [very recent](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) version of [Raspberry Pi OS, Ubuntu, Debian or Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
 * A [basic understanding of Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) will help!
 <!--* A Text Editor like [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
