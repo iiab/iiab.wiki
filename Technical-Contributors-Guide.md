@@ -36,7 +36,7 @@ In all cases, check out [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and the HOW-T
 
 _To begin, most people should use IIAB's 1-line installer to get the very latest, from: https://download.iiab.io_
 
-Or if you're impatient, have a Raspberry Pi handy, and don't mind older software, [install an IIAB image](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images:-Summary) direct to a microSD card (that is immediately insertable into almost any Raspberry Pi).
+Or if you're impatient, have a Raspberry Pi handy, and don't mind older software, [install an IIAB image](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary) direct to a microSD card (that is immediately insertable into almost any Raspberry Pi).
 
 Conversely if you're a traditionalist, you can install IIAB [step-by-step from scratch](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
