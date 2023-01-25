@@ -77,11 +77,11 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 
 ### Bluetooth
 
-[2022-11-23: JV will help fill this out.]
+[ Let the experts figure it out.]
 
 ## NetworkManager
 
-[2022-11-23: JV will help fill this out.]
+[ Let the experts figure it out.]
 
 ## Common Customizations
 
