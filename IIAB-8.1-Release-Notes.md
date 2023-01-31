@@ -21,3 +21,11 @@ Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box
 Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
 
 **_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 Raspberry Pi 4 computer, starting today?_**
+
+### Known Issues
+
+- Munin might not start (until reboot?) during IIAB installs on recent OS's like Ubuntu 23.04 and Debian 12: [#3434](https://github.com/iiab/iiab/issues/3434)
+- JupyterHub and Calibre-Web require wheels / cryptography (and Rust >=1.48.0) which are currently missing from 32-bit Raspberry Pi OS, as of 2022-11-10: [PR #3421](https://github.com/iiab/iiab/pull/3421) [PR #3422](https://github.com/iiab/iiab/pull/3422)
+- The [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command doesn't cleanly recognize Wi-Fi routers (or Access Points) that you attach to IIAB with an Ethernet cable, with recent OS's like [Ubuntu 22.04](https://github.com/iiab/iiab/wiki/IIAB-Platforms).  Manual workarounds can help: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
+- Lokole (rural/offline email) may need to be installed "twice" as explained at: [#2833 (comment)](https://github.com/iiab/iiab/issues/2833#issuecomment-931559600).  Lokole's requirements.txt file needs to be updated upstream ([ascoderu/lokole#585](https://github.com/ascoderu/lokole/issues/585)), so in the meantime IIAB has implemented a temporary workaround patch ([PR #3149](https://github.com/iiab/iiab/pull/3149)).  See also: [PR ascoderu/lokole#593](https://github.com/ascoderu/lokole/pull/593) [PR #3276](https://github.com/iiab/iiab/pull/3276)
+- A few residual issues may remain at: https://github.com/iiab/iiab/milestone/8
