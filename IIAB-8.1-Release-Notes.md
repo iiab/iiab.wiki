@@ -45,7 +45,6 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 - [PHP 8.2](https://www.php.net/releases/8.1/en.php) preliminary support, e.g. for 2023 OS's like Debian 12 Bookworm and Ubuntu 23.10  <sub><sub>[PR #3470](https://github.com/iiab/iiab/pull/3470)</sub></sub>
 - [phpMyAdmin 5.2.1](https://www.phpmyadmin.net/news/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL  <sub><sub>[PR #3474](https://github.com/iiab/iiab/pull/3474)
 - [ansible-core 2.14](https://github.com/ansible/ansible/blob/stable-2.14/changelogs/CHANGELOG-v2.14.rst#ansible-core-214-cmon-everybody-release-notes) as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[PR #3459](https://github.com/iiab/iiab/pull/3459)
-- "Power Off" button is properly concealed for schools that do not want disruption  <sub><sub>[#3109](https://github.com/iiab/iiab/issues/3109)</sub></sub>
 
 ### Known Issues
 
