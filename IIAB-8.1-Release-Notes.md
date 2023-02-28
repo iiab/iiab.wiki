@@ -45,7 +45,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 - [Node.js 19](https://nodejs.org/en/blog/announcements/v19-release-announce/) ([changelog](https://nodejs.org/en/blog/)) <!-- https://nodejs.org/en/blog/release/ --> preliminary support, with Node.js 20 support coming [later in 2023](https://nodejs.dev/en/about/releases/)  <sub><sub>[PR #3466](https://github.com/iiab/iiab/pull/3466)</sub></sub>
 - [PHP 8.2](https://www.php.net/releases/8.1/en.php) preliminary support, e.g. for 2023 OS's like Debian 12 Bookworm and Ubuntu 23.10  <sub><sub>[PR #3470](https://github.com/iiab/iiab/pull/3470)</sub></sub>
 - [phpMyAdmin 5.2.1](https://www.phpmyadmin.net/news/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL  <sub><sub>[PR #3474](https://github.com/iiab/iiab/pull/3474)
-- [ansible-core 2.14](https://github.com/ansible/ansible/blob/stable-2.14/changelogs/CHANGELOG-v2.14.rst#ansible-core-214-cmon-everybody-release-notes) as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[PR #3459](https://github.com/iiab/iiab/pull/3459)
+- [ansible-core 2.14](https://github.com/ansible/ansible/blob/stable-2.14/changelogs/CHANGELOG-v2.14.rst#ansible-core-214-cmon-everybody-release-notes) as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[PR #3484](https://github.com/iiab/iiab/pull/3484)
 
 ### Known Issues
 
