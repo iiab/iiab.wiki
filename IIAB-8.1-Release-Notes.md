@@ -4,9 +4,11 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) version 8.1 will build upon [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes), and is expected in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)) in service of DIY digital libraries for schools, clinics and communities across all corners of the planet.
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 preview releases are thoroughly tested, and can be installed today.
 
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
+This builds on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes), for DIY digital libraries in schools, clinics and communities across all corners of the planet.
+
+IIAB 8.1's final release is expected later in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)) .  See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
