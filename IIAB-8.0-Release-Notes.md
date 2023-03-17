@@ -4,7 +4,7 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_ -->
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.0 was released December 31, 2022 ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)).  _NOTE: As of March 2023, [IIAB 8.1 preview releases](https://github.com/iiab/iiab/wiki/IIAB-8.1-Release-Notes) are a better option._  <!-- building on [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)) for DIY digital libraries in schools, clinics and communities across all corners of the planet. -->
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.0 was released December 31, 2022 ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)).  _NOTE: As of March 2023, [IIAB 8.1 preview releases](https://github.com/iiab/iiab/wiki/IIAB-8.1-Release-Notes) are a much better option._  <!-- building on [IIAB 7.2](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes) ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.0)) for DIY digital libraries in schools, clinics and communities across all corners of the planet. -->
 
 Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
