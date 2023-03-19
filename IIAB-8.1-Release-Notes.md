@@ -51,6 +51,7 @@ docs](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme)) with c
 
 ### Known Issues
 
-- Munin might not start (until reboot?) during IIAB installs on recent OS's like Ubuntu 23.04 and Debian 12: [#3434](https://github.com/iiab/iiab/issues/3434)
+- Munin might not start (until reboot?) during IIAB installs on recent OS's like Ubuntu 23.04 and Debian 12.  [#3434](https://github.com/iiab/iiab/issues/3434)
+- Asterisk and FreePBX might not install on Raspberry Pi OS.  (And of course, they certainly don't install on modern OS's with PHP 8!)  [#3489](https://github.com/iiab/iiab/issues/3489)
 - The [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command doesn't cleanly recognize Wi-Fi routers (or Access Points) that you attach to IIAB with an Ethernet cable, with recent OS's like [Ubuntu 22.04](https://github.com/iiab/iiab/wiki/IIAB-Platforms).  Manual workarounds can help: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
 - A few residual issues may remain at: https://github.com/iiab/iiab/milestone/9
