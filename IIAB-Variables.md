@@ -10,7 +10,7 @@
 
 ## Facts
 
-When [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#understanding-ansible) starts it gathers a long list of ['facts'](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html) about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB and IIAB apps.
+When [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#female_detective-understanding-ansible) starts it gathers a long list of ['facts'](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html) about the host on which installation will take place.  It also permits a [local_facts script](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) to gather any additional facts, helpful to installing IIAB and IIAB apps.
 
 Ansible explores hardware and OS, setting a [large number of variables](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html#ansible-facts) with prefix `ansible_` (aside: Ansible's [special, magic and connection variables](https://docs.ansible.com/ansible/latest/reference_appendices/special_variables.html) are similar).
 
@@ -106,7 +106,7 @@ Please do NOT touch other files in `/etc/iiab` but feel free to take a look &mda
 
 In order of execution:
 
-* Get [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#understanding-ansible) facts including [local facts](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact)
+* Get [Ansible](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide#female_detective-understanding-ansible) facts including [local facts](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact)
 * Load any vars particular to [roles](https://github.com/iiab/iiab/tree/master/roles)
 * Load [roles/0-init/defaults/main.yml](https://github.com/iiab/iiab/blob/master/roles/0-init/defaults/main.yml) ([iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml) uses this one, BUT [run-one-role.yml](https://github.com/iiab/iiab/blob/master/run-one-role.yml) and [iiab-from-console.yml](https://github.com/iiab/iiab/blob/master/iiab-from-console.yml) do not)
 * Load [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml)
