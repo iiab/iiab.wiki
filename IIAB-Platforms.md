@@ -59,7 +59,6 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * 2022-11-28: KA Lite might no longer be possible ([#3289](https://github.com/iiab/iiab/issues/3289)) given Bookworm has removed the Python2 version of package [python-setuptools](https://packages.debian.org/bookworm/python-setuptools)
        * 2023-01-31: PHP 8.2 requires a Nextcloud 26 pre-release?
        * Similar to Ubuntu 23.04, beware Munin might not work: [#3434](https://github.com/iiab/iiab/issues/3434)
-     * If you install Sugarizer or Internet Archive, be aware of [/etc/apt/trusted.gpg legacy keyring warnings](#etcapttrustedgpg-legacy-keyring-warnings).
      <!-- * Optional/FYI: See `apt-key list` and `apt-key del` tips (above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings. -->
    * [Raspberry Pi OS 12 (Bookworm)](http://raspbian.raspberrypi.org/raspbian/dists/bookworm-staging/) appears to work, as of 2023-04-04, if installed manually as follows: [#3526](https://github.com/iiab/iiab/issues/3526)
    * [Ubuntu 22.10 (Kinetic Kudu)](https://www.omgubuntu.co.uk/2022/08/ubuntu-22-10-release-new-features) ([release notes](https://discourse.ubuntu.com/t/kinetic-kudu-release-notes/27976)) was released [2022-10-20](https://wiki.ubuntu.com/Releases#Current) for [PC (amd64)](https://releases.ubuntu.com/22.10/), and more experimentally for [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
@@ -69,7 +68,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * sudo apt install nodejs npm &nbsp;&nbsp; # Installs Node.js 10.x.y (for now &mdash; 12.x.y, 14.x.y or 16.x.y later?) and npm 7.x.y (for now)
        * sudo echo 'nodejs_installed: True' >> /etc/iiab/iiab_state.yml
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
-   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers, _At Your Own Risk!_
+   * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
 3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L92) Lines 59-92 if necessary)_
 
