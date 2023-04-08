@@ -49,7 +49,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * _CAUTION: Support for this OS's PHP 7.4 [ended](https://www.php.net/eol.php) on [2022-11-03](https://www.php.net/releases/). [#3467](https://github.com/iiab/iiab/issues/3467)_
      * _CAUTION: Debian Edu (Skolelinux, [#2831](https://github.com/iiab/iiab/issues/2831)) is not supported at this time._
 
-2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L93) Lines 59-93 if necessary)_
+2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L94) Lines 59-94 if necessary)_
 
    * [Ubuntu 23.04](https://www.omgubuntu.co.uk/2022/11/download-ubuntu-23-04-daily-builds) ([Lunar](https://discourse.ubuntu.com/t/lunar-lobster-release-schedule/27284) [Lobster](https://www.phoronix.com/news/Ubuntu-23.04-Lunar-Lobster)) pre-release daily builds are quickly installable as [Multipass VM's](https://multipass.run/install) &mdash; or via traditional channels like ([server live](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/), [server preinstalled](https://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/), [desktop live](https://cdimage.ubuntu.com/daily-live/current/), [desktop preinstalled](https://cdimage.ubuntu.com/daily-preinstalled/current/)).  Its final release is expected [2023-04-20](https://launchpad.net/ubuntu/lunar).  <!-- https://wiki.ubuntu.com/Releases#Future -->
      * 2022-12-29 IMPORTANT INSTALL TIPS: [#3399](https://github.com/iiab/iiab/issues/3399)
@@ -70,7 +70,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
-3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L93) Lines 59-93 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L94) Lines 59-94 if necessary)_
 
    * [Ubuntu 20.04.5+](https://wiki.ubuntu.com/FocalFossa/ReleaseNotes) LTS (Focal Fossa) on [PC (amd64)](https://releases.ubuntu.com/20.04/), or more experimentally on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
      * REQUIRED: Manually revert `plocate` to `mlocate` in `/opt/iiab/iiab/roles/2-common/tasks/packages.yml` [#3365](https://github.com/iiab/iiab/pull/3365) [#3377](https://github.com/iiab/iiab/pull/3377)
