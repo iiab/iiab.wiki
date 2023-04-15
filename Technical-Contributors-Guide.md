@@ -120,7 +120,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 ## :female_detective: Understanding Ansible
 
-IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/user_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
+IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
 
 ```
 ├── roles
