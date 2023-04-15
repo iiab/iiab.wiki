@@ -156,7 +156,7 @@ Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 t
 
 Click on Stages 1 to 9 above for descriptions of their specific purposes.
 
-In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (using Ansible [facts](https://docs.ansible.com/ansible/latest/user_guide/playbooks_vars_facts.html)) to set Ansible variables, which guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
+In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (using Ansible [facts](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html)) to set Ansible variables, which guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
 
 1. The bash script [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab) uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
 
