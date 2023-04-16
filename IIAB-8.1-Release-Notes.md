@@ -52,6 +52,7 @@ intro](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme), [docs
 
 ### Known Issues
 
+- Calibre-Web will not install on certain OS's as of 2023-04-16.  Until this is resolved, please run `sudo apt install python3-dev` and then try again: [#3538](https://github.com/iiab/iiab/issues/3538)
 - Problematic lines may appear at the bottom of `/library/www/html/home/menu.json` in some situations when Admin Console is used intensively, disabling your IIAB's home page.  [#3487](https://github.com/iiab/iiab/issues/3487)
 - Munin might not start (until reboot?) during IIAB installs on recent OS's like Ubuntu 23.04 and Debian 12.  [#3434](https://github.com/iiab/iiab/issues/3434)
 - The [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command doesn't cleanly recognize Wi-Fi routers (or Access Points) that you attach to IIAB with an Ethernet cable, with recent OS's like [Ubuntu 22.04](https://github.com/iiab/iiab/wiki/IIAB-Platforms).  Manual workarounds can help: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
