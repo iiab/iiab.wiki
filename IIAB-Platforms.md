@@ -89,7 +89,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * 64-bit Ubuntu MATE 20.10 (graphical desktop) appears to work surprisingly well: _[#2585 (comment)](https://github.com/iiab/iiab/issues/2585#issuecomment-729768755)_
      * See possible residual issue(s) with Bluetooth, MongoDB and NetworkManager: _[#2585](https://github.com/iiab/iiab/issues/2585)_
    * [Ubuntu 18.04](http://releases.ubuntu.com/18.04/) LTS on AMD64.  _WARNINGS: (A) IIAB's [1-line installer](https://download.iiab.io) must be run as root!  (B) Packages like MediaWiki 1.35 LTS will fail, as Ubuntu 18.04's PHP 7.2 is too old._
-   * <a name="ubermix-4">[Ubermix 4.x](http://wiki.ubermix.org/page/Ubermix_Changelog)</a> based on Ubuntu 18.04
+   * <a name="ubermix-4">[Ubermix 4.x](https://wiki.ubermix.org/index.php?title=Ubermix_Changelog)</a> based on Ubuntu 18.04
      * Create a USB stick (USB drive >= 4GB will suffice initially) to install Ubermix 4.x. Download the latest from http://ubermix.org/files.html and follow the instructions at http://ubermix.org/download.html
      * Read the "Customization Overview" section here: http://ubermix.org/customization.html. This is important information to understand.
      * Use your Ubermix USB install stick to do an ADVANCED install of Ubermix 4.x on your designated computer (turn off UEFI in its BIOS if possible) following the instructions under "Installing on your System" here: http://ubermix.org/download.html
