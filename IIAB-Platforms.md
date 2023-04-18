@@ -101,7 +101,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
      * Turn off aufs (UnionFS). Follow steps #2-6 under the "Rebuilding the Base Image" section here: http://ubermix.org/customization.html 
      * Congratulations, you are now ready to install IIAB.
      * Install curl, by manually running: sudo apt install curl
-     * Run IIAB's 1-line installer: http://d.iiab.io
+     * Run IIAB's 1-line installer: https://download.iiab.io
      * Turn aufs (UnionFS) back on.
      * Consider building a USB stick to install everything at once onto other laptops/desktops, reading "Rebuilding the Base Image" in http://www.ubermix.org/customization.html ("5. Expert Options", then "1. Update the image on the key using this machine as a model")
    * [Ubuntu Server 19.10.1 for Raspberry Pi](https://ubuntu.com/download/raspberry-pi) released 2019-12-05 ([docs](https://wiki.ubuntu.com/ARM/RaspberryPi), [downloads](http://cdimage.ubuntu.com/releases/19.10.1/release/)).  Stick with the 32-bit version for now, until 64-bit Kiwix support appears ([kiwix/kiwix-build#396](https://github.com/kiwix/kiwix-build/issues/396)).  Please do not install or enable Sugarizer in /etc/iiab/local_vars.yml as this OS lacks MongoDB.
