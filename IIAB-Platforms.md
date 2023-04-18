@@ -8,7 +8,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
 1) **PLEASE CHOOSE ONE OF THESE 4 GNU/LINUX OS's:**  _(summarized at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) > ["What OS should I use?"](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F))_
 
-   * <a names="raspios">**Raspberry Pi OS**</a>
+   * <a name="raspios">**Raspberry Pi OS**</a>
      * [Raspberry Pi OS "Bullseye" (64-bit)](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) ([ANNC](https://www.raspberrypi.com/news/raspberry-pi-os-64-bit/)) works on Raspberry Pi Zero 2 W, 3, 3 B+, 4 and 400.  It's available in a [Lite (headless)](https://downloads.raspberrypi.org/raspios_lite_arm64/images/) version or [with desktop](https://downloads.raspberrypi.org/raspios_arm64/images/), and has come a long way since its [2020-05-28 beta](https://www.raspberrypi.org/forums/viewtopic.php?t=275370).
        * ADVANTAGES: ["48% faster"](https://www.phoronix.com/scan.php?page=article&item=raspberrypi-32bit-64bit) than 32-bit.  Your IIAB microSD card will also work in newer $15 Zero 2 W computers (if you don't overstress its 512MB RAM!)  Also, Calibre e-book software can be installed, making essential commands like [calibredb](https://manual.calibre-ebook.com/generated/en/calibredb.html) and [ebook-convert](https://manual.calibre-ebook.com/generated/en/ebook-convert.html) available to schools building thoughtful e-book collections (whereas it's [no longer possible](https://www.mobileread.com/forums/showthread.php?t=343422) to run `sudo apt install calibre` on 32-bit Raspberry Pi OS "Bullseye").
        * DISADVANTAGE: 64-bit IIAB microSD cards won't work in older 32-bit machines like the $10 Raspberry Pi Zero W.
