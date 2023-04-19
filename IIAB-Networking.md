@@ -22,10 +22,10 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
 * [NetworkManager](#networkmanager)<br>
 * [Common Customizations](#common-customizations)<br>
  &nbsp;&nbsp; [1. Wi-Fi Country Code](#1-wi-fi-country-code)<br>
- &nbsp;&nbsp; [2. Raspberry Pi Wi-Fi Firmware](#2-raspberry-pi-wi-fi-firmware)<br>
- &nbsp;&nbsp; [3. AP+STA Mode](#3-apsta-mode)<br>
- &nbsp;&nbsp; [4. Static IP Address](#4-static-ip-address)<br>
- &nbsp;&nbsp; [5. Exclude an Interface from br0](#5-exclude-an-interface-from-br0)<br>
+ &nbsp;&nbsp; [2. AP+STA Mode](#2-apsta-mode)<br>
+ &nbsp;&nbsp; [3. Exclude an Interface from br0](#3-exclude-an-interface-from-br0)<br>
+ &nbsp;&nbsp; [4. Raspberry Pi Wi-Fi Firmware](#4-raspberry-pi-wi-fi-firmware)<br>
+ &nbsp;&nbsp; [5. Static IP Address](#5-static-ip-address)<br>
  &nbsp;&nbsp; [6. Common Network Variables](#6-common-network-variables)<br>
  &nbsp;&nbsp; [7. Other Network Variables](#7-other-network-variables)<br>
  &nbsp;&nbsp; [8. Can I Opt Out of Networking?](#8-can-i-opt-out-of-networking)<br>
@@ -87,29 +87,30 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 
 ### 1. Wi-Fi Country Code
 
-<!-- 1. <a name="wi-fi-country-code"></a> -->You can change the legally-mandated Wi-Fi country code after IIAB's installed if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
+<!-- 1. <a name="wi-fi-country-code"></a> -->
+IIAB tries to set the legally-mandated Wi-Fi country code automatically, based on your OS settings.
+
+You can also change the Wi-Fi country code after IIAB's installed, if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
    - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    - Run `sudo iiab-network`
-FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](https://docs.raspap.com/ap-sta/), as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml).
-     - CONTEXT: IIAB always uses `ap0` as the name of the Wi-Fi interface (when cloning the hardware interface name).  Its newly synthesized MAC address will always start with "02".
+FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](#2-apsta-mode), as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml).
+     - FYI if `wifi_up_down: True`: IIAB always uses `ap0` as the name of the Wi-Fi interface (when cloning the hardware interface name).  Its newly synthesized MAC address will always start with "02".
+     - FYI if `wifi_up_down: False`: The name of your IIAB's Wi-Fi interface will typically `wlan0` (as established by the OS).
+   - OS settings may [supersede your `host_country_code` setting](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) — please read [PR #3537](https://github.com/iiab/iiab/pull/3537) for finer details.
 
-### 2. Raspberry Pi Wi-Fi Firmware
+### 2. AP+STA Mode
 
-IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`
+In addition to IIAB's learning hotspot, you can _simultaneously_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: [Not all Wi-Fi firmware supports this](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), and even if it does work, bandwidth/security may suffer!
 
-### 3. AP+STA Mode
-
-In addition to IIAB's learning hotspot, you can _also_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: Not all Wi-Fi firmware supports this, and bandwidth/security may suffer!  But if your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 92](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L92-L93) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
+If your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
 
    1. After IIAB's software is fully installed, run [`sudo iiab-hotspot-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off)
-   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's Admin Console (box.lan/admin) > Control > Wifi Control.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
+   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's **Admin Console** (box.lan/admin) **> Control > Wifi Control**.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
    3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
 
-### 4. Static IP Address
+Technical Details: Your IIAB will synthesize a MAC address for network interface `ap0` — please see the [Wi-Fi Country Code](#1-wi-fi-country-code) section for more detail.
 
-If you want to hard-code a Fixed IP Address on the [WAN side](#three-network-modes) of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
-
-### 5. Exclude an Interface from br0
+### 3. Exclude an Interface from br0
 
 If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a [LAN side](#three-network-modes) access point on the (for example) `wlan0` interface:
 
@@ -121,6 +122,14 @@ If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the fol
 
    CONTEXT: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_device: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
 You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `bridge -d link`.  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
+
+### 4. Raspberry Pi Wi-Fi Firmware
+
+IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L92) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole --reinstall firmware`
+
+### 5. Static IP Address
+
+If you want to hard-code a Fixed IP Address on the [WAN side](#three-network-modes) of your IIAB, see ["How do I set a static IP address?"](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 ### 6. Common Network Variables
 
@@ -191,6 +200,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 - Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems).
   - During every boot (or running of `sudo netplan apply`), `/etc/netplan/*.yaml` files take precedence over pre-existing networking files (e.g. specifying what will end up in /run/systemd/network).
   - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598), [PR #2380](https://github.com/iiab/iiab/pull/2380), [PR #3319](https://github.com/iiab/iiab/pull/3319), [#3330](https://github.com/iiab/iiab/issues/3330), [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330), [PR #3537](https://github.com/iiab/iiab/pull/3537)
+    - NOTE: [br0](#how-is-the-bridge-br0-created) (i.e. IIAB's LAN-side bridge) doesn't get defined in /etc/netplan/, but the underlying systemd files are still used.
 - You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, by looking over their [Netplan examples](https://netplan.io/examples), and reading their [Netplan FAQ](https://netplan.io/faq).
 
 ## DNS
