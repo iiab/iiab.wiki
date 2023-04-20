@@ -28,7 +28,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 - Ubuntu 23.04 and Debian 12 Bookworm now work — and Raspberry Pi OS 12 on an experimental basis — allowing Internet-in-a-Box communities to move to [modern 2023 OS's](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F).
 - Wi-Fi Country Code can be set up in advance, base on your OS settings.  <sub><sub>[PR #3537](https://github.com/iiab/iiab/pull/3537)</sub></sub>
-- Kolibri Channels (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON!)
+- [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON!)
 
 ### What's Upgraded?
 
