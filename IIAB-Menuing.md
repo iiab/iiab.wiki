@@ -12,9 +12,9 @@ IIAB has several different approaches to the home page or portal, accessed via t
 
 * http://\<host\>/wordpress - if installed and enabled WordPress can be used as the home page.
 
-* http://\<host\>/wiki - if installed and enabled a wiki, currently DokuWiki, can be used as the home page.
+* http://\<host\>/wiki - if installed and enabled a wiki, currently MediaWiki, can be used as the home page.
 
-Any one of these can be selected using the Admin Console option Configure->Server Portal. A redirect from http://\<host\>/ is created to the URL selected.
+Any one of these can be selected by setting `iiab_home_url` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it?) prior to installing IIAB.  <!-- 2023-04-21: **Admin Console > Configure > Server Portal** seems to no longer exist. -->  A redirect from http://\<host\>/ should be created to the URL selected.
 
 ## Dynamic Menuing instead of hand coding index.html
 
