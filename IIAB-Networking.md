@@ -102,13 +102,13 @@ FYI as a bonus this also generates a new unique BSSID/MAC address for your inter
 
 In addition to IIAB's learning hotspot, you can _simultaneously_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: [Not all Wi-Fi firmware supports this](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), and even if it does work, bandwidth/security may suffer!
 
-If your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
+If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
 
    1. After IIAB's software is fully installed, run [`sudo iiab-hotspot-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off)
    2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's **Admin Console** (box.lan/admin) **> Control > Wifi Control**.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
    3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
 
-Technical Details: Your IIAB will synthesize a MAC address for network interface `ap0` — please see the [Wi-Fi Country Code](#1-wi-fi-country-code) section for more detail.
+Technical Details: Your IIAB will synthesize a MAC address for network interface `ap0` — please see the above [Wi-Fi Country Code](#1-wi-fi-country-code) section for more detail.
 
 ### 3. Exclude an Interface from br0
 
