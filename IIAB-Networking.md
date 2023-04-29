@@ -92,15 +92,14 @@ IIAB tries to set the legally-mandated Wi-Fi country code automatically, based o
 
 You can also change the Wi-Fi country code after IIAB's installed, if necessary (e.g. if your IIAB has an internal Wi-Fi hotspot).  To do this:
    - Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-   - Run `sudo iiab-network`
-FYI as a bonus this also generates a new unique BSSID/MAC address for your internal Wi-Fi's `ap0` interface (i.e. when `wifi_up_down: True` is set, to attempt [AP+STA mode](#2-apsta-mode), as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml).
+   - Run `sudo iiab-network` — FYI if `wifi_up_down: True` is set (to attempt [AP+STA mode](#2-apsta-mode), as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml)) then your IIAB will also attempt to generate a new unique BSSID/MAC address for its internal Wi-Fi's `ap0` interface (if it has one!)
      - FYI if `wifi_up_down: True`: IIAB always uses `ap0` as the name of the Wi-Fi interface (when cloning the hardware interface name).  Its newly synthesized MAC address will always start with "02".
-     - FYI if `wifi_up_down: False`: The name of your IIAB's Wi-Fi interface will typically `wlan0` (as established by the OS).
+     - FYI if `wifi_up_down: False`: The name of your IIAB's Wi-Fi interface will typically be `wlan0` (or whatever's established by the OS).
    - OS settings may [supersede your `host_country_code` setting](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) — please read [PR #3537](https://github.com/iiab/iiab/pull/3537) for finer details.
 
 ### 2. AP+STA Mode
 
-In addition to IIAB's learning hotspot, you can _simultaneously_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: [Not all Wi-Fi firmware supports this](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), and even if it does work, bandwidth/security may suffer!
+In addition to IIAB's learning hotspot, you can _simultaneously_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: [Not all Wi-Fi firmware supports this](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), and even if it does work, bandwidth/stability may suffer!
 
 If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
 
@@ -108,7 +107,12 @@ If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and
    2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's **Admin Console** (box.lan/admin) **> Control > Wifi Control**.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
    3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
 
-Technical Details: Your IIAB will synthesize a MAC address for network interface `ap0` — please see the above [Wi-Fi Country Code](#1-wi-fi-country-code) section for more detail.
+Recap:
+
+- Your IIAB cannot set up the downstream Wi-Fi interface (i.e. `ap0`, the machine's internal hotspot) until you've associated your IIAB's upstream Wi-Fi interface (e.g. `wlan0` or similar) with a WiFi Access Point.
+- `ap0` must use the same frequency and channel as the upstream Wi-Fi.  Run `iw dev` or `iw wlan0 info` or `iw ap0 info` to see that frequency and channel.
+- Your IIAB will synthesize a MAC address for network interface `ap0` — see also the [Wi-Fi Country Code](#1-wi-fi-country-code) section just above.
+- For more detail, see [PR #3549](https://github.com/iiab/iiab/pull/3549) and [PR #3555](https://github.com/iiab/iiab/pull/3555).
 
 ### 3. Exclude an Interface from br0
 
