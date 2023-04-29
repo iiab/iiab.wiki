@@ -1,13 +1,13 @@
 ## Welcome to the Internet-in-a-Box (IIAB) Tech Docs Wiki!
 
-To install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) use **[download.iiab.io](https://download.iiab.io)** for the very latest — or try a fast-installing [Raspberry Pi image!](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi)
+To install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) use **[download.iiab.io](https://download.iiab.io)** for the very latest — or try a fast-installing [Raspberry Pi image !](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi)
 
 An IIAB can be built using an old laptop or PC, but more commonly is built using a "$35" [Raspberry Pi](https://www.raspberrypi.org/) computer:
 
 * [Raspberry Pi Beginner's Guide](https://magazines-attachments.raspberrypi.org/books/full_pdfs/000/000/038/original/BeginnersGuide-4thEd-Eng_v2.pdf) (4th Edition, 2020, 248 pages, 34 MB)
 * [Raspberry Pi User Guide](https://archive.org/15/items/other_doc/other_doc.pdf) (4th Edition, 2016, 315 pages, 29 MB)
 
-Check out our [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide) to get moving quickly!
+Check out our **[Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)** to get moving quickly!
 
 Read about [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) for a high-level system view.
 
@@ -23,7 +23,9 @@ Most IIAB implementers will also then want to install [IIAB Maps](https://github
 
 Finally, see our **Frequently Asked Questions** ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) to get up-to-date on the very latest techniques, towards building your very own powerful digital library!
 
-Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and **[@internet_in_box](https://twitter.com/internet_in_box)** updates.  (Please [get in touch](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) if you have ideas for helpful Internet-in-a-Box videos that can be added to this collection!)
+<!-- Consider also IIAB's [global community videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) and [@internet_in_box](https://twitter.com/internet_in_box) updates. -->
+
+If you have [Internet-in-a-Box videos](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) or ideas for new ones, [do get in touch !](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F)
 
 **_Internet-in-a-Box is a global community project that emerged from One Laptop Per Child, and [greatly welcomes contributors](https://internet-in-a-box.org/contributing.html) from all corners of the planet._**
 
