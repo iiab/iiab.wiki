@@ -58,7 +58,7 @@ intro](https://github.com/iiab/iiab/tree/master/roles/calibre-web#readme), [docs
 
 ### Known Issues
 
-- Moodle 4.2 cannot be installed on older OS's with PHP 7.4, like Debian 11 and Raspberry Pi OS 11: [#3558](https://github.com/iiab/iiab/issues/3558)
+- Moodle 4.2 cannot be installed on older OS's with PHP 7.4, like Debian 11 and Raspberry Pi OS 11.  Please consider Debian 12 "Bookworm" whose release is expected on 2023-06-10: [#3558](https://github.com/iiab/iiab/issues/3558)
 - Problematic lines may appear at the bottom of `/library/www/html/home/menu.json` in some situations when Admin Console is used intensively, disabling your IIAB's home page.  [#3487](https://github.com/iiab/iiab/issues/3487)
 - Munin might not start (until reboot?) during IIAB installs on recent OS's like Ubuntu 23.04 and Debian 12.  [#3434](https://github.com/iiab/iiab/issues/3434)
 - The [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command doesn't cleanly recognize Wi-Fi routers (or Access Points) that you attach to IIAB with an Ethernet cable, with recent OS's like [Ubuntu 22.04](https://github.com/iiab/iiab/wiki/IIAB-Platforms).  Manual workarounds can help: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
