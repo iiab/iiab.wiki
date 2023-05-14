@@ -8,6 +8,8 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
+_**2023-05-14 WARNING: ZIM FILES WILL NOT WORK ON RASPBERRY PI, DUE TO A KIWIX BUG ([#3574](https://github.com/iiab/iiab/issues/3574)).  NEW IMAGES WILL BE POSTED SHORTLY, WITHIN COMING WEEKS.**_
+
 To install [IIAB 8.1 Preview 2](https://github.com/iiab/iiab/releases) from 2023-05-04:
 
 1. [Install Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation) onto your favorite Windows, macOS, or Linux computer.
