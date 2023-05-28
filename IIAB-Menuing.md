@@ -117,6 +117,8 @@ https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/
 
 ## Testing or Non-production Use
 
-Please put the following in /etc/iiab/local_vars.yml so edits do not go into the production repository:
+Please put the following in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) so edits do not go into the production repository:
 
+```
 menu_files_repo: iiab-share/js-menu-files-test/
+```
