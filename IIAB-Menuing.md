@@ -4,6 +4,9 @@ Please see "[How do I customize my Internet-in-a-Box home page?](https://wiki.ii
 
 For a technical overview of JS-Menu ([js-menu.js](https://github.com/iiab/iiab-admin-console/blob/master/roles/js-menu/files/menu-files/js/js-menu.js)) see also [IIAB Admin Console's own docs](https://github.com/iiab/iiab-admin-console/tree/master/docs) (NEW, as of 2022!)
 
+While using IIAB's Admin Console (http://box.lan/admin) please also click on "Help" in the top-right, a copy of which is here:  
+https://github.com/iiab/iiab-admin-console/blob/master/roles/console/files/help/ContentMenus.rst
+
 ## Overview
 
 IIAB has several different approaches to the home page or portal, accessed via the following URLs:
