@@ -26,7 +26,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 
 ### What's New?
 
-- IIAB works with [modern 2023 OS's](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F) like Debian 12 "Bookworm" and Ubuntu 23.10 pre-releases — as well as [Raspberry Pi OS 12 pre-releases](https://github.com/iiab/iiab/issues/3526) on an experimental basis.
+- IIAB works with [modern 2023 OS's](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F) like Debian 12 Bookworm, Ubuntu 23.10 Mantic Minotaur pre-releases — and [Raspberry Pi OS 12 Bookworm pre-releases](https://github.com/iiab/iiab/issues/3526) on an experimental basis.
 - Your IIAB's Wi-Fi Country Code can be set in advance, using your OS settings.  <sub><sub>[PR #3537](https://github.com/iiab/iiab/pull/3537)</sub></sub>
 - [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON IN 2023!)
 
