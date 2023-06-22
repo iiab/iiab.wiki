@@ -8,13 +8,15 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 This builds on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes), for DIY digital libraries in schools, clinics and communities across all corners of the planet.
 
-IIAB 8.1's final release is expected later in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)).  See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
+See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-Do you have great ideas for [helpful Internet-in-a-Box videos?](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g)
+IIAB 8.1's final release is expected later in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)).
 
-Please do connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
+Please connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
+
+Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?
 
 ### About
 
