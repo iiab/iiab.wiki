@@ -12,7 +12,7 @@ See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) 
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-IIAB 8.1's final release is expected later in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)).
+IIAB 8.1's final release is expected in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)).
 
 Please connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
