@@ -4,19 +4,15 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 preview releases are thoroughly tested, and can be installed today.
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 rolling releases are thoroughly tested — and can be installed today — anybody can build a beautiful digital library for their school, clinic or community!
 
-This builds on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes), for DIY digital libraries in schools, clinics and communities across all corners of the planet.
-
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing a pre-release today:
+See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-IIAB 8.1's final release is expected in 2023 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)).
+In Q4 2023, the final release of IIAB 8.1 ([Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring), [GitHub Milestone](https://github.com/iiab/iiab/milestone/9)) will add a couple major features, building on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes), to be announced right here when they're ready!
 
-Please connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)
-
-Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?
+Please connect with your suggestions, and [join us in making this major release happen!](https://internet-in-a-box.org/contributing.html)  Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?
 
 ### About
 
