@@ -4,13 +4,11 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 ### _DRAFT_
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 rolling releases are thoroughly tested — and can be installed today — anybody can build a beautiful digital library for their school, clinic or community!
-
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today:
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 rolling releases are thoroughly tested — and can be installed today — anybody can build a beautiful digital library for their school, clinic or community:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-In Q4 2023, the final release of IIAB 8.1 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/9), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
+See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today!
 
 **_Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?_**
 
@@ -27,6 +25,7 @@ Use <b>drag-and-drop</b> to customize this "learning hotspot" with local gems to
 - IIAB works with [modern 2023 OS's](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F) like Debian 12 Bookworm, Ubuntu 23.10 Mantic Minotaur pre-releases — and [Raspberry Pi OS 12 Bookworm pre-releases](https://github.com/iiab/iiab/issues/3526) on an experimental basis.
 - Your IIAB's Wi-Fi Country Code can be set in advance, using your OS settings.  <sub><sub>[PR #3537](https://github.com/iiab/iiab/pull/3537)</sub></sub>
 - [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON IN 2023!)
+- In Q4 2023, the final release of IIAB 8.1 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/9), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### What's Upgraded?
 
