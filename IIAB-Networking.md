@@ -97,7 +97,7 @@ You can also change the Wi-Fi country code after IIAB's installed, if necessary.
       - FYI if `wifi_up_down: False`, then the name of your IIAB's Wi-Fi interface will typically be `wlan0` (or whatever's established by the OS).
    3. WARNING: OS settings may [supersede your `host_country_code` setting](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) in some circumstances — see [PR #3537](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) for more detail.
 
-🍒 GURU TIPs 🍒
+🍒 GURU TIPS 🍒
 
 - Run `iw reg get` to see the detected Wi-Fi country code and its legal frequencies.
 - Run `regdbdump /usr/lib/crda/regulatory.bin` to see the RF (radio frequency) bands associated with each country code (about 1200 line in total).
@@ -112,7 +112,7 @@ If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and
    2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's **Admin Console** (box.lan/admin) **> Control > Wifi Control**.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
    3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
 
-🍒 GURU TIPs 🍒
+🍒 GURU TIPS 🍒
 
 - Your IIAB cannot set up the downstream Wi-Fi interface (i.e. `ap0`, the machine's internal hotspot) until you've associated your IIAB's upstream Wi-Fi interface (e.g. `wlan0` or similar) with a WiFi Access Point.
 - `ap0` must use the same frequency and channel as the upstream Wi-Fi.  Run `iw dev` or `iw wlan0 info` or `iw ap0 info` to see that frequency and channel.
@@ -193,7 +193,7 @@ In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  I
 
 FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s), Wi-Fi Router(s) and/or Switches to your IIAB, per the final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" interface within bridge `br0`, for wired and/or wireless client [student] devices) connect all cables and turn everything on, before running `sudo iiab-network`.  ADDITIONAL WARNING: if your wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634).  <!-- after IIAB software is installed. --> 
 
-🍒 GURU TIPs 🍒
+🍒 GURU TIPS 🍒
 
 - Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).
 
