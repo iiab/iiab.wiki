@@ -100,7 +100,7 @@ You can also change the Wi-Fi country code after IIAB's installed, if necessary.
 🍒 GURU TIPS 🍒
 
 - Run `iw reg get` to see the detected Wi-Fi country code and its legal frequencies.
-- Run `regdbdump /usr/lib/crda/regulatory.bin` to see the RF (radio frequency) bands associated with each country code (about 1200 line in total).
+- Run `regdbdump /usr/lib/crda/regulatory.bin` to see the RF (radio frequency) bands associated with each country code (about 1200 lines in total).
 
 ### 2. AP+STA Mode
 
