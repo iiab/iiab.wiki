@@ -134,7 +134,7 @@ You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes)
 
 ### 4. Raspberry Pi Wi-Fi Firmware
 
-IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml#L75-L92) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole --reinstall firmware`
+IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/25d8d6a0c8357624829d391d6dc19fcaf913fe20/vars/local_vars_small.yml#L75-L92) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole --reinstall firmware`
 
 ### 5. Static IP Address
 
@@ -195,7 +195,7 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 🍒 GURU TIPS 🍒
 
-- Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L75-L90); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).
+- Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/25d8d6a0c8357624829d391d6dc19fcaf913fe20/vars/local_vars_small.yml#L75-L92); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).
 
 - IIAB intentionally does not support attaching Wi-Fi Access Points or Ethernet Routers to Raspberry Pi OS.  The reason is that field implementers prefer hassle-free Internet using ad hoc Ethernet cables (e.g. from the Raspberry Pi IIAB to any nearby/live cablemodem).  If you must attach a Wi-Fi device to your Raspberry Pi IIAB using an Ethernet cable, consider installing [64-bit Ubuntu Server](https://ubuntu.com/download/raspberry-pi) instead of Raspberry Pi OS from the beginning, _before you [install IIAB](https://download.iiab.io)._
 
