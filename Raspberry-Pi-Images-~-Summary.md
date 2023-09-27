@@ -8,7 +8,7 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
-_**WARNING: ZIM FILES WILL NOT WORK WITH THE 2023-05-04 IMAGES BELOW, DUE TO A KIWIX BUG ([#3574](https://github.com/iiab/iiab/issues/3574)).  FOR NOW, PLEASE INSTALL IIAB USING THE "1-LINE INSTALLER" SCRIPT AT https://download.iiab.io — OR WAIT FOR OCTOBER/NOVEMBER IF YOU PREFER ([#3644](https://github.com/iiab/iiab/issues/3644)) WHEN NEW IMAGES WILL BE POSTED BELOW.**_
+_**WARNING: ZIM FILES WILL NOT WORK WITH THE 2023-05-04 IMAGES BELOW, DUE TO A KIWIX BUG ([#3574](https://github.com/iiab/iiab/issues/3574)).  FOR NOW, PLEASE INSTALL IIAB USING THE "1-LINE INSTALLER" SCRIPT AT https://download.iiab.io — OR WAIT FOR OCTOBER/NOVEMBER IF YOU PREFER ([#3644](https://github.com/iiab/iiab/issues/3644)) WHEN NEW IMAGES (based on Raspberry Pi OS Bookworm) WILL BE POSTED BELOW.**_
 
 To install [IIAB 8.1 Preview 2](https://github.com/iiab/iiab/releases) from 2023-05-04:
 
