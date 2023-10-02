@@ -30,7 +30,7 @@ You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400, 5 or an x86_64 PC/laptop. 
 
 On PC-like hardware (x86_64) refer to the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.  Also consider installing IIAB on a VM (Virtual Machine), e.g. for testing purposes.
 
-Please avoid Docker, as our [Ansible](#understanding-ansible) provisioning requires low-level access to the operating system.
+Please avoid Docker, as our [Ansible](#female_detective-understanding-ansible) provisioning requires low-level access to the operating system.
 
 In all cases, check out [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
