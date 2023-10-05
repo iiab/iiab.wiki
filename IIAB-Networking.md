@@ -117,7 +117,7 @@ If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and
 - Your IIAB cannot set up the downstream Wi-Fi interface (i.e. `ap0`, the machine's internal hotspot) until you've associated your IIAB's upstream Wi-Fi interface (e.g. `wlan0` or similar) with a WiFi Access Point.
 - `ap0` must use the same frequency and channel as the upstream Wi-Fi.  Run `iw dev` or `iw wlan0 info` or `iw ap0 info` to see that frequency and channel.
 - Your IIAB will synthesize a MAC address for network interface `ap0` — see also the [Wi-Fi Country Code](#1-wi-fi-country-code) section just above.
-- For more detail, see [PR #3549](https://github.com/iiab/iiab/pull/3549) and [PR #3555](https://github.com/iiab/iiab/pull/3555).
+- For more detail, see [PR #3549](https://github.com/iiab/iiab/pull/3549), [PR #3555](https://github.com/iiab/iiab/pull/3555) and [PR iiab-admin-console#551](https://github.com/iiab/iiab-admin-console/pull/551).
 
 ### 3. Exclude an Interface from br0
 
