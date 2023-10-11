@@ -71,9 +71,9 @@ IIAB uses a bridge br0 ([br0](https://unix.stackexchange.com/questions/458649/wh
 
 IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 3 ways:
 
-1. With Raspberry Pi OS, [dhcpcd](https://roy.marples.name/projects/dhcpcd/) creates `br0`.  See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+1. Up until Raspberry Pi OS Bullseye (released 2021-11-08), [dhcpcd](https://roy.marples.name/projects/dhcpcd/) created `br0`.  See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
-3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), `br0` is in fact created by systemd.  See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) (e.g. Raspberry Pi OS Bookworm, released 2023-10-11) `br0` is in fact created by systemd.  See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 
 ### Bluetooth
 
@@ -249,7 +249,7 @@ OUTSIDE OF [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#th
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
 -->
 
- &nbsp; &nbsp; (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) is started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
+ &nbsp; &nbsp; (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) [was, up until Raspberry Pi OS Bullseye] started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service [however since Raspberry Pi OS Bookworm was released 2023-10-11, wpa-applicant appears to instead now be started by NetworkManager] (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
 ## List of Ports / Services
 
