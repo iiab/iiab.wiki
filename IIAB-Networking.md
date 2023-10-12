@@ -296,9 +296,9 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 
 ### Firewall (iptables)
 
-On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
+On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
 
-On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
+On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
 
     #ports_externally_visible: 0 # none
     #ports_externally_visible: 1 # ssh only
