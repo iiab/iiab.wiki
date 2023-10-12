@@ -71,8 +71,8 @@ IIAB uses a bridge br0 ([br0](https://unix.stackexchange.com/questions/458649/wh
 
 IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 3 ways:
 
-1. Up until Raspberry Pi OS Bullseye (released 2021-11-08), [dhcpcd](https://roy.marples.name/projects/dhcpcd/) created `br0`.  See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
-2. On most OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+1. Until October 2023, Raspberry Pi OS used [dhcpcd](https://roy.marples.name/projects/dhcpcd/) to create `br0`.  See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+2. On many OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) (e.g. Raspberry Pi OS Bookworm, released 2023-10-11) `br0` is in fact created by systemd.  See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
 
 ### Bluetooth
