@@ -81,7 +81,9 @@ IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange
 
 ## NetworkManager
 
-[ This can be made to work, but is not mainline as of April 2023. ]
+Raspberry Pi OS Bookworm adopted [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) ([technical docs](https://networkmanager.dev/)) as its new default (moving away from dhcpcd) on [2023-10-11](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/).
+
+As more details emerge in 2023/2024, please see [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created), [Netplan](#10-netplan), [DNS](#dns) — and review ongoing progress at [#3657](https://github.com/iiab/iiab/issues/3657) and [PR #3658](https://github.com/iiab/iiab/pull/3658).
 
 ## Common Customizations
 
