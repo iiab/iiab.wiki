@@ -313,7 +313,7 @@ If necessary, you can further customize your iptables firewall by modifying [/op
 
 To see your current firewall rules, look at file `/etc/iptables/rules.v4` and use commands like `iptables -L -n` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized further above).
 
-And if you really want to get rid of all iptables firewall rules, you can [run these 3 commands](https://github.com/iiab/iiab/blob/4d41c1233804ef058198d242627ee94e8ec927b3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
+And if you really want to get rid of all iptables firewall rules, you can [run these 3 commands](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
 
 **_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
 
