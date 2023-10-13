@@ -311,7 +311,7 @@ If your IIAB is already installed, run [sudo iiab-network](https://github.com/ii
 
 If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `sudo iiab-network` to put your firewall changes into effect.
 
-To see your current firewall rules, look at file `/etc/iptables/rules.v4` and use commands like `iptables -L -n` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized further above).
+To see your current firewall rules, run `iptables-save` (more reliable than looking at `/etc/iptables/rules.v4`) and use commands like `iptables -L -n` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized further above).
 
 And if you really want to get rid of all iptables firewall rules, you can [run these 3 commands](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
 
