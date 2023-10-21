@@ -10,7 +10,7 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today!
 
-**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) computer starting today — or a $60 [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) later in October 2023?_**
+**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) or $60 [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) ?_**
 
 ### About
 
