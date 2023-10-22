@@ -26,7 +26,7 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 - Your IIAB's Wi-Fi Country Code can be set in advance, using your OS settings.  <sub><sub>[PR #3537](https://github.com/iiab/iiab/pull/3537)</sub></sub>
 - Your IIAB's internal Wi-Fi hotspot password is now rapidly changeable.  <sub><sub>[iiab-admin-console#546](https://github.com/iiab/iiab-admin-console/issues/546)</sub></sub>
 - [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON!)  <sub><sub>[learningequality/kolibri#10384](https://github.com/learningequality/kolibri/issues/10384)</sub></sub>
-- In Q4 2023, the final release of IIAB 8.1 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/9), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
+- In December 2023, the final release of IIAB 8.1 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/9), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### What's Upgraded?
 
