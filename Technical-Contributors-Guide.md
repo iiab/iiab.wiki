@@ -213,6 +213,7 @@ Instructions:
 5. Type **Ctrl-a ?** for help.
    - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) during future screen sessions, run: `echo "defshell -bash" >> ~/.screenrc`
 6. If you want to end the screen sharing session for everyone, run: `exit`
+7. Optional: [advanced tips](https://gist.github.com/jctosta/af918e1618682638aa82).
 
 ## :bowtie: Report a Bug
 
