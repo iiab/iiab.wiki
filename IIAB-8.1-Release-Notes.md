@@ -60,4 +60,4 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 
 - Problematic lines may appear at the bottom of `/library/www/html/home/menu.json` in some situations when Admin Console is used intensively, disabling your IIAB's home page: [#3487](https://github.com/iiab/iiab/issues/3487) [#3602](https://github.com/iiab/iiab/issues/3602)
 - The [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#network-readme) command doesn't cleanly recognize Wi-Fi routers (or Access Points) that you attach to IIAB with an Ethernet cable, with recent OS's like [Ubuntu 22.04](https://github.com/iiab/iiab/wiki/IIAB-Platforms#ubuntu-2204).  Manual workarounds can help: [#3330](https://github.com/iiab/iiab/issues/3330) [#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)
-- A few residual issues may remain at: https://github.com/iiab/iiab/milestone/9
+- A few residual issues may remain at: [github.com/iiab/iiab/milestone/9](https://github.com/iiab/iiab/milestone/9)
