@@ -57,7 +57,7 @@ The html fragments are mostly extracted from RACHEL and are all \<ul\>\</ul\> st
 
 Earlier (2017-2019) [_menudef-template.json](https://github.com/iiab/iiab-menu/blob/master/samples/_menudef-template.json) was used to explain these various fields.
 
-As of mid-2023 Menu Item Definition files have the following fields:
+As of December 2023, Menu Item Definition files have the following fields:
 
 * [intended_use](https://github.com/iiab/iiab-admin-console/blob/39d00fd303a62efbd2fd1cf0432a825ad1eb575d/roles/js-menu/files/menu-files/js/js-menu.js#L389-L421) - May be one of [azuracast,](https://github.com/iiab/iiab-admin-console/pull/518) calibre, calibreweb, cups, download, external, html, info, internetarchive, kalite, kolibri, map, nodered, webroot, zim ([menu_item_type](https://github.com/iiab/iiab-admin-console/blob/39d00fd303a62efbd2fd1cf0432a825ad1eb575d/roles/console/files/htmlf/50-edit_menus.html#L201-L218) can be set to any of these ~15 values)
 * lang - 2 or 3 char code of the language of the menu item, not necessarily the target content
