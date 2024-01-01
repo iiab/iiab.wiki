@@ -49,6 +49,35 @@ _The crown jewels are all free, liberated — and open source too!  Internet-in-
 - [phpMyAdmin 5.2.1](https://www.phpmyadmin.net/news/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL  <sub><sub>[PR #3474](https://github.com/iiab/iiab/pull/3474)
 - [ansible-core 2.16](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_16.html) ([changelog](https://github.com/ansible/ansible/blob/stable-2.16/changelogs/CHANGELOG-v2.16.rst#ansible-core-216-all-my-love-release-notes), [end-of-life schedule](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix))  <!-- Coming soon: ansible-core 2.16 ETA [2023-11-06](https://docs.ansible.com/ansible/devel//roadmap/ROADMAP_2_16.html), at which point ansible-core 2.13 will be [EOL](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix). -->  as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[PR #3679](https://github.com/iiab/iiab/pull/3679)</sub></sub>
 
+### What might future versions bring?
+
+- "Fieldback" Community Analytics
+  - (1) Friendly for village librarians, (2) Actionable for IT implementers, (3) Thorough for education/medical researchers  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
+  - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
+  - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
+- IIAB out-of-box guided discovery
+  - Automatic installation of "Learning Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
+  - Updating & Versioning Infra for:
+    1. Learning Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
+    3. IIAB software (effectively point releases like 8.2.1?)
+  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>  
+  - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
+  - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
+  - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
+- Local Search Engine across most/all IIAB Content  <sub><sub>[#2429](https://github.com/iiab/iiab/issues/2429)</sub></sub>
+- See also the [Internet-in-a-Box (IIAB) 8.2 Milestone](https://github.com/iiab/iiab/milestone/10)
+
+### Credits
+
+Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To serve One & All.
+
+Building on this software and designs contributed by Ed Magara, Josué Acevedo, Mohamad Abu-ElHaggag, Carl Wivagg, Nzolantima Swasisa, Nathan Koops, Shanti Bhardwa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, Denis Lafontant, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
+
+_Not just in your own community &mdash; but by keeping in touch with our [global volunteer community network](https://internet-in-a-box.org/contributing.html) ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
+
+Frequently Asked Questions: [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+
 ### Known Issues
 
 - Problematic lines may appear at the bottom of `/library/www/html/home/menu.json` in some situations when Admin Console is used intensively, disabling your IIAB's home page: [#3487](https://github.com/iiab/iiab/issues/3487) [#3602](https://github.com/iiab/iiab/issues/3602)
