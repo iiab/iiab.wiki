@@ -1,24 +1,20 @@
-<!--TBA: Expected in ?? 2022.
+<!-- TBA: Expected in ?? 2022.
 
-For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).-->
+For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).
 
-### _DRAFT_
+### _DRAFT_ -->
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 rolling releases are thoroughly tested — and can be installed today — anybody can build a beautiful digital library for their school, clinic or community:
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.1 was released December 31, 2023 ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.1)).  _NOTE: Please also consider [IIAB 8.2 preview releases](https://github.com/iiab/iiab/wiki/IIAB-8.2-Release-Notes) !_
+
+Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
+
+Install Internet-in-a-Box (IIAB) 8.0 using its [1-line installer](https://download.iiab.io/8.0/) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY (Frequently Asked Questions at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) an amazing digital library for any school, clinic or community on this planet:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today!
+**Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.5, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
 
-**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) or $60 [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) ?_**
-
-### About
-
-Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and the very best of the World’s Free Knowledge (Wikipedia, Khan Academy, OpenStreetMap, E-Books, etc) to those who are burning for learning — but just happen to be offline.
-
-Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
-
-**_Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?_**
+_The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
 
 ### What's New?
 
@@ -26,8 +22,6 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 - Your IIAB's Wi-Fi Country Code can be set in advance, using your OS settings.  <sub><sub>[PR #3537](https://github.com/iiab/iiab/pull/3537)</sub></sub>
 - Your IIAB's internal Wi-Fi hotspot password is now rapidly changeable.  <sub><sub>[iiab-admin-console#546](https://github.com/iiab/iiab-admin-console/issues/546)</sub></sub>
 - Lightweight IIAB's are increasingly possible, e.g. if you don't need MySQL/MariaDB (for Admin Console, FreePBX, Matomo, MediaWiki, Nextcloud &/or WordPress), then it will no longer be installed.  <sub><sub>[PR #3665](https://github.com/iiab/iiab/pull/3665)</sub></sub>
-- [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON!)  <sub><sub>[learningequality/kolibri#10384](https://github.com/learningequality/kolibri/issues/10384)</sub></sub> <sub><sub>[PR iiab-admin-console#556](https://github.com/iiab/iiab-admin-console/pull/556)</sub></sub>
-- In December 2023, the final release of IIAB 8.1 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/9), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.0](https://github.com/iiab/iiab/wiki/IIAB-8.0-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### What's Upgraded?
 
