@@ -8,7 +8,7 @@ For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wi
 
 Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
 
-Install Internet-in-a-Box (IIAB) 8.0 using its [1-line installer](https://download.iiab.io/8.0/) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY (Frequently Asked Questions at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) an amazing digital library for any school, clinic or community on this planet:
+Install Internet-in-a-Box (IIAB) 8.1 using its [1-line installer](https://download.iiab.io/8.1/) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY (Frequently Asked Questions at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) an amazing digital library for any school, clinic or community on this planet:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
