@@ -130,7 +130,7 @@ STRONGLY RECOMMENDED: The above commands all happen automatically if you run our
    curl iiab.io/install.txt | bash
 ```
 
-_This 1-line installer [requires](https://github.com/iiab/iiab/wiki/IIAB-Platforms) the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+, 4 or 5) &mdash; or Ubuntu 22.04+, Mint 21+ or Debian 12+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi (even with a fast Internet connection) so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) to help you make your choice.
+_This 1-line installer [requires](https://github.com/iiab/iiab/wiki/IIAB-Platforms) the latest Raspberry Pi OS (on Raspberry Pi 3, 3 B+, 4, 400 or 5) &mdash; or Ubuntu 22.04+, Mint 21+ or Debian 12+ (on x86_64 PC's)._  Note the above can take more than an hour on a Raspberry Pi (even with a fast Internet connection) so if you want to get moving faster, stick with a SMALL-sized or MEDIUM-sized install.  Conversely a much larger but slower installation is possible ("LARGE-sized") if you want to experiment with the more full suite of [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml).  Please review the [comparison table](https://wiki.iiab.io/go/FAQ#What_services_.28IIAB_apps.29_are_suggested_during_installation%3F) to help you make your choice.
 
 Finally, please browse our [install script](https://github.com/iiab/iiab-factory/blob/master/iiab) to inspect and learn from the automated steps of the bash-driven installation process, and please write to bugs @ iiab.io if you find issues, Thank You !
 
@@ -197,7 +197,7 @@ For the latest, please also see "How do I back up, shrink & copy IIAB microSD ca
 
 <!--Naturally, while the ["Do Everything from Scratch"](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch) steps (above) are generic and apply to any platform, short cuts apply only to specific platforms (below, when pre-built images exist).-->
 
-#### Raspberry Pi 3, 3 B+, 4 or 400
+#### Raspberry Pi 3, 3 B+, 4, 400 or 5
 
 We recommend you install the latest version of [Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/) (Lite version, or with desktop &mdash; the 64-bit version if possible).
 
