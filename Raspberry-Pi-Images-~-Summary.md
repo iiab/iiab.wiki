@@ -8,6 +8,8 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
+_FYI IIAB 8.2 Preview 1 will be posted here soon, in April 2024:_
+
 To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023-09-30:
 
 1. [Install Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation) onto your favorite Windows, macOS, or Linux computer.
