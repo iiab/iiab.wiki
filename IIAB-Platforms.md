@@ -30,7 +30,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
                dhcp4: yes
                optional: true
          ```
-         (You might need to change `eth0` above, to the actual Ethernet interface name shown by the `ip addr` command.)
+         (You might need to change `eth0` above, to the actual Ethernet interface name shown by the `ip addr` command.  ALSO PLEASE READ [#3385](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330) CAREFULLY, IF ATTACHING AN EXTERNAL WIFI DEVICE!)
        * `/etc/netplan/02-iiab-config.yaml` should contain the "wifis:" section &mdash; populated with your building's actual WiFi-to-Internet SSID and password:
          ```
          network:
