@@ -251,7 +251,7 @@ OUTSIDE OF [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#th
 <strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
 -->
 
- &nbsp; &nbsp; (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) [was, up until Raspberry Pi OS Bullseye] started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service [however since Raspberry Pi OS Bookworm was released 2023-10-11, wpa-applicant appears to instead now be started by NetworkManager] (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
+ &nbsp; &nbsp; (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) [was, up until Raspberry Pi OS Bullseye] started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service [however since Raspberry Pi OS Bookworm was released 2023-10-11, wpa-supplicant appears to instead now be started by NetworkManager] (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
 
 ## List of Ports / Services
 
