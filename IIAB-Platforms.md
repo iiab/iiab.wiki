@@ -53,7 +53,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * ~Similar to Ubuntu 23.04, beware Munin might not start until reboot, complicating your IIAB install: [#3434](https://github.com/iiab/iiab/issues/3434)~
        * Optional/FYI: See `apt-key list` and `apt-key del` tips (above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings. -->
 
-2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L97) Lines 59-97 if necessary)_
+2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L98) Lines 59-98 if necessary)_
 
    * <a name="ubuntu-2404">[Ubuntu 24.04 LTS](https://launchpad.net/ubuntu/noble)</a> "Noble Numbat" ETA 2024-04-25 ([release schedule](https://discourse.ubuntu.com/t/noble-numbat-release-schedule/35649), [bugs](https://bugs.launchpad.net/ubuntu/noble), [draft release notes](https://discourse.ubuntu.com)) pre-releases generally work well with IIAB, as was first confirmed 2023-10-27: [#3662](https://github.com/iiab/iiab/issues/3662)
      * Pre-release "daily" builds are quickly installable as [Multipass VM's](https://multipass.run/install) &mdash; or download an ISO-or-similar to install onto a regular PC ([server live](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/), [server preinstalled](https://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/), [desktop live](https://cdimage.ubuntu.com/daily-live/current/), [desktop preinstalled](https://cdimage.ubuntu.com/daily-preinstalled/current/)).
@@ -67,7 +67,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
-3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L97) Lines 59-97 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L98) Lines 59-98 if necessary)_
 
    * <a name="raspios-11">Raspberry Pi OS "Bullseye" (based on Debian 11)</a> e.g. [64-bit with desktop](https://downloads.raspberrypi.com/raspios_arm64/images/) or [32-bit Lite](https://downloads.raspberrypi.com/raspios_lite_armhf/images/) if absolutely necessary.
    * [Raspberry Pi Desktop](https://www.raspberrypi.com/software/raspberry-pi-desktop/) for PC a.k.a. [Debian Bullseye with Raspberry Pi Desktop](https://downloads.raspberrypi.org/rpd_x86/images/) _(for PC, x86_64 VM, or Mac)_ will NOT work with modern Node.js apps — as a result of this distro's hybrid 32-bit and 64-bit CPU arch legacy (specifically, i386-instead-of-amd64 versions of python3 packages) which lead to serious Node.js 10.x problems across the board.  Sugarizer can be made to work if absolutely necessary.  But this is ENTIRELY AT YOUR OWN RISK.  Extensive details written up on 2021-07-21: [#2873](https://github.com/iiab/iiab/issues/2873)
