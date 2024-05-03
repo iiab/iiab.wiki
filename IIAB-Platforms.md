@@ -57,7 +57,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
 
    * <a name="ubuntu-2404">[Ubuntu 24.04 LTS](https://releases.ubuntu.com/24.04/)</a> "Noble Numbat" released 2024-04-25 ([release notes](https://discourse.ubuntu.com/t/noble-numbat-release-notes/39890)) pre-releases generally work well with IIAB, as was first confirmed 2023-10-27: [#3662](https://github.com/iiab/iiab/issues/3662)
      * A [pre-release of Kolibri 0.17](https://github.com/learningequality/kolibri/releases) is REQUIRED to work with Ubuntu 24.04's Python 3.12: [#3709](https://github.com/iiab/iiab/issues/3709#issuecomment-1962517952) [learningequality/kolibri#11892](https://github.com/learningequality/kolibri/issues/11892#issuecomment-1956642320) [learningequality/kolibri#11895](https://github.com/learningequality/kolibri/issues/11895#issuecomment-1962770762)
-     * KA Lite might not work, as a Python 2 virtualenv might no longer be practical: [#3711](https://github.com/iiab/iiab/issues/3711) [#3733](https://github.com/iiab/iiab/issues/3733)
+     * KA Lite might not work, as a Python 2 virtualenv appears no longer be practical: [#3733](https://github.com/iiab/iiab/issues/3733)
      * Beware Munin might not start until reboot on Raspberry Pi's especially, complicating your IIAB install.  Similar to what was first observed on Debian 12 and Ubuntu 23.04: [#3434](https://github.com/iiab/iiab/issues/3434)
      * Avoid Lokole for now: [#3528](https://github.com/iiab/iiab/issues/3528)
    * <a name="ubuntu-2410">[Ubuntu 24.10](https://launchpad.net/ubuntu/oracular)</a> "Oracular Oriole" is expected in October 2024 ([bugs](https://bugs.launchpad.net/ubuntu/oracular)) and should work well with IIAB on PCs and VMs especially:
