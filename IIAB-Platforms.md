@@ -53,7 +53,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * ~Similar to Ubuntu 23.04, beware Munin might not start until reboot, complicating your IIAB install: [#3434](https://github.com/iiab/iiab/issues/3434)~
        * Optional/FYI: See `apt-key list` and `apt-key del` tips (above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings. -->
 
-2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L98) Lines 59-98 if necessary)_
+2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L82-L98) Lines 82-98 if necessary)_
 
    * <a name="ubuntu-2404">[Ubuntu 24.04 LTS](https://releases.ubuntu.com/24.04/)</a> "Noble Numbat" released 2024-04-25 ([release notes](https://discourse.ubuntu.com/t/noble-numbat-release-notes/39890)) pre-releases generally work well with IIAB, as was first confirmed 2023-10-27: [#3662](https://github.com/iiab/iiab/issues/3662)
      * A [pre-release of Kolibri 0.17](https://github.com/learningequality/kolibri/releases) is REQUIRED to work with Ubuntu 24.04's Python 3.12: [#3709](https://github.com/iiab/iiab/issues/3709#issuecomment-1962517952) [learningequality/kolibri#11892](https://github.com/learningequality/kolibri/issues/11892#issuecomment-1956642320) [learningequality/kolibri#11895](https://github.com/learningequality/kolibri/issues/11895#issuecomment-1962770762)
@@ -67,7 +67,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
-3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L59-L98) Lines 59-98 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L82-L98) Lines 82-98 if necessary)_
 
    * <a name="ubuntu-2310">[Ubuntu 23.10](https://www.omgubuntu.co.uk/2023/10/ubuntu-23-10-new-features-download-link)</a> "Mantic Minotaur" ([release notes](https://discourse.ubuntu.com/t/mantic-minotaur-release-notes/35534)) was released 2023-10-12 and works well with IIAB on PCs and VMs especially, if you avoid Lokole ([#3528](https://github.com/iiab/iiab/issues/3528)).
      * More experimentally, IIAB can also be installed on Ubuntu 23.10 on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi), especially if your Raspberry Pi has 4+ GB RAM ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660), [wiki](https://wiki.ubuntu.com/ARM/RaspberryPi)).
