@@ -67,7 +67,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
       - Your PC, laptop or Mac must have a slot for built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
         - Insert a blank/new microSD card.
-      - Install [Raspberry Pi Imager 1.8.1+](https://www.raspberrypi.com/software/) onto your computer, then run the program.
+      - Install [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) onto your computer, then run the program.
       - Use Raspberry Pi Imager's **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card:
         1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Set username and password
@@ -79,7 +79,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    2. **_OR USE A RASPBERRY PI:_**
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - Insert a blank/new microSD card into your Raspberry Pi.
-      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager 1.8.1+](https://www.raspberrypi.com/software/) should appear on screen.
+      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#installing-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) should appear on screen.
         - OPTIONALLY use **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password.
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
         1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
