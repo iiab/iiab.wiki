@@ -117,7 +117,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 1. Both these VM methods work on Linux, Windows and (some!) Macs:
    - **[Install Multipass](https://multipass.run/install) to get moving quickly:**
-     * Set up a basic Ubuntu Server 22.04 VM, by running `multipass launch -n primary -c 2 -m 2G -d 25G` then `multipass shell`
+     * Set up a basic Ubuntu Server 24.04 VM, by running `multipass launch -n primary -c 2 -m 2G -d 25G` then `multipass shell`
      * Or, if you want your VM to also have an IP Address like 192.168.0.x, instead run these commands (as root) per [canonical/multipass#2537](https://github.com/canonical/multipass/issues/2537#issuecomment-1112142981): `snap install lxd` then `multipass set local.driver=lxd` then `multipass launch -n primary -c 2 -m 2G -d 25G --network enp1s0` (e.g. if your gateway interface is enp1s0) then `multipass shell`
      * _Either way, jump to Step 4. below!_
    - **Or download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) &mdash; noting its [M1/M2 Mac Warning](https://apple.stackexchange.com/a/422566):**  <!-- and Alternative Option:** -->
