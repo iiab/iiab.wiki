@@ -117,9 +117,10 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 1. Both these VM methods work on Linux, Windows and (some!) Macs:
    - **[Install Multipass](https://multipass.run/install) to get moving quickly:**
-     * Set up a basic Ubuntu Server 24.04 VM, by running `multipass launch -n primary -c 2 -m 2G -d 25G` then `multipass shell`
-     * Or, if you want your VM to also have an IP Address like 192.168.0.x, instead run these commands (as root) per [canonical/multipass#2537](https://github.com/canonical/multipass/issues/2537#issuecomment-1112142981): `snap install lxd` then `multipass set local.driver=lxd` then `multipass launch -n primary -c 2 -m 2G -d 25G --network enp1s0` (e.g. if your gateway interface is enp1s0) then `multipass shell`
+     * Set up a basic Ubuntu Server 24.04 VM, by running `multipass launch -n box -c 2 -m 2G -d 25G` then `multipass shell box`
+     * Or, if you want your VM to also have an IP Address like 192.168.0.x, instead run these commands (as root) per [canonical/multipass#2537](https://github.com/canonical/multipass/issues/2537#issuecomment-1112142981): `snap install lxd` then `multipass set local.driver=lxd` then `multipass launch -n box -c 2 -m 2G -d 25G --network enp1s0` (e.g. if your gateway interface is enp1s0) then `multipass shell box`
      * _Either way, jump to Step 4. below!_
+     * CAUTION: Keep the VM named `box` on Windows, to simplify your life!  Why?  In 2024 Multipass [requires](https://github.com/iiab/calibre-web/wiki#wrench-installation) that `/etc/hostname` (within any VM on Windows) never deviate from the original name of the VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346](https://github.com/canonical/multipass/issues/3346)) otherwise the VM can never be rebooted!
    - **Or download and install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) &mdash; noting its [M1/M2 Mac Warning](https://apple.stackexchange.com/a/422566):**  <!-- and Alternative Option:** -->
      * Prior to October 2022, VirtualBox did not run on Macs with M1 or M2 chips.  As of 2023, the VirtualBox M1/M2 warning (above) still applies (but can possibly be ignored?!)
      * CAUTION: Content such as Wikipedia (all ZIM files) does not yet work on M1/M2 Macs, no matter what virtualization product you use (Multipass, VirtualBox, Parallels or UTM).  See [#3039](https://github.com/iiab/iiab/issues/3039) for more details.
