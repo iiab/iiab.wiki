@@ -75,7 +75,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
         1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
         2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm!
+        3. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
    2. **_OR USE A RASPBERRY PI:_**
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - Optionally [update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader.
@@ -85,7 +85,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
         1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
         2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm!
+        3. Click **NEXT** and confirm!  Writing the OS to your microSD card will take a few minutes.
       - Reboot to launch the OS, and skip ahead to Step 4.
 2. Insert the microSD card into the Raspberry Pi and turn it on.
 3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible — as this allows an internal IIAB hotspot to be set up without confusion!
