@@ -65,7 +65,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 
 1. Install [64-bit Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) onto a microSD card: <!-- using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit): -->
    1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
-      - Your PC, laptop or Mac must have a slot for built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
+      - Your PC, laptop or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
         - Insert a blank/new microSD card.
       - Install [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) onto your computer, then run the program.
       - Use Raspberry Pi Imager's **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card:
