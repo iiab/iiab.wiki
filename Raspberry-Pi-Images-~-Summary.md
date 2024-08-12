@@ -24,7 +24,7 @@ To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023
 
    2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
 
-   3. Click **WRITE** to begin!
+   3. Click NEXT and confirm to begin!
 
 4. After the image has been written onto the microSD card &mdash; eject and remove the card from your Windows, macOS, or Linux computer.
 
