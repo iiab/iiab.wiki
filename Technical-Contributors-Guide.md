@@ -98,7 +98,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    4. The Raspberry Pi might reboot in the first few minutes, after applying system/security updates.
    5. Run `sudo iiab` as many times as necessary, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk/temperature and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    6. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607).  See also: [Find the IP address of your [IIAB] Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address)
-   7. Reboot the Raspberry Pi.
+   7. Reboot your IIAB (Raspberry Pi).
 5. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
 ### Install IIAB on an old laptop/PC
@@ -113,7 +113,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    4. Your laptop/PC might reboot in the first few minutes, after applying system/security updates.
    5. Run `sudo iiab` as many times as necessary, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    6. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607).  See also: [Find the IP address of your [IIAB] Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
-   7. Reboot your laptop/PC.
+   7. Reboot your IIAB (laptop/PC).
 4. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
 ### Install IIAB on a Virtual Machine
@@ -139,7 +139,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    4. The VM might reboot in the first few minutes, after applying system/security updates.
    5. Run `sudo iiab` as many times as necessary, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
    6. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607).  See also: [Find the IP address of your [IIAB] Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
-   7. Reboot the VM.
+   7. Reboot your IIAB (VM).
 3. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
 ## :female_detective: Understanding Ansible
