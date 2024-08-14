@@ -78,7 +78,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
         3. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
    2. **_OR USE A RASPBERRY PI:_**
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
-        - Optionally [update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader.
+        - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader (especially if it's older than 2023!)
         - Insert a blank/new microSD card into your Raspberry Pi.
       - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) should appear on screen.
         - OPTIONALLY use **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password.
