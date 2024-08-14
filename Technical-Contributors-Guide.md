@@ -175,7 +175,7 @@ Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 t
 - [9-local-addons](https://github.com/iiab/iiab/tree/master/roles/9-local-addons)
 - [network](https://github.com/iiab/iiab/tree/master/roles/network)
 
-Click on Stages 1 to 9 above for descriptions of their specific purposes.
+Click on the 10 Stages and network role above, for descriptions of their specific purposes.
 
 In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (using Ansible [facts](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html)) to set Ansible variables, which guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
 
