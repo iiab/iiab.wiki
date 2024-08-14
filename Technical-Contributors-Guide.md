@@ -88,7 +88,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
         3. Click **NEXT** and confirm!  Writing the OS to your microSD card will take a few minutes.
       - Reboot to launch the OS, and skip ahead to Step 4.
 2. Insert the microSD card into the Raspberry Pi and turn it on.
-3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible — to set up the Raspberry Pi's internal IIAB hotspot without confusion!
+3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible — so the Raspberry Pi's internal IIAB hotspot can be created without confusion!
    - If Ethernet is impossible in your situation, use Wi-Fi instead (to connect your Raspberry Pi to the Internet).
    - If your Raspberry Pi is "headless", figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["Find the IP address of your [IIAB] Raspberry Pi"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also useful!)
 4. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh username@192.168.0.x`), to run these commands:
