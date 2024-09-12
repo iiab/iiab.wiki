@@ -21,7 +21,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 ### Windows
 
-1. In File Manager, double-click the downloaded file (e.g. **imager_1.9.0.exe**) to install it.
+1. In File Manager, double-click the downloaded file (e.g. **imager-1.9.0.exe**) to install it.
 2. **Raspberry Pi Imager** should now be in your Windows Start menu.  _However you need to launch it in a different way — so proceed to Step 3._  <!--On my Windows 10 machine, after doing the install process, there is a new-->
 3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command:
    ```
