@@ -66,7 +66,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
 
 ### macOS
 
-1. Open the downloaded file (e.g. ```imager_1.9.0.dmg```) in **Finder** by double clicking on it.
+1. Open the downloaded file (e.g. ```Raspberry.Pi.Imager-1.9.0.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
 3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be in **Applications > Utilities** &mdash; if you want to use it often, drag Terminal.app to the menu bar at the top of your screen)
    ```
