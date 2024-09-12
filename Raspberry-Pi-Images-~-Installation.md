@@ -43,12 +43,11 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
 2. If your OS is **Raspberry Pi OS with desktop**, run `sudo apt install rpi-imager` (this will install or upgrade **Raspberry Pi Imager**).  Proceed to Step 4.
-3. If your OS is Ubuntu for x86 (Desktop version), then run:
+3. If your OS is Ubuntu for x86 (Desktop version), then download and run:
    ```
-   cd ~/Downloads
-   sudo apt install ./imager_1.9.0_amd64.deb    # ADJUST VERSION NUMBER AS NECESSARY!
+   ./Raspberry_Pi_Imager-1.9.0-x86_64.AppImage    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
-4. Check that it's now installed at: **/usr/bin/rpi-imager**
+4. Arrange for it to be installed at **/usr/bin/rpi-imager** (using a symlink if absolutely necessary).
 5. Run this command:
    ```
    sudo rpi-imager --repo http://iiab.io/fast.json
