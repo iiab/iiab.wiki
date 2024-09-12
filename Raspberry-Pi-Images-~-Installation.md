@@ -43,7 +43,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
 2. If your OS is **Raspberry Pi OS with desktop**, run `sudo apt install rpi-imager` (this will install or upgrade **Raspberry Pi Imager**).  Proceed to Step 4.
-3. If your OS is Ubuntu for x86 (Desktop version), then download and run:
+3. If your OS is Ubuntu for x86 (Desktop version), then [download](https://github.com/raspberrypi/rpi-imager/releases/download/v1.9.0/Raspberry_Pi_Imager-1.9.0-x86_64.AppImage) and run:
    ```
    ./Raspberry_Pi_Imager-1.9.0-x86_64.AppImage    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
