@@ -47,7 +47,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
    ```
    ./Raspberry_Pi_Imager-1.9.0-x86_64.AppImage    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
-4. Arrange for it to be installed at **/usr/bin/rpi-imager** (using a symlink if absolutely necessary).
+4. Arrange for it to be installed at **/usr/bin/rpi-imager** (create a symlink if absolutely necessary).
 5. Run this command:
    ```
    sudo rpi-imager --repo http://iiab.io/fast.json
