@@ -56,7 +56,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        * ~Similar to Ubuntu 23.04, beware Munin might not start until reboot, complicating your IIAB install: [#3434](https://github.com/iiab/iiab/issues/3434)~
        * Optional/FYI: See `apt-key list` and `apt-key del` tips (above) for more about legacy/deprecated keyring /etc/apt/trusted.gpg warnings. -->
 
-2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L82-L99) Lines 82-99 if necessary)_
+2) **The following OS's are THEORETICALLY POSSIBLE, but may require extensive babysitting to get right:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L85-L100) Lines 85-100 if necessary)_
 
    * <a name="ubuntu-2410">[Ubuntu 24.10](https://launchpad.net/ubuntu/oracular)</a> "Oracular Oriole" final release is expected [2024-10-10](https://discourse.ubuntu.com/t/oracular-oriole-release-schedule/36460) ([release notes](https://discourse.ubuntu.com/t/oracular-oriole-release-notes/44878), [bugs](https://bugs.launchpad.net/ubuntu/oracular)) and its pre-releases already work well with IIAB, on PCs and VMs especially:
      * Pre-release "daily" builds are quickly installable as [Multipass VM's](https://multipass.run/install) &mdash; or download an ISO-or-similar to install onto a regular PC ([server live](https://cdimage.ubuntu.com/ubuntu-server/daily-live/current/), [server preinstalled](https://cdimage.ubuntu.com/ubuntu-server/daily-preinstalled/current/), [desktop live](https://cdimage.ubuntu.com/daily-live/current/), [desktop preinstalled](https://cdimage.ubuntu.com/daily-preinstalled/current/)).
@@ -69,7 +69,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
-3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L82-L99) Lines 82-99 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L85-L100) Lines 85-100 if necessary)_
 
    * <a name="linuxmint-21">[Linux Mint 21.3+](https://www.linuxmint.com/rel_vanessa_cinnamon_whatsnew.php)</a> <!--https://linuxmint.com/rel_ulyana_cinnamon.php--> works very well (OS is built on Ubuntu 22.04) if your community needs a graphical desktop on the very same machine as Internet-in-a-Box: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501), [PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_.
    * <a name="ubuntu-2204">[Ubuntu 22.04 LTS](https://releases.ubuntu.com/22.04/)</a> "Noble Numbat" released 2024-04-25 ([release notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) works well on PC, or more experimentally on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660)).
