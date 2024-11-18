@@ -1,6 +1,6 @@
 * [Frequently Asked Questions](https://wiki.iiab.io/go/FAQ)
 * [Technical Contributors Guide](./Technical-Contributors-Guide)
-* [Technical Contributors Guide (ES)](./Technical-Contributors-Guide(ES))
+* [Technical Contributors Guide (ES)](./Technical-Contributors-Guide-(ES))
 * Raspberry Pi Images
   * [Summary](./Raspberry-Pi-Images-~-Summary)
   * [Installation](./Raspberry-Pi-Images-~-Installation)
