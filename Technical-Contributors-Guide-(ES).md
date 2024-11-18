@@ -218,20 +218,20 @@ Instructions:
 
 ## :bowtie: Reporta un Error
 
-Please post bug reports and feature requests to GitHub here:
+Por favor, publica informes de errores y solicitudes de funciones en GitHub aquí:
 
 https://github.com/iiab/iiab/issues _(click **New issue**)_
 
-## :mechanic: Contribuyendo
+## :mechanic: ¡Contribuye!
 
-Contributions, field reports, and feature requests are WELCOME !
+¡Tus contribuciones, informes de campo y solicitudes de funciones son BIENVENIDAS!
 
-**_Please also see ["How can I help?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and consider [contacting us](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directly, Thanks!_**
+**_Consulta también ["¿Cómo puedo ayudar?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) en [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) y considera [contactarnos](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directamente. ¡Gracias!
 
 ## :open_hands: Muestra tu apoyo
 
-Give a ⭐️ (top of https://github.com/iiab/iiab) if you like this project!
+¡Dale una ⭐ (top of https://github.com/iiab/iiab) si te gusta este proyecto!
 
 ## Agradecimientos
 
-Profound thanks to [Arky](https://github.com/arky) who inspired and wrote the original [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide) in 2017.
+Profundo agradecimiento a [Arky](https://github.com/arky) quien inspiró y escribió la [Guía para Colaboradores de IIAB](https://github.com/iiab/iiab/wiki/IIAB-Contributors-Guide) original en 2017.
