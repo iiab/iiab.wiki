@@ -9,18 +9,18 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 
 # :bookmark_tabs: Tabla de contenidos
 
-1. [Antes de empezar](#goggles-before-you-begin)
-2. [Requerimientos](#hammer-requirements)
-3. [Ejemplos para Empezar](#construction_worker-getting-started-examples)
-   1. [Instalar IIAB en Raspberry Pi](#install-iiab-on-raspberry-pi)
-   2. [Instalar IIAB en una laptop/PC antigua](#install-iiab-on-an-old-laptoppc)
-   3. [Instalar IIAB en una Máquina virtual](#install-iiab-on-a-virtual-machine)
-4. [Comprendiendo Ansible](#female_detective-understanding-ansible)
-5. [Compartir Pantalla de Bajo Ancho de Banda](#technologist-low-bandwidth-screen-sharing)
-6. [Reportar un Error](#bowtie-report-a-bug)
-7. [Contribuyendo](#mechanic-contributing)
-8. [Muestra tu apoyo](#open_hands-show-your-support)
-9. [Agradecimientos](#acknowledgements)
+1. [Antes de empezar](#goggles-Antes-de-empezar)
+2. [Requerimientos](#hammer-Requerimientos)
+3. [Ejemplos para Empezar](#construction_worker-Ejemplos-para-Empezar)
+   1. [Instalar IIAB en Raspberry Pi](#Instalar-iiab-en-raspberry-pi)
+   2. [Instalar IIAB en una laptop/PC antigua](#instalar-iiab-en-una-laptoppc-antigua)
+   3. [Instalar IIAB en una Máquina virtual](#instalar-iiab-en-una-máquina-virtual)
+4. [Comprendiendo Ansible](#female_detective-Comprendiendo-Ansible)
+5. [Compartir Pantalla de Bajo Ancho de Banda](#technologist-Compartir-Pantalla-de-Bajo-Ancho-de-Banda)
+6. [Reportar un Error](#bowtie-Reporta-un-Error)
+7. [¡Contribuye!](#mechanic-¡Contribuye!)
+8. [Muestra tu apoyo](#open_hands-Muestra-tu-apoyo)
+9. [Agradecimientos](#Agradecimientos)
 
 ## :goggles: Antes de empezar
 
@@ -63,19 +63,19 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
         - Instead of (2) above: If your Raspberry Pi is "headless", you also need to [set up its username and password in advance](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-a-user), within `userconf.txt` on the boot partition of the microSD card.
         - Instead of (3) above: If necessary, you can set up [wpa_supplicant.conf for headless Wi-Fi](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2) in advance. -->
 
-1.Instala [Raspberry Pi OS de 64 bits](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) en una tarjeta microSD:    
-       1. SI TIENES UNA PC, LAPTOP O MAC:       
-          - Tu laptop, PC o Mac debe tener una ranura integrada para tarjetas SD, o un [lector de tarjetas](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) USB externo (típicamente $10).         
-          - Inserta una tarjeta microSD nueva o en blanco.      
-          - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora y luego ejecuta el programa.             - Usa las **Opciones Avanzadas de Raspberry Pi Imager (botón de engranaje ⚙️ en la parte inferior derecha, o equivalentemente Ctrl-Shift-X)** 
-               Para pre-configurar tu tarjeta microSD:         
-               1. Habilita SSH
-               2. Establece nombre de usuario y contraseña
-               3. SI UN CABLE ETHERNET (a Internet) NO ESTÁ ABSOLUTAMENTE DISPONIBLE PARA TU Raspberry Pi, entonces "Configura una LAN inalámbrica" (ingresa un SSID y contraseña de Wi-Fi válidos).       
-                   - Instala Raspberry Pi OS de 64 bits en tu tarjeta microSD:         
-                       1. Haz clic en ELEGIR SO para seleccionar cualquier versión de Raspberry Pi OS de 64 bits.
-                       2. Haz clic en ELEGIR ALMACENAMIENTO para especificar en qué tarjeta microSD debe escribirse.
-                       3. Haz clic en SIGUIENTE y confirma. Escribir el sistema operativo en tu tarjeta microSD tomará unos minutos.
+1. Install [64-bit Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) onto a microSD card: <!-- using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit): -->
+   1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
+      - Your laptop, PC or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
+        - Insert a blank/new microSD card.
+      - Install [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) onto your computer, then run the program.
+      - Use Raspberry Pi Imager's **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card:
+        1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
+        2. Set username and password
+        3. IF AN ETHERNET CABLE (to the Internet) IS ABSOLUTELY NOT AVAILABLE FOR YOUR Raspberry Pi, then "Configure wireless LAN" (enter a valid Wi-Fi SSID and password).
+      - Install _64-bit Raspberry Pi OS_ onto your microSD card:
+        1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
+        2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
+        3. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
    2. **_OR USE A RASPBERRY PI:_**
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader (especially if it's older than 2023!)
@@ -142,7 +142,7 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
    7. Reboot your IIAB (VM).
 3. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
 
-## :female_detective: Entendiendo Ansible
+## :female_detective: Comprendiendo Ansible
 
 IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
 
@@ -194,27 +194,28 @@ Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB
 
 For details on how IIAB installs the very latest Ansible, see: [/opt/iiab/iiab/scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 
-## :technologist: Low-Bandwidth Screen Sharing
+## :technologist: Compartir Pantalla de Bajo Ancho de Banda
 
-Live collaboration with developing countries over low-bandwidth connections is possible!
+¡La colaboración en vivo con países en vías de desarrollo a través de conexiones de bajo ancho de banda es posible!
 
-Everyone will be able to type simultaneously in the same [Linux Terminal (command-line interface)](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide).
+Todos podrán escribir simultáneamente en la misma [Terminal Linux (command-line interface)](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide).
 
-Instructions:
+Instrucciones:
 
-1. Invite people to [ssh](https://www.baeldung.com/cs/ssh-intro) to your Internet-in-a-Box (IIAB).
-   1. To simplify, ask each person to log into the same account, e.g. username [iiab-admin](https://github.com/iiab/iiab/tree/master/roles/iiab-admin#readme).
-   2. You can remind everyone who's already logged into your IIAB, by running:<br>`sudo wall "Hi everyone! Remember to log in as username iiab-admin"`
-2. The [screen command](https://linuxize.com/post/how-to-use-linux-screen/) should already be installed.  But if not, run: `sudo apt install screen`
-   - Later you might consider the more advanced features of [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) and/or [byobu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-byobu-for-terminal-management-on-ubuntu-16-04.amp).
-3. Run `screen -ls` to see if somebody else has already started a screen session:
-   - If you DO see "There is a screen on:" then run `screen -x` to join a pre-existing screen session.
-   - If you DON'T see "There is a screen on:" then you are the 1st person to arrive — so run `screen` to start a screen session for everyone.
-4. _Everybody who's connected can now type and run commands together!_
-5. Type **Ctrl-a ?** for help.
-   - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) during future screen sessions, run: `echo "defshell -bash" >> ~/.screenrc`
-6. If you want to end the screen sharing session for everyone, run: `exit`
-7. Optional: [advanced tips](https://gist.github.com/jctosta/af918e1618682638aa82).
+1. Invita personas a [ssh](https://www.baeldung.com/cs/ssh-intro) tu Internet-in-a-Box (IIAB).
+   1. Para simplificarlo, pide a cada persona iniciar sesión en la misma cuenta, e.j. username [iiab-admin](https://github.com/iiab/iiab/tree/master/roles/iiab-admin#readme).
+   2. Puedes recordar a todos los que ya han iniciado sesión en tu IIAB, ejecutando:<br>`sudo wall "¡Hola a todos! Recuerden iniciar sesión como username iiab-admin"`
+2. El [comando screen](https://linuxize.com/post/how-to-use-linux-screen/) debería estar ya instalado. Pero si no es así, ejecuta:
+`sudo apt install screen`
+       -Más tarde podrías considerar las características más avanzadas de [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) y/o [byobu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-byobu-for-terminal-management-on-ubuntu-16-04.amp).
+3. Ejecuta `screen -ls` para ver si alguien más ya ha iniciado una sesión de pantalla:
+   - Si ves "There is a screen on:", entonces ejecuta screen -x para unirte a una sesión de pantalla preexistente.
+   - Si NO ves "There is a screen on:", entonces eres la primera persona en llegar, así que ejecuta screen para iniciar una sesión de pantalla para todos.
+4. ¡Todos los que estén conectados ahora pueden escribir y ejecutar comandos juntos!
+5. Escribe **Ctrl-a ?** para obtener ayuda.
+Si deseas la [compleción de tabulador](https://en.wikipedia.org/wiki/Command-line_completion) durante futuras sesiones de pantalla, ejecuta: `echo "defshell -bash" >> ~/.screenrc`
+6.Si quieres terminar la sesión para todos, escribe: `exit`
+7. Opcional: [consejos avanzados](https://gist.github.com/jctosta/af918e1618682638aa82).
 
 ## :bowtie: Reporta un Error
 
