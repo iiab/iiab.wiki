@@ -1,4 +1,4 @@
-# _As of December 2021, please see Internet-in-a-Box's NEW [Contributors Guide](https://github.com/iiab/iiab/wiki/Contributors-Guide) !_
+# _As of December 2021, please see Internet-in-a-Box's NEW [Contributors Guide](https://github.com/iiab/iiab/wiki/Contributors-Guide-(EN)) !_
 
 <br>
 
