@@ -18,7 +18,7 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 4. [Comprendiendo Ansible](#female_detective-Comprendiendo-Ansible)
 5. [Compartir Pantalla de Bajo Ancho de Banda](#technologist-Compartir-Pantalla-de-Bajo-Ancho-de-Banda)
 6. [Reportar un Error](#bowtie-Reporta-un-Error)
-7. [¡Contribuye!](#mechanic-¡Contribuye!)
+7. [Contribuye](#mechanic-Contribuye)
 8. [Muestra tu apoyo](#open_hands-Muestra-tu-apoyo)
 9. [Agradecimientos](#Agradecimientos)
 
@@ -223,7 +223,7 @@ Por favor, publica informes de errores y solicitudes de funciones en GitHub aqu�
 
 https://github.com/iiab/iiab/issues _(click **New issue**)_
 
-## :mechanic: ¡Contribuye!
+## :mechanic: Contribuye
 
 ¡Tus contribuciones, informes de campo y solicitudes de funciones son BIENVENIDAS!
 
