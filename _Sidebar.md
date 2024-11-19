@@ -1,5 +1,5 @@
 * [Frequently Asked Questions](https://wiki.iiab.io/go/FAQ)
-* [Contributors Guide](./Contributors-Guide)
+* [Contributors Guide (EN)](./Contributors-Guide-(EN))
 * [Guía para contribuidores](./Guía-para-contribuidores)
 * Raspberry Pi Images
   * [Summary](./Raspberry-Pi-Images-~-Summary)
