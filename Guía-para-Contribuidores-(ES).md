@@ -12,7 +12,7 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 1. [Antes de empezar](#goggles-Antes-de-empezar)
 2. [Requerimientos](#hammer-Requerimientos)
 3. [Ejemplos para Empezar](#construction_worker-Ejemplos-para-Empezar)
-   1. [Instalar IIAB en Raspberry Pi](#Instalar-iiab-en-raspberry-pi)
+   1. [Instalar IIAB en una Raspberry Pi](#Instalar-iiab-en-una-raspberry-pi)
    2. [Instalar IIAB en una laptop o PC antigua](#instalar-iiab-en-una-laptop-o-pc-antigua)
    3. [Instalar IIAB en una Máquina Virtual](#instalar-iiab-en-una-máquina-virtual)
 4. [Comprendiendo Ansible](#female_detective-Comprendiendo-Ansible)
