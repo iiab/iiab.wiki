@@ -221,13 +221,13 @@ Si deseas la [compleción de tabulador](https://en.wikipedia.org/wiki/Command-li
 
 Por favor, publica informes de errores y solicitudes de funciones en GitHub aquí:
 
-https://github.com/iiab/iiab/issues _(click **New issue**)_
+https://github.com/iiab/iiab/issues _(Da clic en **New issue**)_
 
 ## :mechanic: Contribuye
 
 ¡Tus contribuciones, informes de campo y solicitudes de funciones son BIENVENIDAS!
 
-*Consulta también ["¿Cómo puedo ayudar?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) en [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) y considera [contactarnos](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directamente. ¡Gracias!
+Consulta también ["¿Cómo puedo ayudar?"](https://wiki.iiab.io/go/FAQ#How_can_I_help%3F) en [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) y considera [contactarnos](https://wiki.iiab.io/go/FAQ#What_are_the_best_places_for_community_support%3F) directamente. ¡Gracias!
 
 ## :open_hands: Muestra tu apoyo
 
