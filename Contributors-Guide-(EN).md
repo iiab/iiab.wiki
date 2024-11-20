@@ -34,7 +34,7 @@ Please avoid Docker, as our [Ansible](#female_detective-understanding-ansible) p
 
 In all cases, check out [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) and the HOW-TO videos on Internet-in-a-Box's [YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  Also consider our [upcoming milestones](https://github.com/iiab/iiab/milestones) on GitHub.
 
-_To begin, most people should use IIAB's 1-line installer to get the very latest, from: https://download.iiab.io_
+_To begin, most people should use IIAB's 1-line installer to get the very latest: https://download.iiab.io_
 
 Or if you're impatient, have a Raspberry Pi handy, and don't mind older software, [install an IIAB image](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) direct to a microSD card (that is immediately insertable into almost any Raspberry Pi).
 
