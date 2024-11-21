@@ -144,19 +144,19 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
 
 ## :female_detective: Comprendiendo Ansible
 
-IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) to install and configure all software packages.  Ansible uses [playbooks](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks.html) (let's call them [roles](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html) from here onwards) as human-readable instruction files, in the [YAML](https://yaml.org/) format.  An example IIAB role is `1-prep` (Stage 1) here: 
+IIAB utiliza [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) para instalar y configurar todos los paquetes de software. Ansible utiliza [playbooks](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks.html) (a partir de ahora los llamaremos [roles](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_reuse_roles.html)) como archivos de instrucciones legibles por humanos, en formato [YAML](https://yaml.org/). Un ejemplo de rol de IIAB es `1-prep` (Etapa 1) aquí:
 
 ```
 ├── roles
 │   ├── 1-prep
 │   │   ├── defaults
-│   │   │   └── main.yml (role variables, can also be defined in /opt/iiab/iiab/vars/default_vars.yml, and overridden by /etc/iiab/local_vars.yml)
+│   │   │   └── main.yml (Variables de Rol, también se puede definir en: /opt/iiab/iiab/vars/default_vars.yml, y sobreescrito por /etc/iiab/local_vars.yml)
 │   │   ├── README.adoc
 │   │   ├── tasks
-│   │   │   ├── main.yml (actions [Ansible modules] that install this role)
+│   │   │   ├── main.yml (acciones [Módulos de Ansible] que instalan este rol)
 │   │   │   └── ...
 │   │   └── templates
-│   │       ├── iiab.env.j2 (or any text file, that uses Jinja2 templating e.g. {% <variable> %}, to substitute in Ansible variable values)
+│   │       ├── iiab.env.j2 (o cualquier archivo de texto, que utilice plantillas Jinja2 e.j. {% <variable> %}, para reemplazar los valores de las variables de Ansible)
 │   │       └── ...
 │   ├── 2-common
 │   │   ├── README.adoc
@@ -164,7 +164,7 @@ IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version
 │   │   └── templates
 ```
 
-Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 to 9, and finally runs the network role:
+Ansible instala IIAB en etapas, empezando por la inicialización (0-init), luego las etapas 1 a 9, y finalmente configura la red:
 
 - [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
 - [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
@@ -178,21 +178,21 @@ Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 t
 - [9-local-addons](https://github.com/iiab/iiab/tree/master/roles/9-local-addons)
 - [network](https://github.com/iiab/iiab/tree/master/roles/network)
 
-Click on the 10 Stages and network role above, for descriptions of their specific purposes.
+ Haz clic en los 10 Etapas y el rol de red de arriba para obtener descripciones de sus propósitos específicos.
 
-In summary, Ansible [gathers system info](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (using Ansible [facts](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html)) to set Ansible variables, which guide IIAB's software installation process.  Execution follows a sequence of cascading steps:
+En resumen, Ansible [recopila información del sistema](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact) (utilizando [facts](https://docs.ansible.com/ansible/latest/playbook_guide/playbooks_vars_facts.html)) de Ansible, para establecer variables de Ansible, que guían el proceso de instalación de software de IIAB. La ejecución sigue una secuencia de pasos en cascada:
 
-1. The bash script [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install) (in /opt/iiab/iiab) uses Ansible to run [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
+1. El script bash [./iiab-install](https://github.com/iiab/iiab/blob/master/iiab-install)(en /opt/iiab/iiab) utiliza Ansible para ejecutar [/opt/iiab/iiab/iiab-stages.yml](https://github.com/iiab/iiab/blob/master/iiab-stages.yml)
 
-2. `iiab-stages.yml` calls 9+ stages (these are the numbered directories above, in [/opt/iiab/iiab/roles](https://github.com/iiab/iiab/tree/master/roles)) and then the network role.  It avoids repeating any of these 9 core install stages (in case of Internet glitches etc) by keeping a counter ("STAGE") in `/etc/iiab/iiab.env`  (Aside: the [network](https://github.com/iiab/iiab/tree/master/roles/network) role can also later be run using [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
+2. `iiab-stages.yml` llama a 9+ etapas (estos son los directorios numerados anteriores, en [/opt/iiab/iiab/roles](https://github.com/iiab/iiab/tree/master/roles)) y luego el rol de red.Evita repetir las 9 etapas principales de instalación (en caso de problemas de Internet, etc.) utilizando un contador en ("STAGE") `/etc/iiab/iiab.env` (Aparte: la [network](https://github.com/iiab/iiab/tree/master/roles/network) el rol también se puede ejecutar más tarde usando [./iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network))
 
-3. Each stage has a `<role>/tasks/main.yml` <!--(formerly &lt;role&gt;/meta/main.yml)--> to invoke all needed roles and tasks.
+3. Cada etapa tiene un `<role>/tasks/main.yml` <!--(formerly &lt;role&gt;/meta/main.yml)--> para invocar todos los roles y tareas necesarios.
 
-Please refer to the [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture) and [IIAB Variables]( https://github.com/iiab/iiab/wiki/IIAB-Variables) pages for more detail.
+Por favor, consulte las páginas de [Arquitectura de IIAB](https://github.com/iiab/iiab/wiki/IIAB-Architecture) y [Variables de IIAB]( https://github.com/iiab/iiab/wiki/IIAB-Variables) para más detalles.
 
-Please also review "What is Ansible and what version should I use?" at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
+Por favor, también revise "¿Qué es Ansible y qué versión debería usar?" en las [Preguntas Frecuentes](https://wiki.iiab.io/go/FAQ).
 
-For details on how IIAB installs the very latest Ansible, see: [/opt/iiab/iiab/scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)
+Para conocer más detalles sobre cómo IIAB instala la última versión de Ansible, consulte: [/opt/iiab/iiab/scripts/ansible]
 
 ## :technologist: Compartir Pantalla de Bajo Ancho de Banda
 
