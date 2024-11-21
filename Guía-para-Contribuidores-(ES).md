@@ -63,25 +63,25 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
         - Instead of (2) above: If your Raspberry Pi is "headless", you also need to [set up its username and password in advance](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-a-user), within `userconf.txt` on the boot partition of the microSD card.
         - Instead of (3) above: If necessary, you can set up [wpa_supplicant.conf for headless Wi-Fi](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2) in advance. -->
 
-1. Install [64-bit Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) onto a microSD card: <!-- using the [most recent 64-bit image](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit): -->
-   1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
-      - Your laptop, PC or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
-        1. Insert a blank/new microSD card.
-      - Install [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) onto your computer, then run the program.
-      - Use Raspberry Pi Imager's **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card:
-        1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
-        2. Set username and password
-        3. IF AN ETHERNET CABLE (to the Internet) IS ABSOLUTELY NOT AVAILABLE FOR YOUR Raspberry Pi, then "Configure wireless LAN" (enter a valid Wi-Fi SSID and password).
-      - Install _64-bit Raspberry Pi OS_ onto your microSD card:
-        1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
-        2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
-   2. **_OR USE A RASPBERRY PI:_**
-      - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
-        - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader (especially if it's older than 2023!)
-        - Insert a blank/new microSD card into your Raspberry Pi.
-      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) should appear on screen.
-        - OPTIONALLY use **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl-Shift-X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password.
+1. Instala el sistema operativo de Raspberry, [64-bit Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) en una tarjeta microSD: <!-- usando la [imagen de 64-bit más reciente ](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit): -->
+   1. **_Si tienes una PC, LAPTOP O MAC:_**
+      - Tu laptop, PC or Mac debe tener una ranura incorporada para tarjetas SD, o un [lector de tarjetas USB externo](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (típicamente de $10).
+        1. Inserte una tarjeta microSD en blanco o nueva.
+      - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora, después corre el programa.
+      - Use las **Opciones Avanzadas del Raspberry Pi Imager (botón de engranaje ⚙️ en la parte inferior derecha, o Ctrl-Shift-X)** para preconfigurar su tarjeta microSD:
+        1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro)
+        2. Establece un nombre de usuario y contraseña. 
+        3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
+      - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD::
+        1. Clic **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
+        2. Clic **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
+        3. Clic **SIGUIENTE** y ,¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+   2. **_O USE UNA RASPBERRY PI:_**
+      - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
+        - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
+        - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
+      - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
+        -Opcionalmente: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
         1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
         2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
