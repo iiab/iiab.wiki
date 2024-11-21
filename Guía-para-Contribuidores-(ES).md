@@ -72,25 +72,26 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
         1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Establece un nombre de usuario y contraseña. 
         3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
-      - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD::
+      - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Clic **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Clic **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Clic **SIGUIENTE** y ,¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        3. Clic **SIGUIENTE** y ,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
         -Opcionalmente: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
-      - Install _64-bit Raspberry Pi OS_ onto your microSD card:
-        1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
-        2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm!  Writing the OS to your microSD card will take a few minutes.
-      - Reboot to launch the OS, and skip ahead to Step 4.
-2. Insert the microSD card into the Raspberry Pi and turn it on.
-3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible — so the Raspberry Pi's internal IIAB hotspot can be created without confusion!
-   - If Ethernet is impossible in your situation, use Wi-Fi instead (to connect your Raspberry Pi to the Internet).
-   - If your Raspberry Pi is "headless", figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["Find the IP address of your [IIAB] Raspberry Pi"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also useful!)
+      - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
+        1. Clic **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
+        2. Clic **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
+        3. Clic **SIGUIENTE** y ,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+      - Reinicie para iniciar el sistema operativo y vaya al paso 4.
+2. Inserte la tarjeta microSD en el Raspberry Pi y enciéndalo.
+3. Conecta tu Raspberry Pi a Internet, preferiblemente usando un cable Ethernet, para evitar confusiones durante la creación del punto de acceso Wi-Fi interno de IIAB.
+   - Si no es posible usar un cable Ethernet, utiliza Wi-Fi para conectar tu Raspberry Pi a Internet.
+   - Si tu Raspberry Pi es "headless", averigua su dirección IP (por ejemplo, en la red de tu hogar) para poder conectarte a él mediante SSH. Por lo general, es 192.168.0.x &mdash; .Utiliza la guía oficial de Raspberry Pi ["Encuentra la dirección IP de tu Raspberry Pi [IIAB]"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address).
+If your Raspberry Pi is "headless", figure out its IP Address (e.g. on your home's network) so you can ssh into it.  Typically this is 192.168.0.x &mdash; use Raspberry Pi's official ["Find the IP address of your [IIAB] Raspberry Pi"](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) instructions or these [additional tips](https://www.raspberrypistarterkits.com/how-to/find-raspberry-pi-ip-address/).  (Ubuntu's own instructions for [determining the Pi’s IP address](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server) are also useful!)
 4. Open a Terminal on the Raspberry Pi, using an attached screen or a remote connection (e.g. `ssh username@192.168.0.x`), to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl iiab.io/install.txt | bash`
