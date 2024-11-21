@@ -192,7 +192,7 @@ Por favor, consulte las páginas de [Arquitectura de IIAB](https://github.com/ii
 
 Por favor, también revise "¿Qué es Ansible y qué versión debería usar?" en las [Preguntas Frecuentes](https://wiki.iiab.io/go/FAQ).
 
-Para conocer más detalles sobre cómo IIAB instala la última versión de Ansible, consulte: [/opt/iiab/iiab/scripts/ansible]
+Para conocer más detalles sobre cómo IIAB instala la última versión de Ansible, consulte: [/opt/iiab/iiab/scripts/ansible](https://github.com/iiab/iiab/blob/master/scripts/ansible)
 
 ## :technologist: Compartir Pantalla de Bajo Ancho de Banda
 
