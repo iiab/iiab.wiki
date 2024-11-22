@@ -89,4 +89,4 @@ Optional reading: [Which OS should I use with IIAB, on my Raspberry Pi?](https:/
 | Raspberry Pi OS Lite (32-bit) | MEDICAL | 0.9G&nbsp;.xz (5.0G&nbsp;.img) | 32 on Raspberry Pi 5, 400<br>19-32 on Raspberry Pi 3 B+, 4<br>10-30 on Raspberry Pi Zero W, Zero 2 W & 3 | Medical Edition.  32-bit OS (headless) so it works in the original 32-bit Pi Zero W. |
 <!--| <strike>Experimental</strike> | <strike>Ubuntu 20.04</strike> | <strike>Server</strike> | <strike>64</strike> | <strike>SMALL</strike> | <strike>7.3 GB</strike> | <strike>15 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3) <br><br> _Ubuntu 19.10.1 USED TO OFFER 32 (RPi 3 B+ & 4) or 28 (RPi Zero W & 3)_</strike> | <strike>No</strike> | <strike>USED TO BE ~10% Faster (64-bit)</strike> |-->
 
-As of November 2024, also consider this [7.7 GB image](https://download.iiab.io/8.2/iiab-8.2-240923-raspios-64-starter-w2-g4dd927c.img) shipped by the [Wikipedia Store](https://store.wikimedia.org/).
+_As of November 2024, also consider this [7.7 GB image](https://download.iiab.io/8.2/iiab-8.2-240923-raspios-64-starter-w2-g4dd927c.img) shipped by the [Wikipedia Store](https://store.wikimedia.org/)._
