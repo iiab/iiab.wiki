@@ -136,11 +136,11 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
    1. Asegúrate de estar en línea. Para verificar, ejecuta: `ping mit.edu`
    2. Ejecuta esto para instalar IIAB: `curl iiab.io/install.txt | bash`
    3. ¡Sigue las instrucciones en pantalla cuidadosamente! .Lee ["¿Qué servicios (aplicaciones de IIAB) se sugieren durante la instalación?"](https://wiki.iiab.io/go/FAQ#What_services_%28IIAB_apps%29_are_suggested_during_installation%3F) .Si quieres saber más sobre (1) instalaciones de IIAB PEQUEÑAS, (2) MEDIANAS y (3) GRANDES.
-   4. The VM might reboot in the first few minutes, after applying system/security updates.
-   5. Run `sudo iiab` as many times as necessary, until it completes.  It might take 15 minutes, or it might take an hour or more — depending on CPU/bandwidth/disk and how you configured [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-   6. Finally, when you see "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", photograph the [instructions](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607).  See also: [Find the IP address of your [IIAB] Raspberry Pi](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (even if your IIAB is not a Raspberry Pi!)
+   4. Es posible que la VM se reinicie en los primeros minutos después de aplicar las actualizaciones del sistema y de seguridad.
+   5. Ejecute `sudo iiab` tantas veces como sea necesario, hasta que se complete. Puede tardar 15 minutos o más de una hora, dependiendo de la CPU/ancho de banda/disco y de cómo haya configurado [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F).
+   6. Finalmente, cuando vea "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", fotografíe las [instrucciones](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607). Consulte también: [Encuentre la dirección IP de su Raspberry Pi [IIAB]](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (incluso si su IIAB no es una Raspberry Pi)
    7. Reinicia tu IIAB (VM).
-3. Browse to your IIAB's above-mentioned IP address (or try `http://box.lan`).  Explore and [install content](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) onto your IIAB!
+3. Navegue a la dirección IP mencionada anteriormente de su IIAB (o intente `http://box.lan`). Explore e [instale contenido](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) en su IIAB.
 
 ## :female_detective: Comprendiendo Ansible
 
