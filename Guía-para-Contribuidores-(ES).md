@@ -209,13 +209,13 @@ Instrucciones:
 `sudo apt install screen`
        -Más tarde podrías considerar las características más avanzadas de [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) y/o [byobu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-byobu-for-terminal-management-on-ubuntu-16-04.amp).
 3. Ejecuta `screen -ls` para ver si alguien más ya ha iniciado una sesión de pantalla:
-   - Si ves "There is a screen on:", entonces ejecuta screen -x para unirte a una sesión de pantalla preexistente.
-   - Si NO ves "There is a screen on:", entonces eres la primera persona en llegar, así que ejecuta screen para iniciar una sesión de pantalla para todos.
+   - Si ves "There is a screen on:", entonces ejecuta `screen -x` para unirte a una sesión de pantalla preexistente.
+   - Si NO ves "There is a screen on:", entonces eres la primera persona en llegar, así que ejecuta `screen` para iniciar una sesión de pantalla para todos.
 4. ¡Todos los que estén conectados ahora pueden escribir y ejecutar comandos juntos!
 5. Escribe **Ctrl-a ?** para obtener ayuda.
 Si deseas la [compleción de tabulador](https://en.wikipedia.org/wiki/Command-line_completion) durante futuras sesiones de pantalla, ejecuta: `echo "defshell -bash" >> ~/.screenrc`
 6.Si quieres terminar la sesión para todos, escribe: `exit`
-7. Opcional: [consejos avanzados](https://gist.github.com/jctosta/af918e1618682638aa82).
+7.Opcional: [consejos avanzados](https://gist.github.com/jctosta/af918e1618682638aa82).
 
 ## :bowtie: Reporta un Error
 
