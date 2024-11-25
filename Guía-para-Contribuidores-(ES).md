@@ -196,7 +196,7 @@ Para conocer más detalles sobre cómo IIAB instala la última versión de Ansib
 
 ## :technologist: Compartir Pantalla de Bajo Ancho de Banda
 
-¡La colaboración en vivo con países en vías de desarrollo a través de conexiones de bajo ancho de banda es posible!
+¡La colaboración en vivo con países en vías de desarrollo a través de conexiones con bajo ancho de banda es posible!
 
 Todos podrán escribir simultáneamente en la misma [Terminal Linux (command-line interface)](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide).
 
