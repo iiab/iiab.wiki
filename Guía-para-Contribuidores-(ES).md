@@ -75,7 +75,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Click **SIGUIENTE** y,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        3. Click **SIGUIENTE** y, ¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
@@ -86,7 +86,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Click **SIGUIENTE** y,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        3. Click **SIGUIENTE** y, ¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
       - Reinicie para iniciar el sistema operativo y vaya al paso 4.
 2. Inserte la tarjeta microSD en el Raspberry Pi y enciéndalo.
 3. Conecta tu Raspberry Pi a Internet, preferiblemente usando un cable Ethernet, para evitar confusiones durante la creación del punto de acceso Wi-Fi interno de IIAB.
