@@ -24,7 +24,7 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 
 ## :goggles: Antes de empezar
 
-IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian&dash, Linux Mint y posiblemente también en otras distribuciones Linux,[ ¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian, Linux Mint - y posiblemente también en otras distribuciones Linux, [¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 Puedes instalar IIAB en Raspberry Pi 3, 3 B+, 4, 400, 5 o en una laptop/PC x86_64. También es posible ejecutar la IIAB en una Raspberry Pi Zero W de [$10 o en el Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) o la [Raspberry Pi Zero 2 W de $15](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), o bien, si insertas una tarjeta microSD IIAB que funcione. 
 
@@ -34,7 +34,7 @@ Por favor, evita Docker, ya que nuestro aprovisionamiento de [Ansible](#female_d
 
 En todos los casos, consulta la [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ) y los videos tutoriales en el [canal de YouTube](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) de Internet-in-a-Box. Además, no te olvides de revisar nuestros [próximos lanzamientos](https://github.com/iiab/iiab/milestones) en GitHub.
 
-_Para empezar, la mayoría de la gente debería usar el instalador de 1 línea de IIAB para obtener la última versión: https://download.iiab.io_
+_Puedes instalar la última versión de IIAB con sólo una línea: https://download.iiab.io_
 
 O si tienes prisa, y tienes una Raspberry Pi a la mano, y no te importa una versión anterior del software, [instala una IIAB](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) directamente a una tarjeta SD (que se puede insertar inmediatamente en casi cualquier Raspberry Pi).
 
@@ -44,7 +44,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 
 ## :hammer: Requerimientos
 
-* Hardware: A $35+ Raspberry Pi, o en una nueva x86_64 laptop/PC/VM
+* Hardware: Una Raspberry Pi de $35 o más, o en una nueva x86_64 laptop/PC/VM
 * OS: Una [muy reciente](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) versión de [Raspberry Pi OS, Ubuntu, Debian o Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
 * Un [conocimiento básico de Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide), ¡puede ayudar!
 <!--* Un editor de texto como [nano](https://www.nano-editor.org/docs.php)-->
@@ -54,7 +54,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 
 Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejemplos de rutas de instalación a continuación.
 
-Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms).
+(Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms)).
 
 ### Instalar IIAB en una Raspberry Pi
 
@@ -64,7 +64,7 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
         - Instead of (3) above: If necessary, you can set up [wpa_supplicant.conf for headless Wi-Fi](https://www.raspberrypi.com/documentation/computers/configuration.html#configuring-networking-2) in advance. -->
 
 1. Instala el sistema operativo de Raspberry, [64-bit Raspberry Pi OS](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit) en una tarjeta microSD: <!-- usando la [imagen de 64-bit más reciente ](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-64-bit): -->
-   1. **_Si tienes una PC, LAPTOP O MAC:_**
+   1. **_SI TIENES UNA PC, LAPTOP O MAC:_**
       - Tu laptop, PC or Mac debe tener una ranura incorporada para tarjetas SD, o un [lector de tarjetas USB externo](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (típicamente de $10).
         1. Inserte una tarjeta microSD en blanco o nueva.
       - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora, después corre el programa.
@@ -75,17 +75,18 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Click **SIGUIENTE** y ,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        3. Click **SIGUIENTE** y,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
-        -Opcionalmente: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
+        
+        - OPCIONALMENTE: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Click **SIGUIENTE** y ,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        3. Click **SIGUIENTE** y,¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
       - Reinicie para iniciar el sistema operativo y vaya al paso 4.
 2. Inserte la tarjeta microSD en el Raspberry Pi y enciéndalo.
 3. Conecta tu Raspberry Pi a Internet, preferiblemente usando un cable Ethernet, para evitar confusiones durante la creación del punto de acceso Wi-Fi interno de IIAB.
@@ -140,7 +141,7 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
    5. Ejecute `sudo iiab` tantas veces como sea necesario, hasta que se complete. Puede tardar 15 minutos o más de una hora, dependiendo de la CPU/ancho de banda/disco y de cómo haya configurado [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F).
    6. Finalmente, cuando vea "INTERNET-IN-A-BOX (IIAB) SOFTWARE INSTALL IS COMPLETE", fotografíe las [instrucciones](https://github.com/iiab/iiab-factory/blob/1c68b2700ecf52ec4db06071cbc341e8753da483/iiab#L580-L607). Consulte también: [Encuentre la dirección IP de su Raspberry Pi [IIAB]](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) (incluso si su IIAB no es una Raspberry Pi)
    7. Reinicia tu IIAB (VM).
-3. Navegue a la dirección IP mencionada anteriormente de su IIAB (o intente `http://box.lan`). Explore e [instale contenido](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) en su IIAB.
+3. Navegue a la dirección IP mencionada anteriormente de su IIAB (o intente `http://box.lan`). Explora e [instala contenido](https://wiki.iiab.io/go/FAQ#How_do_I_customize_my_Internet-in-a-Box_home_page%3F) en su IIAB.
 
 ## :female_detective: Comprendiendo Ansible
 
