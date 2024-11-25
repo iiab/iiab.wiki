@@ -24,9 +24,9 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 
 ## :goggles: Antes de empezar
 
-IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian y dash, Linux Mint y posiblemente también en otras distribuciones Linux,[ ¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian&dash, Linux Mint y posiblemente también en otras distribuciones Linux,[ ¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
-Puedes instalar IIAB en Raspberry Pi 3, 3 B+, 4, 400, 5 o en una laptop/PC x86_64. También es posible ejecutar la IIAB en una Raspberry Pi Zero W de [$10 o en el Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) o la [Raspberry Pi Zero 2 W de $15](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), también, si insertas una tarjeta microSD IIAB que funcione. 
+Puedes instalar IIAB en Raspberry Pi 3, 3 B+, 4, 400, 5 o en una laptop/PC x86_64. También es posible ejecutar la IIAB en una Raspberry Pi Zero W de [$10 o en el Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) o la [Raspberry Pi Zero 2 W de $15](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), o bien, si insertas una tarjeta microSD IIAB que funcione. 
 
 En hardware similar a PC (x86_64), consulte la sección de [hardware de nuestra FAQ(Preguntas frecuentes)](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) para conocer los requisitos de memoria, almacenamiento y red. También considere instalar IIAB en una VM (máquina virtual), por ejemplo, para fines de prueba.
 
@@ -47,7 +47,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 * Hardware: A $35+ Raspberry Pi, o en una nueva x86_64 laptop/PC/VM
 * OS: Una [muy reciente](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) versión de [Raspberry Pi OS, Ubuntu, Debian o Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
 * Un [conocimiento básico de Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) ,¡puede ayudar!
-<!--* A Text Editor like [nano](https://www.nano-editor.org/docs.php)-->
+<!--* Un editor de texto como [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
 
 ## :construction_worker: Ejemplos para Empezar
@@ -68,7 +68,7 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
       - Tu laptop, PC or Mac debe tener una ranura incorporada para tarjetas SD, o un [lector de tarjetas USB externo](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (típicamente de $10).
         1. Inserte una tarjeta microSD en blanco o nueva.
       - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora, después corre el programa.
-      - Use las **Opciones Avanzadas del Raspberry Pi Imager (botón de engranaje ⚙️ en la parte inferior derecha, o Ctrl-Shift-X)** para preconfigurar su tarjeta microSD:
+      - Use las **Opciones Avanzadas del Raspberry Pi Imager (botón de engranaje ⚙️ en la parte inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar su tarjeta microSD:
         1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Establece un nombre de usuario y contraseña. 
         3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
@@ -81,7 +81,7 @@ Si es necesario, también son posibles [otras plataformas](https://github.com/ii
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
-        -Opcionalmente: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
+        -Opcionalmente: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
