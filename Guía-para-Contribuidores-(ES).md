@@ -76,7 +76,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry que vas a utilizar. 
         2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        4. Click **SIGUIENTE** y, ¡confirmar!. Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        4. Click **SIGUIENTE** y, ¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
