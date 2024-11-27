@@ -46,7 +46,7 @@ _Regardless:_ after IIAB software is installed, please be patient when downloadi
 
 * Hardware: A $35+ Raspberry Pi, or a fresh x86_64 laptop/PC/VM
 * OS: A [very recent](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) version of [Raspberry Pi OS, Ubuntu, Debian or Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
-* A [basic understanding of Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) <!-- https://www.linkedin.com/pulse/essential-linux-commands-every-engineer-should-know-bhandari-ph-d--hwfac --> <!-- https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide --> will help!  ([1 hour free lesson](https://ubuntu.com/tutorials/command-line-for-beginners))
+* A [basic understanding of Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide) <!-- https://www.linkedin.com/pulse/essential-linux-commands-every-engineer-should-know-bhandari-ph-d--hwfac --> will help!  ([1 hour free lesson](https://ubuntu.com/tutorials/command-line-for-beginners))
 <!--* A Text Editor like [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
 
