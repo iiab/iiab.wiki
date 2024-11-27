@@ -76,7 +76,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry que vas a utilizar. 
         2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        4. Click **SIGUIENTE** y, ¡confirmar!.Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        4. Click **SIGUIENTE** y, ¡confirmar!. Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
         - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
@@ -88,7 +88,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry que vas a utilizar. 
         2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        4. Click **SIGUIENTE** y, ¡confirmar!. Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        4. Click **SIGUIENTE** y, ¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
       - Reinicie para iniciar el sistema operativo y vaya al paso 4.
 2. Inserte la tarjeta microSD en el Raspberry Pi y enciéndelo.
 3. Conecta tu Raspberry Pi a Internet, preferiblemente usando un cable Ethernet, para evitar confusiones durante la creación del punto de acceso Wi-Fi interno de IIAB.
@@ -125,7 +125,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
    - **[Instala Multipass](https://multipass.run/install) para empezar rápidamente:**
      * Crear un Servidor Ubuntu 24.04 VM:
        * En Linux: Configura una VM básica, ejecutando `multipass launch -n box -c 2 -m 2G -d 25G`  _**O**_ si quieres que tu VM también obtenga una dirección IP como 192.168.0.x de tu router doméstico, ten cuidado con [canonical/multipass#2537](https://github.com/canonical/multipass/issues/2537#issuecomment-1112142981) y ejecuta estos 2 comandos como root ANTES de crear o lanzar la VM: `snap install lxd` luego `multipass set local.driver=lxd`. Si es así, confirma que la interfaz de puerta de enlace de tu PC es `enp1s0` ejecutando `multipass networks`, y finalmente crea la VM ejecutando: `multipass launch -n box -c 2 -m 2G -d 25G --network enp1s0`
-       * En Windows Pro: Configura una VM básica, ejecutando `multipass launch -n box -c 2 -m 2G -d 25G` (conseguir que tu VM también tenga una dirección IP como 192.168.0.x desde tu router doméstico es complicado en Windows, pero si quieres intentarlo: ejecuta `multipass networks` y lee [canonical/multipass#2500](https://github.com/canonical/multipass/issues/2500#issuecomment-1083206182)) EN CUALQUIER CASO: Mantén la VM llamada `box` en Windows, ¡para simplificar tu vida!; ¿Por qué? .A partir de 2024, Multipass todavía [requiere](https://github.com/iiab/calibre-web/wiki#wrench-installation) que `/etc/hostname` (dentro de cualquier VM en Windows) no cambiar el nombre original de la VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346]), de lo contrario, ¡la VM nunca podrá reiniciarse!
+       * En Windows Pro: Configura una VM básica, ejecutando `multipass launch -n box -c 2 -m 2G -d 25G` (conseguir que tu VM también tenga una dirección IP como 192.168.0.x desde tu router doméstico es complicado en Windows, pero si quieres intentarlo: ejecuta `multipass networks` y lee [canonical/multipass#2500](https://github.com/canonical/multipass/issues/2500#issuecomment-1083206182)) EN CUALQUIER CASO: Mantén la VM llamada `box` en Windows, ¡para simplificar tu vida! ¿Por qué? A partir de 2024, Multipass todavía [requiere](https://github.com/iiab/calibre-web/wiki#wrench-installation) que `/etc/hostname` (dentro de cualquier VM en Windows) no cambiar el nombre original de la VM ([#255](https://github.com/canonical/multipass/issues/255), [#3346]), de lo contrario, ¡la VM nunca podrá reiniciarse!
        * En Mac: Confirma que tu interfaz de puerta de enlace es `en0` (e.j. ejecutando `multipass networks`) y si es así, crea la VM ejecutando `multipass launch -n box -c 2 -m 2G -d 25G --network en0` (tu VM también debería obtener una dirección IP como 192.168.0.x de tu router doméstico).
      * Ejecuta `multipass shell box` para acceder a la VM que acabas de crear a través de la línea de comandos.
      * _Salta al Paso 2. ¡A continuación!_
