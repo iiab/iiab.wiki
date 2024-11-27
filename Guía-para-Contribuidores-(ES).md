@@ -38,7 +38,7 @@ _Puedes instalar la última versión de IIAB con sólo una línea: https://downl
 
 O si tienes prisa, y tienes una Raspberry Pi a la mano, y no te importa una versión anterior del software, [instala una IIAB](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) directamente a una tarjeta SD (que se puede insertar inmediatamente en casi cualquier Raspberry Pi).
 
-Por el contrario, si eres tradicionalista, puedes instalar IIAB [paso a paso desde cero](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch)
+Por el contrario, si eres tradicionalista, puedes instalar IIAB [paso a paso desde cero](https://github.com/iiab/iiab/wiki/IIAB-Installation#do-everything-from-scratch).
 
 En cualquier caso: después de instalar el software IIAB, ten paciencia al descargar contenido a través de una conexión a Internet lenta, ¡ya que esto puede tardar varias horas!
 
