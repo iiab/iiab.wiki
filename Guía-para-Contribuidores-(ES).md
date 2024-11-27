@@ -54,7 +54,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 
 Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejemplos de rutas de instalación a continuación.
 
-(Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms))
+(Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms)).
 
 ### Instalar IIAB en una Raspberry Pi
 
@@ -69,7 +69,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
          - Inserte una tarjeta microSD en blanco o nueva.
       - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora, después corre el programa.
       - Use las **Opciones Avanzadas del Raspberry Pi Imager (botón de engranaje ⚙️ en la parte inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar su tarjeta microSD:
-        1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro)
+        1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro).
         2. Establece un nombre de usuario y contraseña. 
         3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
