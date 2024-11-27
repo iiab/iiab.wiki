@@ -54,7 +54,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 
 Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejemplos de rutas de instalación a continuación.
 
-(Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms)).
+(Si es necesario, también son posibles [otras plataformas](https://github.com/iiab/iiab/wiki/IIAB-Platforms).)
 
 ### Instalar IIAB en una Raspberry Pi
 
