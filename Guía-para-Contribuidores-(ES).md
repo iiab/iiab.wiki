@@ -46,7 +46,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 
 * Hardware: Una Raspberry Pi de $35 o más, o en una nueva x86_64 laptop/PC/VM
 * OS: Una [muy reciente](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) versión de [Raspberry Pi OS, Ubuntu, Debian o Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
-* Un [conocimiento básico de Linux](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide), ¡puede ayudar!
+* Un [conocimiento básico de Linux](?????) ([English version](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide)), ¡puede ayudar!  ([1 hour free lesson](https://ubuntu.com/tutorials/command-line-for-beginners))
 <!--* Un editor de texto como [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
 
