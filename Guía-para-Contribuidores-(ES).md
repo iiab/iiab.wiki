@@ -83,11 +83,12 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
         
-        - OPCIONALMENTE: Puede usar las **Opciones Avanzadas (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
+        - OPCIONALMENTE: Puede usar las **Personalización del SO (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
-        1. Click **ELIJA OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
-        2. Click **ELIJA ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
-        3. Click **SIGUIENTE** y, ¡confirmar!. Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
+        1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry que vas a utilizar. 
+        2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
+        3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
+        4. Click **SIGUIENTE** y, ¡confirmar!. Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
       - Reinicie para iniciar el sistema operativo y vaya al paso 4.
 2. Inserte la tarjeta microSD en el Raspberry Pi y enciéndelo.
 3. Conecta tu Raspberry Pi a Internet, preferiblemente usando un cable Ethernet, para evitar confusiones durante la creación del punto de acceso Wi-Fi interno de IIAB.
