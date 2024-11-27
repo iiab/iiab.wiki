@@ -73,9 +73,10 @@ To help new contributors get started with IIAB, we provide 3 example install pat
         2. Set username and password
         3. IF AN ETHERNET CABLE (to the Internet) IS ABSOLUTELY NOT AVAILABLE FOR YOUR Raspberry Pi, then "Configure wireless LAN" (enter a valid Wi-Fi SSID and password).
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
-        1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
-        2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
+        1. Click **CHOOSE DEVICE** to select the Raspberry Pi you're going to use.
+        2. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
+        3. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
+        4. Click **NEXT** and confirm! Writing the OS to your microSD card will take a few minutes.
    2. **_OR USE A RASPBERRY PI:_**
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's bootloader (especially if it's older than 2023!)
@@ -83,9 +84,10 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) should appear on screen.
         - OPTIONALLY use **Advanced Options (gear button ⚙️ in the bottom-right, or equivalently Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password.
       - Install _64-bit Raspberry Pi OS_ onto your microSD card:
-        1. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
-        2. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
-        3. Click **NEXT** and confirm!  Writing the OS to your microSD card will take a few minutes.
+        1. Click **CHOOSE DEVICE** to select the Raspberry Pi you're going to use.
+        2. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
+        3. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
+        4. Click **NEXT** and confirm!  Writing the OS to your microSD card will take a few minutes.
       - Reboot to launch the OS, and skip ahead to Step 4.
 2. Insert the microSD card into the Raspberry Pi and turn it on.
 3. Connect your Raspberry Pi to the Internet — using an Ethernet cable if possible — so the Raspberry Pi's internal IIAB hotspot can be created without confusion!
