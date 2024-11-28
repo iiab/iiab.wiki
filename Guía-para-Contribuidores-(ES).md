@@ -74,7 +74,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry Pi que vas a utilizar. 
-        2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
+        2. Click **ELEGIR SO (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
         4. Click **SIGUIENTE** y, ¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
@@ -86,7 +86,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         - OPCIONALMENTE: Puede usar las **Personalización del SO (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Instale el sistema operativo Raspberry Pi OS de 64 bits en su tarjeta microSD:
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry Pi que vas a utilizar. 
-        2. Click **ELEGIR OS (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
+        2. Click **ELEGIR SO (Sistema Operativo)** para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
         3. Click **ELEGIR ALMACENAMIENTO** para seleccionar la tarjeta microSD donde se guardará la imagen del sistema.
         4. Click **SIGUIENTE** y, ¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
       - Reinicie para iniciar el sistema operativo y vaya al paso 4.
