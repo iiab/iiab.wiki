@@ -14,7 +14,8 @@
   * [Maps](./IIAB-Maps)
   * [Architecture](./IIAB-Architecture)
 * Release Notes
-  * [8.2 - DRAFT](./IIAB-8.2-Release-Notes)
+  * [8.3 - DRAFT](./IIAB-8.3-Release-Notes)
+  * [8.2 - Dec 31, 2024](./IIAB-8.2-Release-Notes)
   * [8.1 - Dec 31, 2023](./IIAB-8.1-Release-Notes)
   * [8.0 - Dec 31, 2022](./IIAB-8.0-Release-Notes)
   * [7.2 - Dec 31, 2021](./IIAB-7.2-Release-Notes)
