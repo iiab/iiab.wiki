@@ -2,23 +2,17 @@
 
 For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).-->
 
-### _DRAFT_
+[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.2 was released December 31, 2024 ([changelog](https://github.com/iiab/iiab/releases/tag/release-8.2)).  _NOTE: Please also consider [IIAB 8.3 preview releases](https://github.com/iiab/iiab/wiki/IIAB-8.3-Release-Notes) !_
 
-[Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.2 rolling releases are thoroughly tested — and can be installed today — anybody can build a beautiful digital library for their school, clinic or community:
+Use it to "steal" the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and craft your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, or an old laptop.
+
+Install Internet-in-a-Box (IIAB) 8.2 using its [1-line installer](https://download.iiab.io/8.2/) to transform an old PC/laptop into a "learning palace" for a developing world school, that urgently needs this today!  Learn how easy it is to DIY (Frequently Asked Questions at [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) an amazing digital library for any school, clinic or community on this planet:
 
 # &nbsp; 🍓 <a href=https://download.iiab.io>download.iiab.io</a> 🍓
 
-See our Frequently Asked Questions ([FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)) and consider installing today!
+**Drag-and-drop** the very best of the World's Free Knowledge (Wikipedia in any language, thousands of Khan Academy videos, zoomable OpenStreetMap, E-Books, WordPress journaling, the new Sugarizer 1.8, Toys from Trash electronics projects, RACHEL Content Packs, Kolibri, Nextcloud, ETC) for those who are burning for learning — but just happen to be offline.
 
-**_Why not build your own [LIBRARY OF ALEXANDRIA](https://internet-in-a-box.org/) with a $35 [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) or $50 [Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/) ?_**
-
-### About
-
-Internet-in-a-Box brings the [Internet's crown jewels](https://internet-in-a-box.org/#quality-content) and the very best of the World’s Free Knowledge (Wikipedia, Khan Academy, OpenStreetMap, E-Books, etc) to those who are burning for learning — but just happen to be offline.
-
-Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems too — tailored to the needs of your school, your library, your prison, your region and/or your very own family!
-
-**_Can you contribute a [screencast or grassroots video](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g) to help Internet-in-a-Box teachers in all countries?_**
+_The crown jewels are all free, liberated — and open source too!  Internet-in-a-Box is now used in schools, libraries and medical clinics in more than 20 countries.  Why not DIY your own LIBRARY OF ALEXANDRIA with a $35 Raspberry Pi computer, starting today?_
 
 ### What's New?
 
@@ -26,8 +20,6 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 - Uploading your own local/community content to IIAB is [now much easier!](https://wiki.iiab.io/go/FAQ#How_do_I_add_my_own_content%3F)  <sub><sub>[PR #3784](https://github.com/iiab/iiab/pull/3784)</sub></sub>
 - IIAB core software can be rapidly updated using the new [iiab-update](https://wiki.iiab.io/go/FAQ#Can_I_upgrade_IIAB_software%3F) command.  <sub><sub>[PR #3768](https://github.com/iiab/iiab/pull/3768)</sub></sub>
 - IIAB works with the [latest 2024 OS's](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F) like [Raspberry Pi OS](https://github.com/iiab/iiab/wiki/IIAB-Platforms#raspios-12) "Bookworm", [Debian 12](https://github.com/iiab/iiab/wiki/IIAB-Platforms#debian-12) "Bookworm", Linux [Mint 22](https://github.com/iiab/iiab/wiki/IIAB-Platforms#linuxmint-22), and [Ubuntu 24.04.1 LTS](https://github.com/iiab/iiab/wiki/IIAB-Platforms#ubuntu-2404)!  <sub><sub>[#3662](https://github.com/iiab/iiab/issues/3662)</sub></sub>
-- [Kolibri Channels](https://catalog.learningequality.org) (and any Kolibri Channel subsets) should be selectable in advance, for faster installation of content (COMING SOON!)  <sub><sub>[learningequality/kolibri#10384](https://github.com/learningequality/kolibri/issues/10384)</sub></sub> <sub><sub>[PR iiab-admin-console#556](https://github.com/iiab/iiab-admin-console/pull/556)</sub></sub>
-- In 2024, the final release of IIAB 8.2 ([GitHub Milestone](https://github.com/iiab/iiab/milestone/10), [Roadmap Ideas](https://github.com/iiab/iiab/wiki/IIAB-8.1-Release-Notes#what-might-future-versions-bring)) will build on [IIAB 8.1](https://github.com/iiab/iiab/wiki/IIAB-8.1-Release-Notes).  Please connect with your suggestions, and [join us making this major release happen!](https://internet-in-a-box.org/contributing.html)
 
 ### What's Upgraded?
 
@@ -55,6 +47,35 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 - [PHP 8.3](https://www.php.net/releases/8.3/en.php) support, for 2024 OS's like Ubuntu 24.04 LTS.  [PHP 8.4](https://php.watch/versions/8.4) (released [2024-11-21](https://benjamincrozat.com/php-84)) will also work increasingly with most IIAB apps, in preparation for 2025 OS's.  <sub><sub>[PR #3656](https://github.com/iiab/iiab/pull/3656)</sub></sub> <sub><sub>[PR #3791](https://github.com/iiab/iiab/pull/3791)</sub></sub>
 - [phpMyAdmin 5.2.1](https://www.phpmyadmin.net/news/) ([changelog](https://github.com/phpmyadmin/phpmyadmin/releases)) for remote administration of MySQL  <sub><sub>[PR #3474](https://github.com/iiab/iiab/pull/3474)
 - [ansible-core 2.18](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_18.html) ([changelog](https://github.com/ansible/ansible/blob/stable-2.18/changelogs/CHANGELOG-v2.18.rst), [end-of-life schedule](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix); 2.19 <!-- https://github.com/ansible/ansible/blob/stable-2.18/changelogs/CHANGELOG-v2.18.rst --> ETA [2025-05-19](https://docs.ansible.com/ansible/devel/roadmap/ROADMAP_2_19.html#release-phase)<!-- [Q4 2024](https://docs.ansible.com/ansible/latest/roadmap/ROADMAP_2_18.html#release-phase)-->)  <!-- Coming soon: ansible-core 2.16 ETA [2023-11-06](https://docs.ansible.com/ansible/devel//roadmap/ROADMAP_2_16.html), at which point ansible-core 2.13 will be [EOL](https://docs.ansible.com/ansible/latest/reference_appendices/release_and_maintenance.html#ansible-core-support-matrix). -->  as implemented by [scripts/ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F)  <sub><sub>[#3727](https://github.com/iiab/iiab/issues/3727) [PR #3729](https://github.com/iiab/iiab/pull/3729)</sub></sub>
+
+### What might future versions bring?
+
+- "Fieldback" Community Analytics
+  - (1) Friendly for village librarians, (2) Actionable for IT implementers, (3) Thorough for education/medical researchers  <sub><sub>[#1268](https://github.com/iiab/iiab/issues/1268)</sub></sub>
+  - Charts showing usage hourly/daily/weekly/monthly  <sub><sub>[PR #2511](https://github.com/iiab/iiab/pull/2511)</sub></sub>
+  - [Matomo](https://matomo.org/) for usage analytics, alongside some careful re-thinking of how IIAB teachers and content contributors can learn from users' needs.  <sub><sub>[#1762](https://github.com/iiab/iiab/issues/1762)</sub></sub>
+- IIAB out-of-box guided discovery
+  - Automatic installation of "Learning Bouquets" during IIAB installation (up to 64 GB or 128 GB typically, "I want what she has!") so new implementers can pick a language &mdash; _then hit the ground running._  <sub><sub>[#1958](https://github.com/iiab/iiab/issues/1958)</sub></sub>
+  - Updating & Versioning Infra for:
+    1. Learning Bouquets, Content Packs, Kolibri Channels (and Student Portfolios?).  Peer catalogs, relating to torrenting/mirroring below?  <sub><sub>[#857](https://github.com/iiab/iiab/issues/857)</sub></sub> <sub><sub>[#2553](https://github.com/iiab/iiab/issues/2553)</sub></sub>
+    2. IIAB Apps "Registry" (might coordinate with point releases?)  <sub><sub>[PR #2533](https://github.com/iiab/iiab/pull/2533)</sub></sub>
+    3. IIAB software (effectively point releases like 8.3.1?)
+  - Torrent-like content interchange between IIAB's ("Maps might be enough for starters...possibly also including Satellite Photos?") as the Sneakernet-of-Alexandria grows more real!  <sub><sub>[PR #2572](https://github.com/iiab/iiab/pull/2572)</sub></sub>  
+  - Better support for [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) for effortless installs of prefab IIAB images  <sub><sub>[#2338](https://github.com/iiab/iiab/issues/2338)</sub></sub>
+  - Enhanced [HOW-TO Videos](http://iiab.net/videos/) ([old view](http://iiab.net/info/videos/)) for enterprising implementers, teachers and students, with actionable subtitles in common languages.  Building upon [IIAB's YouTube channel](https://www.youtube.com/channel/UC0cBGCxr_WPBPa3IqPVEe3g).  <sub><sub>[#1975](https://github.com/iiab/iiab/issues/1975)</sub></sub>
+  - Out-of-box experience/guidance on our most popular OS (Raspberry Pi OS With Desktop) ?  <sub><sub>[#1979](https://github.com/iiab/iiab/issues/1979)</sub></sub>
+- Local Search Engine across most/all IIAB Content  <sub><sub>[#2429](https://github.com/iiab/iiab/issues/2429)</sub></sub>
+- See also the [Internet-in-a-Box (IIAB) 8.3 Milestone](https://github.com/iiab/iiab/milestone/11)
+
+### Credits
+
+Thank you e-v-e-r-y-o-n-e for building your own DIY Library of Alexandria.  To serve One & All.
+
+Building on this software and designs contributed by Abdelrahman ElAwady, Ed Magara, Josué Acevedo, Mohamad Abu-ElHaggag, Carl Wivagg, Nzolantima Swasisa, Nathan Koops, Shanti Bhardwa, Mir Rodríguez Lombardo, Mitra Ardron, Kurt Maier, T.K. Kang, Eric Nitschke, César López-Natarén, Joshua Kanani, Josh Dennis, Arky R., Matt Johnson, James Heilman, Sam Zidovetzki, Reno McKenzie, Anish Mangal, Mikko Kotila, Avni Khatri, Blondel Mondésir, Evelyn Fitzgerald, Denis Lafontant, George Hunt, Tim Moody, Jerry Vonau, Adam Holt — among many other contributors !
+
+_Not just in your own community &mdash; but by keeping in touch with our [global volunteer community network](https://internet-in-a-box.org/contributing.html) ([http://OFF.NETWORK](http://OFF.NETWORK)) each of you are providing the lifeblood "fieldback" &mdash; that keeps us motivated enabling Internet-in-a-Box's quality content collaborations across ALL communities!_
+
+Frequently Asked Questions: [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)
 
 ### Known Issues
 
