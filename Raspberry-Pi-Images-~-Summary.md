@@ -8,7 +8,7 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
-_FYI [IIAB 8.3](https://github.com/iiab/iiab/wiki/IIAB-8.2-Release-Notes) Preview 1 will be posted here soon:_
+_FYI [IIAB 8.3](https://github.com/iiab/iiab/wiki/IIAB-8.3-Release-Notes) Preview 1 will be posted here soon:_
 
 To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023-09-30:
 
