@@ -68,7 +68,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
       - Tu laptop, PC o Mac debe tener una ranura incorporada para tarjetas SD, o un [lector de tarjetas USB externo](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (típicamente de $10).
          - Inserte una tarjeta microSD en blanco o nueva.
       - Instala [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en tu computadora, después corre el programa.
-      - Use las **Personalización del SO (botón de engranaje ⚙️ en la parte inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar su tarjeta microSD:
+      - Use las **Personalización del SO (Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar su tarjeta microSD:
         1. Habilita [SSH](https://www.baeldung.com/cs/ssh-intro).
         2. Establece un nombre de usuario y contraseña. 
         3. SI NO TIENE UN CABLE ETHERNET (para conectarse a Internet) PARA SU Raspberry Pi, entonces "Configure la red Wi-Fi" (ingrese un SSID y contraseña de Wi-Fi válidos).
@@ -83,7 +83,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
         
-        - OPCIONALMENTE: Puede usar las **Personalización del SO (botón de engranaje ⚙️ en la esquina inferior derecha, o Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
+        - OPCIONALMENTE: Puede usar la **Personalización del SO (Ctrl-Shift-X o en Mac: Command + Shift + X)** para preconfigurar tu tarjeta microSD: (1) Habilite [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Establecer nombre de usuario y contraseña. 
       - Instale el sistema operativo Raspberry Pi OS de 64-bits en su tarjeta microSD:
         1. Click **ELEGIR DISPOSITIVO** para seleccionar la Raspberry Pi que vas a utilizar. 
         2. Click **ELEGIR SO** (Sistema Operativo) para seleccionar cualquier versión de 64-bits de Raspberry Pi OS.
