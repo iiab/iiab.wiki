@@ -79,7 +79,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
         4. Click **SIGUIENTE** y, ¡confirmar! Escribir el sistema operativo en su tarjeta microSD tardará unos minutos.
    2. **_O USE UNA RASPBERRY PI:_**
       - Su Raspberry Pi DEBE estar conectada a un teclado, un mouse, una pantalla y a Internet a través de un cable Ethernet.
-        - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque de su Raspberry Pi (especialmente si es anterior a 2023).
+        - [Actualiza](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) el gestor de arranque EEPROM de su Raspberry Pi (especialmente si es anterior a 2023).
         - Inserte una tarjeta microSD en blanco o nueva en su Raspberry Pi.
       - [Mantenga presionada la tecla *SHIFT*](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) mientras enciende el Raspberry Pi. En unos 4 minutos, debería aparecer el programa [Raspberry Pi Imager 1.8.5+](https://www.raspberrypi.com/software/) en la pantalla.
         
