@@ -121,4 +121,4 @@ If you want to understand the "22 levels" of variable precedence at a deeper lev
 ## Related Docs
 
 - [IIAB Architecture](https://github.com/iiab/iiab/wiki/IIAB-Architecture)
-- [Technical Contributors Guide](https://github.com/iiab/iiab/wiki/Technical-Contributors-Guide)
+- [IIAB Contributors Guide](https://github.com/iiab/iiab/wiki/Contributors-Guide-(EN))
