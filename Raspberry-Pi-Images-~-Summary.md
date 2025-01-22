@@ -62,7 +62,7 @@ To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023
 
    - The username is `iiab-admin` and the password is `g0adm1n`
 
-   - If your laptop is Windows, install an ssh program (like [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log in to `box.lan`).
+   - If your laptop is Windows, install an ssh program (like [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) to do the same thing (log in to `box.lan`).
 
 <!--8. Run `sudo su -` to become root.-->
 
