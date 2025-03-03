@@ -167,7 +167,7 @@ IIAB utiliza [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_vers
 │   │   └── templates
 ```
 
-Ansible instala IIAB en etapas, empezando por la inicialización (0-init), luego las etapas 1 a 9, y finalmente configura la red:
+Ansible instala IIAB en etapas, empezando por la inicialización (0-init), luego las etapas 1 a 9, y finalmente (¡a menos que le pidas que no lo haga!) configura la red:
 
 - [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
 - [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
