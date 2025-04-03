@@ -4,7 +4,7 @@
 
 INVITATION: If you can help ongoing efforts to polish maps for children in offline schools in all countries, directly contributing to [beautifying OpenStreetMap (VIDEO)](https://youtu.be/HJub6U_U7Mg) thereby bringing Earth to life for all, please get in touch below.
 
-1) IIAB **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB, older Map Packs at [[1](http://iiab.me/osm-vector-maps/installer/)] [[2](http://d.iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)])
+1) IIAB **Map Packs** use vector (not bitmap) techniques to display attractive, high-resolution maps for your continent &mdash; or similar regions: (most are 6-to-30 GB, older Map Packs at [[1](http://iiab.me/osm-vector-maps/installer/)] [[2](https://iiab.io/content/OSM/vector-tiles/maplist/)] [[3](http://iiab.net/maps/maplist/)])
 
    - 7 Major "Continents"
    - The Middle East
@@ -33,7 +33,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 ## How do I install Map Pack(s) and Satellite Photo Region(s) on IIAB 8.0+ ?
 
-1. If you have not yet done so, install [Internet-in-a-Box (IIAB)](http://internet-in-a-box.org) 8.0+ (a pre-release is fine!) from https://download.iiab.io
+1. If you have not yet done so, install [Internet-in-a-Box (IIAB)](https://internet-in-a-box.org) 8.0+ (a pre-release is fine!) from https://download.iiab.io
 
    - Choose (1) SMALL-sized, (2) MEDIUM-sized, or (3) LARGE-sized — these will install the IIAB Maps software, including 7 levels of zoom (OSM vector maps) just to get things started.
    - Proceed with your IIAB software install (you might need to run `sudo iiab` several times).
@@ -58,7 +58,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
      1. Attach a screen and keyboard to your IIAB.
      2. Run a command like `ssh iiab-admin@box.lan` to connect to your IIAB.  If you're running Windows, consider using [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) instead.  Specify your IIAB Host Name (typically `box.lan`, or sometimes this is a number like 192.168.0.x as provided by your home router, so here are some tips for finding your IIAB IP Address thanks to [Raspberry Pi OS](https://www.raspberrypi.com/documentation/computers/remote-access.html#ip-address) and [Ubuntu](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi#4-boot-ubuntu-server)).
    - Either way, log in as user: `iiab-admin`
-   - The default password for `iiab-admin` is published at http://FAQ.IIAB.IO > "What are the default passwords?"
+   - The default password for `iiab-admin` is published at https://FAQ.IIAB.IO > "What are the default passwords?"
 
 5. **Copy** and **Paste** the gray line into your IIAB Terminal:
 
@@ -89,7 +89,7 @@ _Please see the new IIAB Maps [README](https://github.com/iiab/iiab/blob/master/
 
 1. For IIAB 7.1 and earlier, regions were downloaded as a single zip file (including programs and data).
 
-2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at http://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Regions` (on the left).
+2. Use IIAB's Admin Console (http://box.lan/admin, default passwords at https://FAQ.IIAB.IO) to click `Install Content` (on top) > `Get Map Regions` (on the left).
 
 3. Pick a checkbox on the left to download, unpack and install the Map Region (Map Pack) you want.  As you hover (mouse over) the choices on the left, colorful bounding boxes light up on the world map on the right &mdash; to help you choose the Map Pack most suitable for your region.
 -->
@@ -109,7 +109,7 @@ _Finally, if you can help contribute to this important community effort, please 
 
 <strike>In the weeks/months after installing your IIAB Map Pack, you might notice that a new Map Pack is published, e.g. if you monitor this "map catalog" link showing the latest available:</strike>
 
-<strike>- http://download.iiab.io/content/OSM/vector-tiles/map-catalog.json</strike>
+<strike>- https://download.iiab.io/content/OSM/vector-tiles/map-catalog.json</strike>
 
 <strike>See also recent copies of our map catalog (map-catalog.son) within subdirectories like 2020-08-10 here:</strike>
 
