@@ -73,7 +73,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
-3) **The following OS's are NO LONGER RECOMMENDED at this time:** _(modify [/opt/iiab/iiab/scripts/local_facts.fact](https://github.com/iiab/iiab/blob/master/scripts/local_facts.fact#L85-L100) Lines 85-100 if necessary)_
+3) **The following OS's are NO LONGER RECOMMENDED at this time:**
 
    * <a name="linuxmint-21">[Linux Mint 21.3+](https://www.linuxmint.com/rel_vanessa_cinnamon_whatsnew.php)</a> <!--https://linuxmint.com/rel_ulyana_cinnamon.php--> works very well (OS is built on Ubuntu 22.04) if your community needs a graphical desktop on the very same machine as Internet-in-a-Box: _[PR #2483](https://github.com/iiab/iiab/pull/2483), [PR #2501](https://github.com/iiab/iiab/pull/2501), [PR iiab/iiab-admin-console#336](https://github.com/iiab/iiab-admin-console/pull/336)_.
    * <a name="ubuntu-2204">[Ubuntu 22.04 LTS](https://releases.ubuntu.com/22.04/)</a> "Noble Numbat" released 2024-04-25 ([release notes](https://discourse.ubuntu.com/t/jammy-jellyfish-release-notes/24668)) works well on PC, or more experimentally on [Raspberry Pi](https://ubuntu.com/download/raspberry-pi) ([tutorial](https://ubuntu.com/tutorials/how-to-install-ubuntu-on-your-raspberry-pi), [install guide](https://discourse.ubuntu.com/t/how-to-install-ubuntu-on-your-raspberry-pi/14660)).
