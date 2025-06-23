@@ -24,7 +24,7 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 
 ## :goggles: Antes de empezar
 
-IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian, Linux Mint - y posiblemente también en otras distribuciones Linux, [¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian, Linux Mint, Triquel - y posiblemente también en otras distribuciones Linux, [¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 Puedes instalar IIAB en Raspberry Pi 3, 3 B+, 4, 400, 5 o en una laptop/PC x86_64. También es posible ejecutar la IIAB en una Raspberry Pi Zero W de [$10 o en el Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) o la [Raspberry Pi Zero 2 W de $15](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), o bien, si insertas una tarjeta microSD IIAB que funcione. 
 
@@ -45,7 +45,7 @@ En cualquier caso: después de instalar el software IIAB, ten paciencia al desca
 ## :hammer: Requerimientos
 
 * Hardware: Una Raspberry Pi de $35 o más, o en una nueva x86_64 laptop/PC/VM
-* OS: Una [muy reciente](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) versión de [Raspberry Pi OS, Ubuntu, Debian o Linux Mint](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
+* OS: Una [muy reciente](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) versión de [Raspberry Pi OS, Ubuntu, Debian, Linux Mint o Trisquel](https://wiki.iiab.io/go/FAQ#What_OS_should_I_use%3F)
 * Un [conocimiento básico de Linux](https://openwebinars.net/blog/La-guia-definitiva-para-aprender-a-usar-la-terminal-de-Linux/) ([English version](https://www.linuxjournal.com/content/linux-command-line-interface-introduction-guide)), ¡puede ayudar!  ([Lección gratis de 1 hora](https://ubuntu.com/tutorials/command-line-for-beginners))
 <!--* Un editor de texto como [nano](https://www.nano-editor.org/docs.php)-->
 <!--* Linux Terminal-->
@@ -108,7 +108,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
 <!--(or another Linux OS with a graphical desktop)-->
 
 1. La mayoría de las laptops o PC de la última década deberían funcionar (verifica que su CPU sea x86_64, también conocida como amd64).
-2. Instala el último [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php) o [Debian (amd64)](https://www.debian.org/download) <!-- https://www.debian.org/distrib/netinst --> en la laptop o PC.
+2. Instala el último [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php), [Debian (amd64)](https://www.debian.org/download) o [Trisquel](https://github.com/iiab/iiab/wiki/IIAB-Platforms#trisquel-12) <!-- https://www.debian.org/distrib/netinst --> en la laptop o PC.
 3. Abre una Terminal en la laptop/PC para ejecutar estos comandos:
    1. Asegúrate de estar conectado a Internet. Para verificar, ejecuta: `ping mit.edu`
    2. Ejecuta lo siguiente para instalar IIAB: `curl iiab.io/install.txt | bash`
@@ -130,7 +130,7 @@ Para ayudar a los nuevos colaboradores a empezar con IIAB, proporcionamos 3 ejem
      * Ejecuta `multipass shell box` para acceder a la VM que acabas de crear a través de la línea de comandos.
      * _¡Salta al Paso 2. a continuación!_
    - **O instala [VirtualBox](https://www.virtualbox.org/wiki/Downloads):**  <!-- una Opción Alternativa:** --><!-- * Antes de Octubre 2022, VirtualBox no funcionaba en Macs con chips M1 o M2. A partir de 2023, la advertencia de VirtualBox para M1 y M2 (o superiores) sigue vigente (pero posiblemente se pueda ignorar) --> <!--     * PRECAUCIÓN: Contenido como Wikipedia (todos los archivos ZIM) aún no funciona en Macs M1/M2/M3/M4, independientemente del producto de virtualización que utilices (Multipass, Parallels, VirtualBox, VMWare o UTM). Entra a [#3039](https://github.com/iiab/iiab/issues/3039) para más detalles. --> <!--     * _Finalmente, si también tienes una Raspberry Pi, una alternativa (evitando todos los demás pasos a continuación) es instalar directamente una [imagen preconstruida de IIAB](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) en cualquier tarjeta microSD (en lugar de una máquina virtual) --> <!--     * ATENCIÓN: El inconveniente (similar al anterior) es que [Raspberry Pi Imager](https://www.raspberrypi.com/software/) puede que no funcione bien en Macs M1 o M2.  Ver [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) para detalles, e.j. si es necesario, los Macs con chips M1/M2 pueden ejecutar el emulador [Rosetta 2](https://en.wikipedia.org/wiki/Rosetta_(software)#Rosetta_2).  (Si es así, puedes instalarlo ejecutando `softwareupdate --install-rosetta` en la línea de comandos de la Terminal de macOS, y luego intentar ejecutar Raspberry Pi Imager mediante emulación.) --> <!--     * Después [ejecuta Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation#macos), como se describe en la [Documentación de IIAB](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi). Ver [raspberrypi/rpi-imager#235](https://github.com/raspberrypi/rpi-imager/issues/235) para más detalles. -->
-     * Descarga e instala una Máquina Virtual (VM) que contenga una [versión muy reciente de Ubuntu, Debian, o Mint](https://github.com/iiab/iiab/wiki/IIAB-Platforms), e.j. desde el sitio web de [Imágenes de Linux](https://www.linuxvmimages.com/).  O crea tu propia VM instalando de nuevo un sistema operativo apropiado, recordando:
+     * Descarga e instala una Máquina Virtual (VM) que contenga una [versión muy reciente de Ubuntu, Debian, Mint, o Trisquel](https://github.com/iiab/iiab/wiki/IIAB-Platforms), e.j. desde el sitio web de [Imágenes de Linux](https://www.linuxvmimages.com/).  O crea tu propia VM instalando de nuevo un sistema operativo apropiado, recordando:
        - Utiliza VirtualBox para configurar la Red de la VM > Adaptador 1 > Habilitar Adaptador de Red > **Conectado a: Adaptador Puenteado**, para que otros dispositivos en tu hogar u oficina puedan navegar por este IIAB (como paso final a continuación).
        - Utiliza VirtualBox para configurar el Sistema de la VM > Procesador > **Procesador(es): 2** si deseas que tu VM se reinicie de manera más confiable.
        - En Mac: Puede que tengas que abrir Preferencias del Sistema > Seguridad y Privacidad > hacer clic en el candado para permitir la instalación de VirtualBox. Sigue las instrucciones en pantalla para actualizar los privilegios de la aplicación durante la instalación.
