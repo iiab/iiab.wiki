@@ -107,7 +107,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
 <!--(or another Linux OS with a graphical desktop)-->
 
 1. Most any laptop or PC from the past decade should work (verify that its CPU is x86_64, also known as amd64).
-2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php), [Debian (amd64)](https://www.debian.org/download) or [Trisquel]() <!-- https://www.debian.org/distrib/netinst --> onto the laptop/PC.
+2. Install the latest [Ubuntu Desktop](https://ubuntu.com/tutorials/install-ubuntu-desktop), [Ubuntu Server](https://ubuntu.com/tutorials/install-ubuntu-server), [Linux Mint](https://linuxmint.com/download.php), [Debian (amd64)](https://www.debian.org/download) or [Trisquel](https://github.com/iiab/iiab/wiki/IIAB-Platforms#trisquel-12) <!-- https://www.debian.org/distrib/netinst --> onto the laptop/PC.
 3. Open a Terminal on the laptop/PC, to run these commands:
    1. Make sure you're online.  To verify, run: `ping mit.edu`
    2. Run this to install IIAB: `curl iiab.io/install.txt | bash`
