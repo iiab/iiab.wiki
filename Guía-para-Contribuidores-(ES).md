@@ -24,7 +24,7 @@ Este documento es una guía paso a paso sobre cómo instalar y conocer el softwa
 
 ## :goggles: Antes de empezar
 
-IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian, Linux Mint, Triquel - y posiblemente también en otras distribuciones Linux, [¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
+IIAB ([Video introductorio](https://youtu.be/S79H7vYRMuM)) funciona en varios sistemas operativos GNU/Linux como Raspberry Pi OS, Ubuntu, Debian, Linux Mint, Trisquel - y posiblemente también en otras distribuciones Linux, [¡si inviertes el esfuerzo!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
 Puedes instalar IIAB en Raspberry Pi 3, 3 B+, 4, 400, 5 o en una laptop/PC x86_64. También es posible ejecutar la IIAB en una Raspberry Pi Zero W de [$10 o en el Raspberry Pi Zero](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) o la [Raspberry Pi Zero 2 W de $15](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), o bien, si insertas una tarjeta microSD IIAB que funcione. 
 
