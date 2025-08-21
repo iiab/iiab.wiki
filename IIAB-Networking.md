@@ -206,7 +206,9 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 ### 10. External Antenna
 
-Here is an August 2025 example, that should be helpful to many others — the most important lesson being to set `wifi_up_down: false` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) when using a USB antenna like the Panda Wireless PAU09 N600: [#4055](https://github.com/iiab/iiab/issues/4055)
+Here is an August 2025 example, that should be helpful to many others: [#4055](https://github.com/iiab/iiab/issues/4055)
+
+The most important lesson being to set `wifi_up_down: false` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) when using a USB antenna, like the Panda Wireless PAU09 N600.
 
 ### 11. Netplan
 
