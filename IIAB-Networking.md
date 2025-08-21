@@ -30,7 +30,8 @@ You might also want to [attach an external Wi-Fi Access Point or Ethernet Router
  &nbsp;&nbsp; [7. Other Network Variables](#7-other-network-variables)<br>
  &nbsp;&nbsp; [8. Can I Opt Out of Networking?](#8-can-i-opt-out-of-networking)<br>
  &nbsp;&nbsp; [9. Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#9-optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)<br>
- &nbsp;&nbsp; [10. Netplan](#10-netplan)
+ &nbsp;&nbsp; [10. External Antenna](#10-external-antenna)<br>
+ &nbsp;&nbsp; [11. Netplan](#11-netplan)
 * [DNS](#dns)
 * [List of Ports / Services](#list-of-ports--services)
   + [Firewall (iptables)](#firewall-iptables)
@@ -203,7 +204,11 @@ FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/
 
 - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix (e.g. any recent version of Ubuntu), then see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [PR #2380](https://github.com/iiab/iiab/pull/2380), [PR #3319](https://github.com/iiab/iiab/pull/3319), [#3330](https://github.com/iiab/iiab/issues/3330), **[#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)**
 
-### 10. Netplan
+### 10. External Antenna
+
+Here is an August 2025 example, that should be helpful to many others — the most important lesson being to set `wifi_up_down: false` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) when using a Panda Wireless PAU09 N600 USB Antenna: [#4055](https://github.com/iiab/iiab/issues/4055)
+
+### 11. Netplan
 
 [Netplan](https://netplan.io) allows pre-configuring of network interfaces during Ubuntu installation &mdash; and every subsequent boot.  (Netplan was originally designed for the cloud, was mainlined by Ubuntu 18.04 in 2018, and made authoritative starting with Ubuntu 20.04 in 2020.  Netplan should generally work with Linux Mint too.)
 
