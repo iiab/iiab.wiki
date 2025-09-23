@@ -16,7 +16,7 @@ To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023
 
 2. _If your computer doesn't have a slot for SD cards, put your microSD card in a [microSD card reader](https://www.amazon.com/Best-Sellers-Computers-Accessories-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10)._
 
-3. Run **`rpi-imager --repo http://iiab.io/fast.json`**  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation) doc) then:-->
+3. Run **`rpi-imager --repo https://iiab.io/fast.json`**  <!--(or use an equivalent shortcut, that works with your OS, per IIAB's [Install Raspberry Pi Imager](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation) doc) then:-->
 
    1. Click **CHOOSE OS** to pick an IIAB image.  <!--2. Pick 1 of the 3 choices in the table below.-->
 
@@ -39,7 +39,7 @@ To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023
 <!--1. Download and install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) on any laptop or desktop (that has many GB of free disk space, to unzip images!)  See also the [detailed installation instructions for each OS.](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Installation)-->
 
 
-<!--3. Run `rpi-imager --repo http://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.-->  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
+<!--3. Run `rpi-imager --repo https://iiab.io/fast.json` or an equivalent shortcut, e.g. **iiab-imager** on a Mac.-->  <!--(OPTIONAL: use your OS to create an equivalent shortcut, and name it **iiab-imager**).-->  <!--This puts installable IIAB images into the **CHOOSE OS** selection list.-->
 
 <!--    1. Click **CHOOSE OS** (to select an installable IIAB image), then **CHOOSE SD CARD** (to select your microSD card), and finally **WRITE**.
 
