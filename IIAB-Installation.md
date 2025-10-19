@@ -124,7 +124,7 @@ Here is the complete list of the steps required.  Some may already be done.
    # Installs Dynamic Menuing for /library/www/html/home/index.html
 ```
 
-STRONGLY RECOMMENDED: The above commands all happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~6 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml), [~12 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_medium.yml), or [~30 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml))
+STRONGLY RECOMMENDED: The above commands all happen automatically if you run our [1-line installer](https://download.iiab.io/), which allows you to choose a preset number of server apps: ([~11 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_small.yml), [~15 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_medium.yml), or [~29 server apps](https://github.com/iiab/iiab/blob/master/vars/local_vars_large.yml))
 
 ```
    curl iiab.io/install.txt | bash
