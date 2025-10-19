@@ -233,7 +233,7 @@ Finally, while these images have been developed on the Intel NUC, they may well 
 
   Context: early in 2017 Ansible 2.2.0 had been required, avoiding 2.2.1 which had issues.
 
-  _As of July 2024, [ansible-core 2.17.2+ was recommended](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) &mdash; please verify Ansible's version number by running:_
+  _As of October 2025, [ansible-core 2.19.3+ was recommended](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version_should_I_use%3F) &mdash; please verify Ansible's version number by running:_
 
          ansible --version
 
