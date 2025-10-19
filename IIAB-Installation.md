@@ -47,7 +47,7 @@ This is for people who already know how to do everything in these instructions a
 
 There are basically three ways to install IIAB software:
 
-   1. **_Strongly Recommended in 2024: use our new [1-line installer script](https://download.iiab.io/) which does essentially everything!_**
+   1. **_Strongly Recommended in 2025: use our new [1-line installer script](https://download.iiab.io/) which does essentially everything!_**
    2. Do everything from scratch, manually, following the instructions below.
    3. Take a short cut if you have access to an [IIAB "image" file](https://github.com/iiab/iiab/wiki/Raspberry-Pi-Images-~-Summary#iiab-images-for-raspberry-pi) from someone else who did everything from scratch, or at least some of the steps.  <!-- Here are some [older suggestions](http://tinyurl.com/iiabimages) on how to create short cut image files, towards helping others. -->
 
