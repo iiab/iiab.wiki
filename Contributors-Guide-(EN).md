@@ -214,7 +214,7 @@ Instructions:
    - If you DON'T see "There is a screen on:" then you are the 1st person to arrive — so run `screen` to start a screen session for everyone.
 4. _Everybody who's connected can now type and run commands together!_
 5. Type **Ctrl+a ?** for help.
-   - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) and scrollback (CTRL-A ESC) during future screen sessions, run:
+   - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) and [scrollback](https://unix.stackexchange.com/questions/40242/scroll-inside-screen-or-pause-output/40243#40243) (CTRL-A ESC) during future screen sessions, run:
      ```
      cat >> ~/.screenrc <<< 'defshell -bash
      cat >> ~/.screenrc <<< 'defscrollback 1000'
