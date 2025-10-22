@@ -216,7 +216,7 @@ Instructions:
 5. Type **Ctrl+a ?** for help.
    - If you want [tab completion](https://en.wikipedia.org/wiki/Command-line_completion) and [scrollback](https://unix.stackexchange.com/questions/40242/scroll-inside-screen-or-pause-output/40243#40243) (CTRL-A ESC) during future screen sessions, run:
      ```
-     cat >> ~/.screenrc <<< 'defshell -bash
+     cat >> ~/.screenrc <<< 'defshell -bash'
      cat >> ~/.screenrc <<< 'defscrollback 1000'
      ```
 6. If you want to end the screen sharing session for everyone, run: `exit`
