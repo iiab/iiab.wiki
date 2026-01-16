@@ -21,7 +21,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 ### Windows
 
-1. In File Manager, double-click the downloaded file (e.g. **imager-1.9.6.exe**) to install it.
+1. In File Manager, double-click the downloaded file (e.g. **imager-2.0.4.exe**) to install it.
 2. **Raspberry Pi Imager** should now be in your Windows Start menu.  _However you need to launch it in a different way — so proceed to Step 3._  <!--On my Windows 10 machine, after doing the install process, there is a new-->
 3. <!--The easiest way to use the rpi-imager with IIAB images is to open a command prompt and paste the following into it and then press Enter-->Run this command:
    ```
@@ -43,9 +43,9 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
  
 1. Open a command-line **Terminal**.  <!--Depending on your flavor of Linux, try **Applications** -> **System** -> **Terminal**.-->
 2. If your OS is **Raspberry Pi OS with desktop**, run `sudo apt install rpi-imager` (this will install or upgrade **Raspberry Pi Imager**).  Proceed to Step 4.
-3. If your OS is Ubuntu for x86 (Desktop version), then [download](https://github.com/raspberrypi/rpi-imager/releases/download/v1.9.6/Raspberry_Pi_Imager-1.9.6-x86_64.AppImage) and run:
+3. If your OS is Ubuntu for x86 (Desktop version), then [download](https://downloads.raspberrypi.com/imager/imager_2.0.4_amd64.AppImage) and run:
    ```
-   ./Raspberry_Pi_Imager-1.9.6-x86_64.AppImage    # ADJUST VERSION NUMBER AS NECESSARY!
+   ./imager_2.0.4_amd64.AppImage    # ADJUST VERSION NUMBER AS NECESSARY!
    ```
 4. Arrange for it to be installed at **/usr/bin/rpi-imager** (create a symlink if absolutely necessary).
 5. Run this command:
@@ -65,7 +65,7 @@ On **Raspberry Pi OS with desktop**, the above browser/downloading steps aren't 
 
 ### macOS
 
-1. Open the downloaded file (e.g. ```rpi-mager-1.9.6.dmg```) in **Finder** by double clicking on it.
+1. Open the downloaded file (e.g. ```imager_2.0.4.dmg```) in **Finder** by double clicking on it.
 2. Drag **rpi-imager** into the **Applications** folder (macOS convention).
 3. Run these 2 commands in a **Terminal** window: (BACKGROUND: **Terminal.app** should be in **Applications > Utilities** &mdash; if you want to use it often, drag Terminal.app to the menu bar at the top of your screen)
    ```
