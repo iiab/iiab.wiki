@@ -12,7 +12,7 @@ For each of the systems, after the normal install process, you can create a file
 
 On Windows, Ubuntu for x86, or macOS:
    
-1. Browse to: https://www.raspberrypi.com/software/
+1. Browse to: https://raspberrypi.com/software/
 2. Download **Raspberry Pi Imager** for your OS.
 3. Open the downloaded file and install it.  <!--The downloads usually go into a predefined place.  But you don't usually need to know where it is, because most browsers offer a "Open in File Manager" (or "Finder") drop-down option.-->
 4. _Raspberry Pi Imager needs to be run in a special way &mdash; so that you can write IIAB onto a microSD card &mdash; please follow the precise instructions below for your OS!_
