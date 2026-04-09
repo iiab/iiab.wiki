@@ -22,7 +22,7 @@ Use <b>drag-and-drop</b> to customize this "Learning Hotspot" with local gems to
 
 ### What's New?
 
-- IIAB lets you install completely new maps, satellite photos and 3D terrain as of 2026 — this builds on OpenStreetMap and many other free/open knowledge projects ([please read the instructions!](https://github.com/iiab/iiab/blob/master/roles/maps/README.md))
+- IIAB lets you install **completely new maps, satellite photos and 3D terrain** as of 2026 — this builds on OpenStreetMap and many other free/open knowledge projects!  Please [read the instructions](https://github.com/iiab/iiab/blob/master/roles/maps/README.md).
 - IIAB lets you [add YouTube and Vimeo videos (and local videos, e.g. from teachers' phones)](https://github.com/iiab/calibre-web/wiki) to your Calibre-Web learning library.  <sub><sub>[PR #3694](https://github.com/iiab/iiab/pull/3694)</sub></sub>
 - Uploading your own local/community content to IIAB is [now much easier!](https://wiki.iiab.io/go/FAQ#How_do_I_add_my_own_content%3F)  <sub><sub>[PR #3784](https://github.com/iiab/iiab/pull/3784)</sub></sub>
 - IIAB core software can be rapidly updated using the new [iiab-update](https://wiki.iiab.io/go/FAQ#Can_I_upgrade_IIAB_software%3F) command.  <sub><sub>[PR #3768](https://github.com/iiab/iiab/pull/3768)</sub></sub>
