@@ -8,7 +8,11 @@ _Use it to download an IIAB image <!--([archive](https://archive.org/search.php?
 
 ## Install an IIAB Image
 
-_FYI [IIAB 8.3](https://github.com/iiab/iiab/wiki/IIAB-8.3-Release-Notes) preview images will be posted here soon:_
+**_NEW WAY: (starting in 2026)_**
+
+**Please use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to install from the "Assets" section within the most recent [IIAB 8.3](https://github.com/iiab/iiab/wiki/IIAB-8.3-Release-Notes) pre-release here: https://github.com/iiab/iiab/releases**
+
+OLD WAY: (prior to 2026)
 
 To install [IIAB 8.1 Preview 3](https://github.com/iiab/iiab/releases) from 2023-09-30:
 
