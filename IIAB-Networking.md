@@ -285,9 +285,9 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | UDP      | 5353                              | avahi, mDNS, bonjour                           |
 | UDP      | 5959-5970                         | remoteit (outbound traffic)                    |
 | TCP      | 8000                              | jupyterhub                                     |
-| TCP      | 8006                              | kalite-serve-fr                                |
-| TCP      | 8007                              | kalite-serve-es                                |
-| TCP      | 8008                              | kalite-serve (English & others)                |
+| TCP      | 8006                              | kalite-serve-fr [DEPRECATED]                   |
+| TCP      | 8007                              | kalite-serve-es [DEPRECATED]                   |
+| TCP      | 8008                              | kalite-serve (English & others) [DEPRECATED]   |
 | TCP      | 8009                              | kolibri                                        |
 | TCP      | 8010                              | calibre-serve (if avoiding idmgr/8080)         |
 | TCP      | 8080                              | calibre-serve OR idmgr (for legacy XOs)        |
