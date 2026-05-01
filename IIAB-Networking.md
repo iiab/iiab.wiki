@@ -299,6 +299,7 @@ Many of the port numbers below can be changed when installing IIAB.  If you need
 | TCP      | 9091, 51413                       | transmission (BitTorrent downloader)           |
 | TCP      | 10000-10499, 12080 (main), 12443  | azuracast                                      |
 | TCP      | 27017 (formerly 27018)            | mongodb (if used by Sugarizer)                 |
+| TCP      | 27701                             | anki sync server                               |
 | UDP      | 30000                             | minetest (Minecraft, but open source!)         |
 
 ### Firewall (iptables)
