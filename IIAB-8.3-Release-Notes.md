@@ -1,4 +1,4 @@
-![alt](url)[text](url)[text](url)<!--TBA: Expected in ?? 2022.
+<!--TBA: Expected in ?? 2022.
 
 For now, please see the [IIAB 7.2 Release Notes](https://github.com/iiab/iiab/wiki/IIAB-7.2-Release-Notes).-->
 
