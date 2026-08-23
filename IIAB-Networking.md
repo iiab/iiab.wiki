@@ -62,8 +62,8 @@ IIAB's **LAN side** (regardless whether in _Gateway_ or _LAN Controller_ mode) u
 
 Remember, as some are confused by this, that IIAB's LAN side always has IP address `10.10.10.10` (also known as `box.lan`, or simply `box`).  This IP address is not visible on the [WAN side](#three-network-modes) &mdash; it's only visible on the [LAN side](#three-network-modes).  This IP address is used by all of the bridge's interfaces (whether wireless or wired) and is often useful when testing browsers. Connected clients can access this interface via:
 
-- Multicast DNS (mDNS): [http://box.local](http://box.local) (resolved peer-to-peer via Avahi/Bonjour)
 - Unicast DNS / Search Domain: [http://box.lan](http://box.lan) or http://box (resolved via dnsmasq on 10.10.10.10)
+- Multicast DNS (mDNS): [http://box.local](http://box.local) (resolved peer-to-peer via Avahi/Bonjour)
 - Direct IP: [http://10.10.10.10](http://10.10.10.10)
 
 <!-- 🍒 GURU TIP 🍒 
