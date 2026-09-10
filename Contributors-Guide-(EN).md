@@ -68,11 +68,11 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - Your laptop, PC or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
         - Insert a blank/new microSD card.
       - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (please use version [1.9.6+](https://github.com/raspberrypi/rpi-imager/releases)) onto your computer, then run the program.
-      - Use Raspberry Pi Imager's **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card:
+      - Use Raspberry Pi Imager's **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Set username and password
         3. IF AN ETHERNET CABLE (to the Internet) IS ABSOLUTELY NOT AVAILABLE FOR YOUR Raspberry Pi, then "Configure wireless LAN" (enter a valid Wi-Fi SSID and password).
-      - Install _64-bit Raspberry Pi OS_ onto your microSD card:
+      - Install _64-bit Raspberry Pi OS_ onto your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Click **CHOOSE DEVICE** to select the Raspberry Pi you're going to use.
         2. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
         3. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
@@ -81,9 +81,9 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's EEPROM bootloader (especially if it's older than 2024!)
         - Insert a blank/new microSD card into your Raspberry Pi.
-      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#install-over-the-network) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (version [1.9.6+](https://github.com/raspberrypi/rpi-imager/releases)) should appear on screen.
-        - OPTIONALLY use **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password.
-      - Install _64-bit Raspberry Pi OS_ onto your microSD card:
+      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#network-install) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (version [2.0.11.1+](https://github.com/raspberrypi/rpi-imager/releases)) should appear on screen.
+        - OPTIONALLY use **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password. [INSTRUCTIONS NEED REFINING IN 2026!]
+      - Install _64-bit Raspberry Pi OS_ onto your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Click **CHOOSE DEVICE** to select the Raspberry Pi you're going to use.
         2. Click **CHOOSE OS** to pick any version of 64-bit Raspberry Pi OS.
         3. Click **CHOOSE STORAGE** to specify which microSD card it should write to.
