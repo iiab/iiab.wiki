@@ -67,7 +67,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
       - Your laptop, PC or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
         - Insert a blank/new microSD card.
-      - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (please use version [1.9.6+](https://github.com/raspberrypi/rpi-imager/releases)) onto your computer, then run the program.
+      - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (please use version [2.0.11.1+](https://github.com/raspberrypi/rpi-imager/releases)) onto your computer, then run the program.
       - Use Raspberry Pi Imager's **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Set username and password
