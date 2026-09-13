@@ -28,7 +28,7 @@ IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Li
 
 You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400, 5, 500 or an x86_64 laptop/PC.  Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB microSD card. 
 
-On PC-like hardware (x86_64) refer to the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.  Also consider installing IIAB on a VM (Virtual Machine), e.g. for testing purposes.
+On PC-like hardware, refer to the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.  Also consider installing IIAB on a VM (Virtual Machine), e.g. for testing purposes.
 
 Please avoid Docker, as our [Ansible](#female_detective-understanding-ansible) provisioning requires low-level access to the operating system.
 
