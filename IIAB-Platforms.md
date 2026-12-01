@@ -68,7 +68,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        ```
        (followed by running `apparmor_parser -C -r /etc/apparmor.d/mariadbd` and `systemctl restart mariadb`)
      * As of 2026-12-01, MediaWiki was not installing until changing `--dbserver="localhost"` to `--dbserver="127.0.0.1"` in /opt/iiab/iiab/roles/mediawiki/tasks/install.yml
-     * As of 2026-12-01, set `cups_enabled: False` and `mosquitto_enabled: False` in /etc/iiab/local_vars.yml
+     * As of 2026-12-01, set `cups_enabled: False` and `mosquitto_enabled: False` and `nextcloud_install: False` and `nextcloud_enabled: False` in /etc/iiab/local_vars.yml
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
