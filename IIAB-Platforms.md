@@ -67,6 +67,7 @@ Install a **minimal** OS, as the [Internet-in-a-Box (IIAB) installer](https://do
        /run/systemd/private rw,
        ```
        (followed by running `apparmor_parser -C -r /etc/apparmor.d/mariadbd` and `systemctl restart mariadb`)
+     * As of 2026-12-01, MediaWiki was not installing until changing `--dbserver="localhost"` to `--dbserver="127.0.0.1"` in /opt/iiab/iiab/roles/mediawiki/tasks/install.yml
    * "Pure Debian" for Raspberry Pi: https://raspi.debian.net _(At Your Own Risk!)_
    * [Debian "Sid"](https://wiki.debian.org/DebianUnstable) for developers _(At Your Own Risk!)_
 
