@@ -162,7 +162,7 @@ IIAB uses [Ansible](https://wiki.iiab.io/go/FAQ#What_is_Ansible_and_what_version
 │   │   └── templates
 ```
 
-Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 to 9, and finally the network role:
+Specifically, Ansible installs IIAB starting with 0-init, followed by Stages 1 to 9, and finally (unless you ask it not to!) the network role:
 
 - [0-init](https://github.com/iiab/iiab/tree/master/roles/0-init)
 - [1-prep](https://github.com/iiab/iiab/tree/master/roles/1-prep)
