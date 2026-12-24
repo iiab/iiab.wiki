@@ -26,7 +26,7 @@ This document is a step-by-step guide on how to install and get to know [Interne
 
 IIAB ([video introduction](https://youtu.be/S79H7vYRMuM)) runs on various GNU/Linux operating systems such as Raspberry Pi OS, Ubuntu, Debian, Linux Mint, Trisquel &mdash; and possibly also other Linux distros if you [invest the effort!](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems)
 
-You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400, 5, 500 or an x86_64 laptop/PC.  Running IIAB on the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB microSD card. 
+You can install IIAB on Raspberry Pi 3, 3 B+, 4, 400, 5, 500 or an x86_64 laptop/PC.  Running IIAB on <!-- the [$10 Raspberry Pi Zero W](https://www.raspberrypi.com/products/raspberry-pi-zero-w/) or --> the [$15 Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/) is also possible, if you insert a working IIAB microSD card. 
 
 On PC-like hardware, refer to the [hardware section of our FAQ](https://wiki.iiab.io/go/FAQ#What_hardware_should_I_use%3F) for memory, storage, and network requirements.  Also consider installing IIAB on a VM (Virtual Machine), e.g. for testing purposes.
 
@@ -67,7 +67,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
    1. **_IF YOU HAVE A PC, LAPTOP OR MAC:_**
       - Your laptop, PC or Mac must have a built-in slot for SD cards — or an external [USB card reader](https://www.amazon.com/Best-Sellers-Computer-Memory-Card-Readers/zgbs/pc/516872) (typically $10).
         - Insert a blank/new microSD card.
-      - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (please use version [2.0.11.1+](https://github.com/raspberrypi/rpi-imager/releases)) onto your computer, then run the program.
+      - Install [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (please use version [2.1.0+](https://github.com/raspberrypi/rpi-imager/releases)) onto your computer, then run the program.
       - Use Raspberry Pi Imager's **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Enable [SSH](https://www.baeldung.com/cs/ssh-intro)
         2. Set username and password
@@ -81,7 +81,7 @@ To help new contributors get started with IIAB, we provide 3 example install pat
       - Your Raspberry Pi MUST have an attached keyboard, mouse, screen AND Ethernet cable connected to live Internet.
         - [Update](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#bootloader_update_stable) your Raspberry Pi's EEPROM bootloader (especially if it's older than 2024!)
         - Insert a blank/new microSD card into your Raspberry Pi.
-      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#network-install) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (version [2.0.11.1+](https://github.com/raspberrypi/rpi-imager/releases)) should appear on screen.
+      - [Hold down the *SHIFT* key](https://www.raspberrypi.com/documentation/computers/getting-started.html#network-install) as you turn it on.  Within about 4 minutes, [Raspberry Pi Imager](https://www.raspberrypi.com/software/) (version [2.1.0+](https://github.com/raspberrypi/rpi-imager/releases)) should appear on screen.
         - OPTIONALLY use **OS Customisation (<!-- gear button ⚙️ in the bottom-right, or equivalently -->Ctrl + Shift + X, or on Mac: Command + Shift + X)** to pre-configure your microSD card: (1) Enable [SSH](https://www.baeldung.com/cs/ssh-intro) (2) Set username and password. [INSTRUCTIONS NEED REFINING IN 2026!]
       - Install _64-bit Raspberry Pi OS_ onto your microSD card: [INSTRUCTIONS NEED REFINING IN 2026!]
         1. Click **CHOOSE DEVICE** to select the Raspberry Pi you're going to use.
