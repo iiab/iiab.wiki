@@ -4,144 +4,201 @@
 
 <u>If your Internet-in-a-Box (IIAB) device contains Wi-Fi hardware capable of AP mode</u> ([Access Point mode](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), e.g. to broadcast to many students) it's likely already working as a [**Learning Hotspot**](https://internet-in-a-box.org/) for your community (i.e. if you [installed IIAB software](https://wiki.iiab.io/go/FAQ#Is_a_quick_installation_possible%3F)).  You'll want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands in the [common customizations](#common-customizations) section below.
 
-<!--CONTEXT: The above layout is by far the most popular — especially with Raspberry Pi's and refurbished laptops — also for example with Intel NUC Mini PC's containing Wi-Fi hardware capable of supporting 12 WiFi client [student] devices.
-
-<!--Optionally a few [common customizations](#common-customizations) are possible, in which case you may want to get to know the `sudo iiab-hotspot-off` and `sudo iiab-hotspot-on` commands.
--->
-
 <u>If however your IIAB device does not contain Wi-Fi hardware capable of AP mode,</u> please read about the [three network modes](#three-network-modes) below.  You'll want to get to know the [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) command (to finalize your networking configuration) as well as learning about common customizations:
 
-<!-- 🍒 GURU TIP 🍒
-
-You might also want to [attach an external Wi-Fi Access Point or Ethernet Router](#optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) to your IIAB, e.g. to expand the number of Wi-Fi client [student] devices.  CAVEAT: Field/Operations communities generally dislike such spaghetti wiring/power/installation/configuration/maintenance complexities as compared to [KISS](https://en.wikipedia.org/wiki/KISS_principle) (e.g. underpaid teachers especially, who strongly prefer All-in-One self-contained Internet-in-a-Box devices, that are battle-tested!)
--->
-* [Three Network Modes](#three-network-modes)
-  + [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
-  + [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
-  + [Bluetooth](#bluetooth)
-* [NetworkManager](#networkmanager)<br>
-* [Common Customizations](#common-customizations)<br>
- &nbsp;&nbsp; [1. Wi-Fi Country Code](#1-wi-fi-country-code)<br>
- &nbsp;&nbsp; [2. AP+STA Mode](#2-apsta-mode)<br>
- &nbsp;&nbsp; [3. Exclude an Interface from br0](#3-exclude-an-interface-from-br0)<br>
- &nbsp;&nbsp; [4. Raspberry Pi Wi-Fi Firmware](#4-raspberry-pi-wi-fi-firmware)<br>
- &nbsp;&nbsp; [5. Static IP Address](#5-static-ip-address)<br>
- &nbsp;&nbsp; [6. Common Network Variables](#6-common-network-variables)<br>
- &nbsp;&nbsp; [7. Other Network Variables](#7-other-network-variables)<br>
- &nbsp;&nbsp; [8. Can I Opt Out of Networking?](#8-can-i-opt-out-of-networking)<br>
- &nbsp;&nbsp; [9. Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#9-optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)<br>
- &nbsp;&nbsp; [10. External Antenna](#10-external-antenna)<br>
- &nbsp;&nbsp; [11. Netplan](#11-netplan)
-* [DNS](#dns)
-* [List of Ports / Services](#list-of-ports--services)
-  + [Firewall (iptables)](#firewall-iptables)
+- [Three Network Modes](#three-network-modes)
+  - [Can Client Devices Reach the Internet?](#can-client-devices-reach-the-internet)
+  - [Know Your Topology (and IP Addresses)](#know-your-topology-and-ip-addresses)
+  - [Check Your Network](#check-your-network)
+  - [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created)
+  - [Bluetooth](#bluetooth)
+- [NetworkManager](#networkmanager)
+- [Common Customizations](#common-customizations)
+  - [1. Wi-Fi Country Code](#1-wi-fi-country-code)
+  - [2. AP+STA Mode](#2-apsta-mode)
+  - [3. Exclude an Interface from br0](#3-exclude-an-interface-from-br0)
+  - [4. Raspberry Pi Wi-Fi Firmware](#4-raspberry-pi-wi-fi-firmware)
+  - [5. Static IP Address](#5-static-ip-address)
+  - [6. Common Network Variables](#6-common-network-variables)
+  - [7. Other Network Variables](#7-other-network-variables)
+  - [8. Can I Opt Out of Networking?](#8-can-i-opt-out-of-networking)
+  - [9. Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)](#9-optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side)
+  - [10. External Antenna](#10-external-antenna)
+  - [11. Netplan](#11-netplan)
+- [DNS](#dns)
+- [List of Ports / Services](#list-of-ports--services)
+- [Firewall (ufw)](#firewall-iptables)
+  - [Choose Which Ports Are Open](#choose-which-ports-are-open)
+  - [Add Your Own Firewall Rules](#add-your-own-firewall-rules)
+  - [Inspect the Firewall](#inspect-the-firewall)
+  - [If Your Internet Connection Changes](#if-your-internet-connection-changes)
+  - [Turn the Firewall Off](#turn-the-firewall-off)
+  - [Upgrade an Older IIAB to ufw](#upgrade-an-older-iiab-to-ufw)
 
 ## Three Network Modes
 
-IIAB supports [three possible network modes](https://github.com/iiab/iiab/wiki/IIAB-Installation#supported-network-modes):
+IIAB has two sides: the **WAN side** (your building's network, and often the Internet) and the **LAN side** (IIAB's own network, for student devices).  Which sides are in use determines its network mode:
 
-* **Appliance** - your IIAB server acts as any other computer on an already existing network, but exposes its IIAB content and apps/services to this network.  Your IIAB can have a single network interface (we refer to this as the **WAN**).<!-- whether or not it can reach the Internet).-->  This is the interface that you used to install IIAB. 
-* **LAN Controller** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  Your IIAB can have a single network interface (we refer to this as the **LAN**) once IIAB is fully installed and internet access in no longer required.
-* **Gateway** - allows for creating a local area network, using [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html), optionally caching content using a web-caching proxy (e.g. [Squid](https://github.com/iiab/iiab/blob/master/roles/network/templates/squid/squid.conf.j2))<!--and traffic shaping.-->.  Your IIAB must have two or more network interfaces (**WAN side** and **LAN side**).
+| Mode | WAN side | LAN side | What it does |
+|:-----|:--------:|:--------:|:-------------|
+| **Appliance** | Yes | No | IIAB acts as any other computer on an existing network, and offers its content and apps to that network. |
+| **LAN Controller** | No | Yes | IIAB creates its own local network, with no Internet connection. |
+| **Gateway** | Yes | Yes | IIAB creates its own local network, and is also connected to another network.  Needs two or more network interfaces.  (With [AP+STA mode](#2-apsta-mode), one Wi-Fi adapter can serve as two.) |
 
-<!--🍒 GURU TIPS 🍒
+`sudo iiab-network` detects your network interfaces, and chooses the mode.  You can also choose one in IIAB's **Admin Console** (http://box.lan/admin) under **Configure > Network Parameters**.
 
-1. IIAB's installer (or the [sudo iiab-network](https://github.com/iiab/iiab/tree/master/roles/network#readme) command) first seeks out the WAN interface, as required for _Appliance_ mode.
+### Can Client Devices Reach the Internet?
 
-2. Then, if it finds other network interfaces (for the LAN), it sets your IIAB to _Gateway_ mode.  NOTE: If "student" client machines (on the LAN side) should have "passthrough" access to Internet (on the WAN side), you also need to set `iiab_gateway_enabled: True` a priori, within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+Not by default, **even in Gateway mode**.  This is set by `iiab_gateway_enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F), and it applies to devices on the [LAN side](#three-network-modes):
 
-3. Finally, to use _LAN Controller_ mode, you need to make some adjustments, so that all available [network interfaces](https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters) live under the LAN side "bridge" a.k.a. `br0` (e.g. August 2022 tips at [#3330](https://github.com/iiab/iiab/issues/3330#issuecomment-1206793172), for Ubuntu especially).  See also [common customizations (5) and (7)](#common-customizations).
-   - **DOES SIDE DOC https://github.com/iiab/iiab/wiki/IIAB-Platforms#network-adapters NEED OVERHAUL?** 
--->
+| | `iiab_gateway_enabled: False` (default) | `iiab_gateway_enabled: True` |
+|:--|:--|:--|
+| **Internet** | Refused | Allowed, over IPv4 |
+| **Ordinary DNS** (port 53) | Always answered by IIAB, even if a device is set to use e.g. 8.8.8.8 | Devices can use any DNS server, unless you set `block_DNS: True` |
+| **Encrypted DNS** (port 853) | Refused | Allowed, unless you set `block_DNS: True` |
+| **HTTPS websites** (port 443) | Refused | Allowed, unless you set `gw_block_https: True` |
+| **[Captive Portal](https://wiki.iiab.io/go/FAQ#Captive_Portal_Administration:_What_tips_%26_tricks_exist%3F)** (if `captiveportal_enabled: True`) | Active | Inactive |
+
+To change this quickly:
+
+- [`sudo iiab-internet-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-on.j2)
+- [`sudo iiab-internet-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-off.j2)
+
+The change survives reboots, until (1) you run the opposite command, or (2) `sudo iiab-network` is run, which goes back to the value of `iiab_gateway_enabled`.
+
+To change it permanently, set `iiab_gateway_enabled` in /etc/iiab/local_vars.yml, and then run `sudo iiab-network`
 
 ### Know Your Topology (and IP Addresses)
 
-IIAB's **WAN side** IP address is normally assigned by whatever DHCP device manages your building's network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F)).  Of course there is no WAN side (and WAN side IP address) if your IIAB is set up in _LAN Controller_ mode!
+IIAB's **WAN side** IP address is normally assigned by whatever DHCP device manages your building's network (though it's possible to [set a fixed IP address](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F)).  There is no WAN side IP address in _LAN Controller_ mode.
 
-IIAB's **LAN side** (regardless whether in _Gateway_ or _LAN Controller_ mode) uses a [bridge (br0)](https://en.wikipedia.org/wiki/Network_bridge) to provide a constant virtual interface for local network services. This interface serves dnsmasq for DHCP/DNS and an mDNS daemon (Avahi) for zero-configuration host resolution, decoupling services from physical interface names (e.g., wlan0, eth1, enx0c37961e7ce1) used by client devices and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes.
+IIAB's **LAN side** always has IP address `10.10.10.10`, in both _Gateway_ and _LAN Controller_ modes.  It belongs to a [bridge](https://en.wikipedia.org/wiki/Network_bridge) named `br0`, which joins all of the LAN side's interfaces (wireless and wired) into one network.  So IIAB's services don't need to know the names of the physical interfaces (e.g. `wlan0`, `eth1`, `enx0c37961e7ce1`).
 
-Remember, as some are confused by this, that IIAB's LAN side always has IP address `10.10.10.10` (also known as `box.lan`, or simply `box`).  This IP address is not visible on the [WAN side](#three-network-modes) &mdash; it's only visible on the [LAN side](#three-network-modes).  This IP address is used by all of the bridge's interfaces (whether wireless or wired) and is often useful when testing browsers. Connected clients can access this interface via:
+IIAB gives each LAN side device an address from `10.10.10.11` to `10.10.10.254`, using DHCP.  Do not change `lan_ip` to another network: this address range is fixed in [IIAB's dnsmasq configuration](https://github.com/iiab/iiab/blob/master/roles/network/templates/network/dnsmasq.conf.j2).
 
-- Unicast DNS / Search Domain: [http://box.lan](http://box.lan) or http://box (resolved via dnsmasq on 10.10.10.10)
-- Multicast DNS (mDNS): [http://box.local](http://box.local) (resolved peer-to-peer via Avahi/Bonjour)
-- Direct IP: [http://10.10.10.10](http://10.10.10.10)
+LAN side devices can reach IIAB using any of these:
 
-<!-- 🍒 GURU TIP 🍒 
+- [http://box.lan](http://box.lan) or http://box (DNS, answered by dnsmasq)
+- [http://box.local](http://box.local) (mDNS, answered by Avahi &mdash; if the device supports mDNS)
+- [http://10.10.10.10](http://10.10.10.10)
 
-IIAB uses a bridge br0 ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) to provide a constant virtual interface for dnsmasq's DHCP server that requires a static IP address without knowing network hardware interface names in advance. These hardware interface names were once known as "slaves" (e.g. wlan0, bnet0, eth1, enx0c37961e7ce1) and allow "student" devices (that connect to the [LAN side](#three-network-modes) of IIAB) to function as DHCP clients for IP/routing/DNS purposes. -->
+`10.10.10.10`, `box.lan` and `box` only work on the LAN side.  From the WAN side, use IIAB's WAN side IP address.
 
-<!--See [How is the Bridge (br0) Created](https://github.com/iiab/iiab/wiki/IIAB-Networking#how-is-the-bridge-br0-created) to learn more.-->
+### Check Your Network
+
+Run these on your IIAB:
+
+| Command | What it shows |
+|:--------|:--------------|
+| `grep iiab_network_mode /etc/iiab/iiab.ini` | Network mode: Appliance, LanController or Gateway |
+| `grep DEVICE /etc/iiab/iiab.env` | Names of the LAN side and WAN side interfaces |
+| `ip -br addr` | IP address of each interface |
+| `bridge -d link` | Interfaces under the bridge (`br0`), i.e. on the LAN side |
+| `systemctl status hostapd` | Is the Wi-Fi hotspot running? |
+| `systemctl status dnsmasq` | Is DHCP and DNS running, for the LAN side? |
+| `sudo ufw status verbose` | [Firewall](#firewall-iptables) rules |
+| `sudo iiab-diagnostics` | Collects all of the above and much more, for when you ask for help |
+
+Always run `sudo iiab-network` after you add or remove a network adapter, and then reboot.
 
 ### How is the Bridge (br0) Created?
 
-IIAB's [LAN side](#three-network-modes) bridge ([br0](https://unix.stackexchange.com/questions/458649/what-is-and-what-creates-br0-interface)) is created and configured in one of 3 ways:
+`sudo iiab-network` creates `br0` in one of these ways, depending on your OS:
 
-1. Until October 2023, Raspberry Pi OS used [dhcpcd](https://roy.marples.name/projects/dhcpcd/) to create `br0`.  See [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
-2. On many OS's (with [systemd-networkd](https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html)) [systemd](https://en.wikipedia.org/wiki/Systemd) creates `br0`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
-3. On OS's with [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) (e.g. Raspberry Pi OS Bookworm, released 2023-10-11) `br0` is in fact created by systemd.  See [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml) and related [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network).
+1. **If the OS has an `/etc/netplan` directory** (e.g. Ubuntu and Linux Mint): IIAB writes `/etc/netplan/60-iiab.yaml`, and adds the Wi-Fi hotspot to the bridge using `/etc/netplan/60-WiFi.yaml`.  See [netplan-br0.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/netplan-br0.yml) and [Netplan](#11-netplan).
+2. **Otherwise, if the OS uses NetworkManager or systemd-networkd**: systemd-networkd creates the bridge, from `/etc/systemd/network/IIAB-Bridge.netdev` and `/etc/systemd/network/IIAB-Bridge.network`.  See [sysd-netd-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/sysd-netd-debian.yml) and [NM-debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/NM-debian.yml).
+3. **Legacy**: [rpi_debian.yml](https://github.com/iiab/iiab/blob/master/roles/network/tasks/rpi_debian.yml) is for Raspberry Pi OS without NetworkManager.  That was the default until [October 2023](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/), and IIAB [no longer supports](https://github.com/iiab/iiab/wiki/IIAB-Platforms#operating-systems) those versions.
+
+The [templates](https://github.com/iiab/iiab/tree/master/roles/network/templates/network) for all of these are in IIAB's network role.
 
 ### Bluetooth
 
-[ This can be made to work, but is not mainline as of April 2023. ]
+On Raspberry Pi, devices can also connect to IIAB's LAN side over Bluetooth.  This is off by default.
+
+- To turn it on or off, run `sudo iiab-bt-pan-on` or `sudo iiab-bt-pan-off`
+- Or use Admin Console: **Control > Bluetooth Control**
+- Or set `bluetooth_enabled: True` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) prior to installing IIAB
+
+For more detail, see the [Bluetooth README](https://github.com/iiab/iiab/tree/master/roles/bluetooth#readme).
 
 ## NetworkManager
 
-Raspberry Pi OS adopted [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) ([technical docs](https://networkmanager.dev/)) as its new default (moving away from dhcpcd) on [2023-10-11](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/).
+[NetworkManager](https://en.wikipedia.org/wiki/NetworkManager) ([technical docs](https://networkmanager.dev/)) has been the default on Raspberry Pi OS since [October 2023](https://www.raspberrypi.com/news/bookworm-the-new-version-of-raspberry-pi-os/).  Where it's in use, NetworkManager handles your IIAB's connection to the building's network or Internet (WAN side).  IIAB's hotspot is run by [hostapd](https://en.wikipedia.org/wiki/Hostapd) instead.  In [AP+STA mode](#2-apsta-mode) (the default) IIAB tells NetworkManager to leave the hotspot's interface alone.
 
-As this is further refined in 2023/2024, please see [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created), [Netplan](#10-netplan) and [DNS](#dns) — while reviewing ongoing progress for Raspberry Pi OS at [#3657](https://github.com/iiab/iiab/issues/3657), [PR #3658](https://github.com/iiab/iiab/pull/3658) and [PR #3659](https://github.com/iiab/iiab/pull/3659).
+To see NetworkManager's connections, run `nmcli device` and `nmcli connection`
+
+See also: [How is the Bridge (br0) Created?](#how-is-the-bridge-br0-created), [Netplan](#11-netplan) and [DNS](#dns)
 
 ## Common Customizations
 
+These are set in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F).  Unless noted otherwise, run `sudo iiab-network` after changing them, and then reboot.
+
 ### 1. Wi-Fi Country Code
 
-<!-- 1. <a name="wi-fi-country-code"></a> -->
-IIAB tries to set the legally-mandated Wi-Fi country code (regulatory domain) automatically, based on your OS settings, if your IIAB has an internal Wi-Fi hotspot.
+Please set `host_country_code: XX` in /etc/iiab/local_vars.yml, where `XX` is your actual country code (legally-mandated regulatory domain).  The default is `US`.  IIAB uses this for its own Wi-Fi hotspot.
 
-You can also change the Wi-Fi country code after IIAB's installed, if necessary.  To do this:
-   1. Set `host_country_code: XX` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) (where `XX` is your actual country code / regulatory domain).
-   2. Run `sudo iiab-network` — FYI if `wifi_up_down: True` is set (to attempt [AP+STA mode](#2-apsta-mode), as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml)) then your IIAB will also attempt to generate a new unique BSSID/MAC address, for internal Wi-Fi interface `ap0` (or `wld0` on Ubuntu 26.04 on Raspberry Pi).  The newly synthesized MAC address will always start with "02".
-      - FYI if `wifi_up_down: True`, then IIAB always uses `ap0`or `wld0` as the name of the downstream Wi-Fi interface (when cloning the hardware Wi-Fi interface name, that's used to connect to Wi-Fi upstream).
-      - FYI if `wifi_up_down: False`, then the name of your IIAB's Wi-Fi interface will typically be `wlan0` (or whatever's established by the OS).
-   3. WARNING: OS settings may [supersede your `host_country_code` setting](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) in some circumstances — see [PR #3537](https://github.com/iiab/iiab/pull/3537#issuecomment-1513919258) for more detail.
+Your OS has its own Wi-Fi country code, for connecting to other Wi-Fi networks.  On Raspberry Pi OS, set it by running `sudo raspi-config`.  If your OS uses systemd-networkd, the 2 country codes must match: if they don't, `sudo iiab-network` shows a red error that explains where to look, and then continues.
 
 🍒 GURU TIPS 🍒
 
-- Run `iw reg get` to see the detected Wi-Fi country code and its legal frequencies.
-- Run `regdbdump /usr/lib/crda/regulatory.bin` to see the RF (radio frequency) bands associated with each country code (about 1200 lines in total).
+- Run `iw reg get` to see the country code in use, and its legal frequencies.
+- Run `grep country_code /etc/iiab/iiab.ini` to see the country code that IIAB found (`host_country_code_found`) and the one it applied to the hotspot (`host_country_code_applied`).
 
 ### 2. AP+STA Mode
 
 In addition to IIAB's learning hotspot, you can _simultaneously_ connect your IIAB to the Internet &mdash; using the very same Wi-Fi hardware inside your IIAB &mdash; if it supports [AP+STA mode](https://docs.raspap.com/ap-sta/).  WARNING: [Not all Wi-Fi firmware supports this](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F), and even if it does work, bandwidth/stability may suffer!
 
-If for example your IIAB is a Raspberry Pi (and `wifi_up_down: True` was set and enacted, as briefly explained around [Line 94](https://github.com/iiab/iiab/blob/ccc074ee73759d5f7c810648b75cc6ed75dac7ae/vars/local_vars_small.yml#L94-L95) of /etc/iiab/local_vars.yml) you can try these 3 commands at the Linux command-line:
+This needs `wifi_up_down: True` in /etc/iiab/local_vars.yml, which is the default.  Then:
 
-   1. After IIAB's software is fully installed, run [`sudo iiab-hotspot-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off)
-   2. Connect your IIAB to the building's Wi-Fi Internet &mdash; e.g. by running `sudo raspi-config` on Raspberry Pi OS, to enter the building's 2.4 GHz SSID and its password (do not use 5.0 GHz!)  Or do the same thing using IIAB's **Admin Console** (box.lan/admin) **> Control > Wifi Control**.  Or if you must, use the graphical widget in the top-right of your Linux OS's desktop.
-   3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on) then Reboot, to verify that "student" Wi-Fi devices can once again connect to your IIAB!  _Note: "student" Wi-Fi devices (i.e. your IIAB's Wi-Fi client devices) are blocked from accessing the Internet [by default](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/vars/local_vars_small.yml#L95-L97)._
+1. After IIAB's software is fully installed, run [`sudo iiab-hotspot-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-off.j2)
+2. Connect your IIAB to the building's **2.4 GHz** Wi-Fi (do not use 5 GHz!)  Use any one of these:
+   - Admin Console: **Control > WiFi Control**
+   - `sudo raspi-config` on Raspberry Pi OS
+   - The Wi-Fi menu of your OS's graphical desktop
+3. Run [`sudo iiab-hotspot-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/hostapd/iiab-hotspot-on.j2) and then reboot.
+4. Verify that "student" Wi-Fi devices can once again connect to your IIAB!  These devices [can't reach the Internet](#can-client-devices-reach-the-internet) by default.
 
 🍒 GURU TIPS 🍒
 
-- Your IIAB cannot set up the downstream Wi-Fi interface (i.e. `ap0` or `wld0`, the machine's internal hotspot) until you've associated your IIAB's upstream Wi-Fi interface (e.g. `wlan0` or similar) with a WiFi Access Point.
-- `ap0` must use the same frequency and channel as the upstream Wi-Fi.  Run `iw dev` or `iw wlan0 info` or `iw ap0 info` to see that frequency and channel.
-- Your IIAB will synthesize a MAC address for network interface `ap0` — see also the [Wi-Fi Country Code](#1-wi-fi-country-code) section just above.
+- The hotspot must use the same Wi-Fi channel as the building's Wi-Fi.  That's why 5 GHz is a problem: IIAB's hotspot uses 2.4 GHz by default, and IIAB only copies the building's channel to its hotspot if it's a 2.4 GHz channel (1 to 13).
+- Run `iw dev` to see the channel of each Wi-Fi interface.
+- The hotspot's interface is named `ap0`, or `wld0` on a Raspberry Pi with Ubuntu 26.04 or later.  If you set `wifi_up_down: False`, the hotspot instead uses the hardware's own interface (typically `wlan0`), and that adapter can no longer connect to the building's Wi-Fi at the same time.
+- `sudo iiab-network` generates a new MAC address for `ap0` or `wld0`, which always starts with `02`.
 - For more detail, see [Can IIAB also connect to a school's Wi-Fi internet?](https://wiki.iiab.io/go/FAQ#Can_IIAB_also_connect_to_a_school's_Wi-Fi_internet%3F), [PR #3549](https://github.com/iiab/iiab/pull/3549), [PR #3555](https://github.com/iiab/iiab/pull/3555), [PR #4078](https://github.com/iiab/iiab/pull/4078) and [PR iiab-admin-console#551](https://github.com/iiab/iiab-admin-console/pull/551).
 
 ### 3. Exclude an Interface from br0
 
-If your Internet-in-a-Box (IIAB) contains multiple Wi-Fi interfaces, put the following into [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to ask IIAB not to create a [LAN side](#three-network-modes) access point on the (for example) `wlan0` interface:
+If your IIAB contains multiple Wi-Fi interfaces, you can tell IIAB which one _not_ to use for its hotspot.  For example, put this in /etc/iiab/local_vars.yml:
 
-   ```
-   reserved_device: wlan0
-   ```
+```
+reserved_device: wlan0
+```
 
-   This is used to exclude the listed device during network detection, and for calculation of `br0`'s (i.e. LAN side) member/slave devices.  See also: [#2610](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), PR [#2682](https://github.com/iiab/iiab/pull/2682), PR [#3334](https://github.com/iiab/iiab/pull/3334).
+IIAB then leaves `wlan0` out when it works out which interfaces belong to the [LAN side](#three-network-modes) bridge (`br0`).  You'd typically do this to keep `wlan0` for the [WAN side](#three-network-modes), e.g. for Internet access.
 
-   CONTEXT: IIAB code defaults to the highest numbered when setting up a Wi-Fi hotspot, e.g. IIAB would normally use wlan1 anyway, if it found both {wlan0, wlan1}.  So in this case `reserved_device: wlan0` just avoids ambiguity, explicitly confirming that wlan0 should remain unused by IIAB.
-You'd typically do this to force wlan0 onto the [WAN side](#three-network-modes) (e.g. for possible Internet access, or other purposes) of your IIAB.  Guaranteeing that your wlan1 becomes the "learning hotspot" Wi-Fi access point on the LAN side &mdash; i.e. under the bridge (`br0`) &mdash; as shown by running `bridge -d link`.  Background at: [#531](https://github.com/iiab/iiab/pull/531#issuecomment-344963643)
+If IIAB finds both `wlan0` and `wlan1`, it uses the last one (`wlan1`) for the hotspot anyway.  So here, `reserved_device: wlan0` just avoids any ambiguity.
+
+To verify, run `bridge -d link`.  See also: [#2610 (comment)](https://github.com/iiab/iiab/issues/2610#issuecomment-781888138), [PR #2682](https://github.com/iiab/iiab/pull/2682), [PR #3334](https://github.com/iiab/iiab/pull/3334).
 
 ### 4. Raspberry Pi Wi-Fi Firmware
 
-IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/25d8d6a0c8357624829d391d6dc19fcaf913fe20/vars/local_vars_small.yml#L75-L92) for most Raspberry Pi's, which can allow you to expand the number of Wi-Fi client (student) devices.  If you change this in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole --reinstall firmware`
+A Raspberry Pi's standard Wi-Fi firmware limits how many student devices can use its internal hotspot at once.  IIAB can install other firmware to raise that limit.  Choose it in /etc/iiab/local_vars.yml:
+
+| Raspberry Pi | Variable | Main choices |
+|:-------------|:---------|:--------|
+| 3 B+, 4, 5, 500 | `rpi3bplus_rpi4_wifi_firmware` | `19` devices (default)<br>`24` devices, but without [AP+STA mode](#2-apsta-mode)<br>`os` keeps your OS's firmware |
+| Zero W, 3 | `rpizerow_rpi3_wifi_firmware` | `os` keeps your OS's firmware (default)<br>`30` devices |
+
+These variables don't apply to the Raspberry Pi 400 and Zero 2 W, which use other Wi-Fi chips.
+
+If IIAB is already installed, then run:
+
+```
+cd /opt/iiab/iiab
+sudo ./runrole --reinstall firmware
+```
+
+Background: [#823 (comment)](https://github.com/iiab/iiab/issues/823#issuecomment-662285202), [#2853](https://github.com/iiab/iiab/issues/2853)
 
 ### 5. Static IP Address
 
@@ -149,205 +206,258 @@ If you want to hard-code a Fixed IP Address on the [WAN side](#three-network-mod
 
 ### 6. Common Network Variables
 
-These 2 lines are important defaults in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) originating from mid-2017:
-   * `ports_externally_visible: 3` &nbsp; &nbsp; &nbsp; (read [below](#firewall-iptables) to modify your firewall settings for different kinds of campuses/SOHO/families)
-   * `iiab_gateway_enabled: False` &nbsp; &nbsp; &nbsp; (blocks [LAN side](#three-network-modes) users from reaching the Internet, while permitting them access to IIAB/local content)
-
-   April 2021 FYI: With iptables v1.8.5+ ([nftables](https://en.wikipedia.org/wiki/Nftables)) evolving, [PR #2728](https://github.com/iiab/iiab/pull/2728) introduced several improvements.  For example, two commands now allow you to quickly enable or disable Internet for student/client devices: (IIAB's gateway behavior)
-   * [`sudo iiab-internet-on`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-on)
-   * [`sudo iiab-internet-off`](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-internet-off)
-
-   WARNING: The change will persist (as part of iptables' firewall rule set) through IIAB reboots until (1) the opposite command is run, or until (2) an Ansible command like `sudo iiab-network` is run, using the `iiab-gateway-enabled` variable's value.
-RECAP: If you want this changed more permanently (so Ansible doesn't wipe out your setting) change variable `iiab-gateway-enabled` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) and then run: `sudo iiab-network`
+| Variable | Default | Purpose |
+|:---------|:--------|:--------|
+| `iiab_gateway_enabled` | `False` | [Can client devices reach the Internet?](#can-client-devices-reach-the-internet) |
+| `ports_externally_visible` | `3` | [Which ports are open on the WAN side?](#choose-which-ports-are-open) |
+| `host_ssid` | `Internet in a Box` | [Name of the Wi-Fi hotspot](https://wiki.iiab.io/go/FAQ#How_do_I_change_the_Wi-Fi_hotspot_name%3F) |
+| `hostapd_secure`<br>`hostapd_password` | `False`<br>`changeme` | [Password-protect the Wi-Fi hotspot](https://wiki.iiab.io/go/FAQ#Can_I_password_protect_the_Wi-Fi_hotspot%3F) |
+| `host_country_code` | `US` | [Wi-Fi country code](#1-wi-fi-country-code) |
+| `host_channel` | `6` | Wi-Fi channel of the hotspot |
+| `wifi_up_down` | `True` | [AP+STA mode](#2-apsta-mode) |
+| `hostapd_enabled` | `True` | Turns on the Wi-Fi hotspot, if the hardware supports it |
 
 ### 7. Other Network Variables
 
-Please see Jerry Vonau's 2021-07-21 summary of [7 networking topology variables](https://github.com/iiab/iiab/issues/815#issuecomment-884497515), that you can set in: [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
-<!-- If `./iiab-install` has already completed,  To (re)configure networking after IIAB is installed, run:
-```
-sudo iiab-network
-```
-Or if necessary:
-```
-cd /opt/iiab/iiab
-sudo ./runrole --reinstall network
-```
--->
+These override what `sudo iiab-network` would otherwise detect.  Most IIAB's don't need them:
+
+| Variable | Default | Purpose |
+|:---------|:--------|:--------|
+| `reserved_device` | (not set) | [Keep an interface out of `br0`](#3-exclude-an-interface-from-br0) |
+| `use_wired_slaves` | `False` | [Add Ethernet ports to `br0`](#9-optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) |
+| `iiab_lan_enabled` | `True` | `False` turns off the LAN side, i.e. _Appliance_ mode |
+| `iiab_wan_enabled` | `True` | `False` turns off the WAN side, i.e. _LAN Controller_ mode |
+| `user_wan_iface` | `auto` | Name of the WAN side interface |
+| `user_lan_iface` | `auto` | Name of the LAN side interface |
+| `wan_nameserver` | (not set) | DNS server that dnsmasq sends LAN side devices' lookups to |
+| `block_DNS` | `False` | Makes all client devices use IIAB's DNS, even when `iiab_gateway_enabled: True` |
+| `gw_block_https` | `False` | Blocks HTTPS websites, even when `iiab_gateway_enabled: True` |
+| `squid_install`<br>`squid_enabled` | `False` | Squid caches websites for client devices, in _Gateway_ mode.  It only works with HTTP sites, not HTTPS.  CAUTION: it gives client devices access to HTTP sites, even when `iiab_gateway_enabled: False` |
+| `dns_jail_enabled` | `False` | Makes all names resolve to IIAB.  Only enable this after installing IIAB. |
+
+See [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml) for more variables, and Jerry Vonau's [2021 summary](https://github.com/iiab/iiab/issues/815#issuecomment-884497515) for background.
 
 ### 8. Can I Opt Out of Networking?
 
 Sometimes when installing IIAB on a VM (Virtual Machine) or VPS (Virtual Private Server), you might prefer to avoid running [IIAB's network role](https://github.com/iiab/iiab/tree/master/roles/network#readme).
 
-<!-- Attempts to install outside the usual basic network layout, where one would have to resort to [commenting out the network role](https://github.com/iiab/iiab/blob/0dc7aeed33f082f419a11d92f3bf89ba60401b12/iiab-stages.yml#L63-L65) or [#3004](https://github.com/iiab/iiab/pull/3004) prior to [#3302](https://github.com/iiab/iiab/pull/3302). -->
+One way to do this is to add `network_enabled: False` to /etc/iiab/local_vars.yml.  This skips the network configuration step, while still installing all the prerequisites, should you later need to run `sudo iiab-network`
 
-One way to do this is to add `network_enabled: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to skip the network configuration step, while still installing all the prerequisites should you later need to run: [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme)
+You can also skip installing these prerequisites entirely, by adding `network_install: False` to /etc/iiab/local_vars.yml
 
-One can also skip installing these prerequisites entirely, by adding `network_install: False` to [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+Either way, IIAB does **not** set up a [firewall](#firewall-iptables), so please set up your own!
 
-(Either way, remember that it's _ALWAYS_ a good idea to customize /etc/iiab/local_vars.yml _PRIOR_ to installing IIAB!)  <!-- **_before you begin installing IIAB or stop the install to edit local_vars.yml when asked if you want to edit local_vars.yml_**. -->
-
-<!-- In either case, there is just enough of the network role remaining to record what is detected, but no network configuration takes place. -->
+(And remember that it's _ALWAYS_ a good idea to customize /etc/iiab/local_vars.yml _PRIOR_ to installing IIAB!)
 
 ### 9. Optionally, Attach a Wi-Fi Access Point or Ethernet Router (LAN Side)
 
-Schools tell us they are very unhappy with the Wi-Fi limit built into many Intel NUC Mini PC's, that prevents 12+ simultaneous Wi-Fi client [student] devices from connecting.  So what options do they have?
+Schools tell us they are very unhappy with the Wi-Fi limit built into many Intel NUC Mini PC's, that prevents 12+ simultaneous Wi-Fi client [student] devices from connecting.  Attaching an external Wi-Fi Access Point, Router or Switch using an Ethernet cable is one way to expand this number.  It becomes part of the [LAN side](#three-network-modes) bridge (`br0`) of your IIAB.
 
-Attaching external Wi-Fi Access Points, Routers or Switches using an Ethernet cable is one way to expand this number &mdash; e.g. in a community library where a large number of laptops, tablets and/or smartphones are in use.  The Access Points, Routers or Switches will become part of the [LAN side](#three-network-modes) bridge (br0) of your IIAB.
+**IIAB does not add Ethernet ports to its LAN side by default**, so that an Ethernet cable can bring Internet to your IIAB.  To change this:
 
-In Most Cases: It's best to disable the DHCP service within your Wi-Fi Access Point or Wi-Fi Router, instead allowing IIAB's own DHCP service ([dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html)) to assign [10.x.x.x IP addresses](https://en.wikipedia.org/wiki/Private_network#Private_IPv4_addresses) to each Wi-Fi client [student] device. Do this within your Wi-Fi device's own control panel (read the manufacturer's instructions if necessary!)
+1. Add this to /etc/iiab/local_vars.yml:
 
-In Other Cases: Some choose to leave the Wi-Fi device's DHCP service enabled.  If so, just be careful to think through carefully whether (1) your IIAB will assign a DHCP IP address to your Wi-Fi device (recommended!) or (2) the other way around, i.e. your Wi-Fi device will assign a DHCP IP address to your IIAB (not recommended or supported!)
+   ```
+   use_wired_slaves: True
+   ```
 
-FINALLY: Before running [`sudo iiab-network`](https://github.com/iiab/iiab/tree/master/roles/network#readme) to finalize your network configuration, you need to connect your Wi-Fi Access Point(s), Wi-Fi Router(s) and/or Switches to your IIAB, per the final "in-field" layout, and ensure they're all turned on!  EXAMPLE: If you're going to use a wired Ethernet on the [LAN side](#three-network-modes) (i.e. as a "slave" interface within bridge `br0`, for wired and/or wireless client [student] devices) connect all cables and turn everything on, before running `sudo iiab-network`.  ADDITIONAL WARNING: if your wired Ethernet LAN is not connected during boot, you may experience a 2-minute delay similar to [PR #1634](https://github.com/iiab/iiab/pull/1634).  <!-- after IIAB software is installed. --> 
+2. In your Access Point or Router's own control panel, turn off its DHCP service.  IIAB will then assign an IP address to each student device.
+3. Connect all cables according to your final "in-field" layout, and turn everything on.
+4. Run `sudo iiab-network` and then reboot.
+5. Run `bridge -d link` to verify that the Ethernet port is listed, with `master br0`.  If it isn't, run `sudo iiab-network` again: the first run can still treat that port as the WAN side, if it was previously used for Internet.
 
-🍒 GURU TIPS 🍒
+**WARNING:** This applies to **every** Ethernet port, except the one used for the WAN side.  IIAB will assign IP addresses to any device connected to these ports, so never plug them into your building's network.  To keep an Ethernet port out of this, use [`reserved_device`](#3-exclude-an-interface-from-br0).
 
-- Many Raspberry Pi's support up to 32 simultaneous Wi-Fi client [student] devices (IIAB provides you [WiFi firmware alternatives](https://github.com/iiab/iiab/blob/25d8d6a0c8357624829d391d6dc19fcaf913fe20/vars/local_vars_small.yml#L75-L92); if you change this after installing IIAB, you also need to run `cd /opt/iiab/iiab` then `sudo ./runrole firmware`).
+**To undo this later**, setting `use_wired_slaves: False` isn't enough.  Also delete the files that IIAB created for these ports, and then reboot: `/etc/netplan/60-slave-*.yaml` or `/etc/systemd/network/IIAB-Slave-*.network`
 
-- IIAB intentionally does not support attaching Wi-Fi Access Points or Ethernet Routers to Raspberry Pi OS.  The reason is that field implementers prefer hassle-free Internet using ad hoc Ethernet cables (e.g. from the Raspberry Pi IIAB to any nearby/live cablemodem).  If you must attach a Wi-Fi device to your Raspberry Pi IIAB using an Ethernet cable, consider installing [64-bit Ubuntu Server](https://ubuntu.com/download/raspberry-pi) instead of Raspberry Pi OS from the beginning, _before you [install IIAB](https://download.iiab.io)._
-
-- If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix (e.g. any recent version of Ubuntu), then see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [PR #2380](https://github.com/iiab/iiab/pull/2380), [PR #3319](https://github.com/iiab/iiab/pull/3319), [#3330](https://github.com/iiab/iiab/issues/3330), **[#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)**
+See also: [#4448](https://github.com/iiab/iiab/issues/4448), [#3385](https://github.com/iiab/iiab/issues/3385), [PR #4390](https://github.com/iiab/iiab/pull/4390), [PR #4597](https://github.com/iiab/iiab/pull/4597)
 
 ### 10. External Antenna
 
 Here is an August 2025 example, that should be helpful to many others: [#4055](https://github.com/iiab/iiab/issues/4055)
 
-The most important lesson being to set `wifi_up_down: false` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) when using a USB antenna, like the Panda Wireless PAU09 N600.
+The most important lesson being to set `wifi_up_down: False` in /etc/iiab/local_vars.yml when using a USB antenna, like the Panda Wireless PAU09 N600.
+
+<a name="10-netplan"></a>
 
 ### 11. Netplan
 
-[Netplan](https://netplan.io) allows pre-configuring of network interfaces during Ubuntu installation &mdash; and every subsequent boot.  (Netplan was originally designed for the cloud, was mainlined by Ubuntu 18.04 in 2018, and made authoritative starting with Ubuntu 20.04 in 2020.  Netplan should generally work with Linux Mint too.)
+[Netplan](https://netplan.io) configures network interfaces during every boot, on OS's like Ubuntu and Linux Mint.  It reads the files in `/etc/netplan`, and passes their settings to [systemd-networkd](https://www.freedesktop.org/software/systemd/man/latest/systemd-networkd.service.html) or [NetworkManager](https://networkmanager.dev/).  Raspberry Pi OS [also includes Netplan](https://www.raspberrypi.com/news/cloud-init-on-raspberry-pi-os/), which it uses together with NetworkManager.
 
-- Supports [systemd-networkd](https://manpages.ubuntu.com/manpages/jammy/man5/systemd.network.5.html)<!-- https://www.freedesktop.org/software/systemd/man/systemd-networkd.service.html --> and/or [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager)<!-- https://help.ubuntu.com/community/NetworkManager -->.
-- Please see IIAB's `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#ubuntu-2204).
-  - During every boot (or running of `sudo netplan apply`), `/etc/netplan/*.yaml` files take precedence over pre-existing networking files (e.g. specifying what will end up in /run/systemd/network).
-  - If you're expanding your IIAB's [LAN side](#three-network-modes) via an Ethernet cable with Netplan in the mix, see also: [PR #1634](https://github.com/iiab/iiab/pull/1634), [#2379 (comment)](https://github.com/iiab/iiab/issues/2379#issuecomment-630512598), [PR #2380](https://github.com/iiab/iiab/pull/2380), [PR #3319](https://github.com/iiab/iiab/pull/3319), [#3330](https://github.com/iiab/iiab/issues/3330), **[#3385 (comment)](https://github.com/iiab/iiab/issues/3385#issuecomment-1263791330)**, [PR #3537](https://github.com/iiab/iiab/pull/3537)
-    - NOTE: [br0](#how-is-the-bridge-br0-created) (i.e. IIAB's LAN-side bridge) doesn't get defined in `/etc/netplan`, but the underlying systemd files are still used ([PR #3537](https://github.com/iiab/iiab/pull/3537#issuecomment-1514791824)).
-- You can learn a lot from [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration) doc, by looking over their [Netplan examples](https://netplan.io/examples), and reading their [Netplan FAQ](https://netplan.io/faq).
-  - Netplan is [officially coming](https://discourse.ubuntu.com/t/ubuntu-desktop-charting-a-course-for-the-future/38092) to Ubuntu Desktop 23.10+ — see "The future of Netplan desktop integration" within 2023-07-18's ["A declarative approach to Linux networking with Netplan"](https://ubuntu.com/blog/a-declarative-approach-to-linux-networking-with-netplan).
-  - Ubuntu Desktop 23.10 [FYI](https://discourse.ubuntu.com/t/mantic-minotaur-release-notes/35534): "The configuration file /etc/netplan/01-network-manager-all.yaml (which specifies Network Manager as the netplan renderer) has been moved to `/lib/netplan/00-network-manager-all.yaml` to reflect the fact that it should not be edited."
+`sudo iiab-network` creates these files.  Please don't edit them, as they are overwritten each time it runs:
+
+| File in `/etc/netplan` | Purpose |
+|:-----|:--------|
+| `60-iiab.yaml` | Creates the bridge (`br0`), with IP address `10.10.10.10` |
+| `60-WiFi.yaml` | Adds the Wi-Fi hotspot to the bridge |
+| `60-slave-<interface>.yaml` | Adds an Ethernet port to the bridge, if [`use_wired_slaves: True`](#9-optionally-attach-a-wi-fi-access-point-or-ethernet-router-lan-side) |
+| `60-BT-iiab.yaml` | Adds [Bluetooth](#bluetooth) to the bridge, if `bluetooth_enabled: True` |
+
+On Ubuntu, if IIAB's installer finds `50-cloud-init.yaml`, it renames it to `02-iiab-config.yaml` and disables cloud-init.  To change your WAN side settings later, edit that file and then run `sudo netplan apply`
+
+See also:
+
+- `/etc/netplan` examples within [IIAB Platforms > Operating Systems](https://github.com/iiab/iiab/wiki/IIAB-Platforms#ubuntu-2604)
+- Netplan's own [examples](https://github.com/canonical/netplan/tree/main/examples) and [FAQ](https://netplan.io/faq)
+- [Ubuntu's Network Configuration](https://ubuntu.com/server/docs/network-configuration/) doc
 
 ## DNS
 
-DNS (name resolution) for [LAN side](#three-network-modes) clients is provided by [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html).  <!-- service, unless you override that in favor of named (BIND) in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)-->
+[dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides DNS (name resolution) and DHCP (IP addresses) to [LAN side](#three-network-modes) devices.  In _Appliance_ mode there is no LAN side, so IIAB doesn't start it.
 
-However some Linux distributions do not function well with dnsmasq's default service (several of these ship with systemd unit files that have a timing problem).  As a result, IIAB instead uses its own [iiab-dnsmasq](https://github.com/iiab/iiab/blob/d082e8136239851bfc711b28b43a37cadd86af2f/roles/network/tasks/enable_services.yml#L1-L65) service &mdash; to start dnsmasq at the correct time during boot and IIAB disables the OS's stock dnsmasq unit file across all distros, to be safe. Finally, *after* your IIAB install is complete, you can monitor dnsmasq as follows:
-    systemctl status dnsmasq
+- dnsmasq resolves names like `box` and `box.lan` itself.  It sends all other lookups to [systemd-resolved](https://www.freedesktop.org/software/systemd/man/latest/systemd-resolved.service.html) (127.0.0.53) which IIAB installs and turns on.  Or to your own choice of DNS server, if you set `wan_nameserver` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
+- By default, all LAN side devices get their DNS answers from IIAB, whatever DNS server they are set to use.  See [Can Client Devices Reach the Internet?](#can-client-devices-reach-the-internet)
+- While the [Captive Portal](https://wiki.iiab.io/go/FAQ#Captive_Portal_Administration:_What_tips_%26_tricks_exist%3F) is active, dnsmasq answers all other lookups itself.  Names that phones and laptops use to test for Internet access resolve to `198.51.100.1` (an unroutable test address) and other names resolve to IIAB.  This is done by `/etc/dnsmasq.d/capture`, which IIAB adds and removes automatically.  See the [Captive Portal README](https://github.com/iiab/iiab/tree/master/roles/captiveportal#readme).
 
-🍒 GURU TIPS 🍒
+To check on dnsmasq, run:
 
-IN [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes):
+```
+systemctl status dnsmasq
+```
 
- &nbsp; &nbsp; (1a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides a caching name server, just for the IIAB box itself (on Raspberry Pi OS only).
-
- &nbsp; &nbsp; (1b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).
-
-<!--
-<strike>dnsmasq is _disabled_ when IIAB is in Appliance mode.  _[No longer true as of mid-2019?]</strike>_
--->
-
-OUTSIDE OF [APPLIANCE MODE](https://github.com/iiab/iiab/wiki/IIAB-Networking#three-network-modes):
-
- &nbsp; &nbsp; (2a) [dnsmasq](https://thekelleys.org.uk/dnsmasq/doc.html) provides _both DHCP and DNS server functionality_ for the [LAN side](#three-network-modes) clients.  On Raspberry Pi OS, dnsmasq provides DNS lookups for the box itself.
-
- &nbsp; &nbsp; (2b) Ubuntu 18.04+ [systemd-resolved](https://www.freedesktop.org/software/systemd/man/systemd-resolved.service.html) runs on 127.0.0.53 providing DNS lookups (as seen in /etc/resolv.conf).  But all LAN side clients use dnsmasq.
-<!--
-<strike>dnsmasq provides _both DHCP and DNS server functionality_ when IIAB isn't in Appliance mode.</strike>
-
-<strike>3) While LAN side clients use dnsmasq, IIAB boxes use one of the following to get their own DNS from upstream:</strike>
-
-<strike>`systemctl status dhcpcd              # Raspbian`</strike><br>
-<strike>`systemctl status systemd-networkd    # Debian 9 Stretch`</strike><br>
-<strike>`systemctl status  ? ? ?              # Debian 10 Buster`</strike><br>
-<strike>`systemctl status systemd-resolved    # Ubuntu 18.04 (see netplan.io, replacing ifupdown)`</strike>
--->
-
- &nbsp; &nbsp; (3) On Raspberry Pi OS, note that (a) systemd service [wpa_supplicant](https://en.wikipedia.org/wiki/Wpa_supplicant) [was, up until Raspberry Pi OS Bullseye] started by the [dhcpcd](https://roy.marples.name/projects/dhcpcd/) service [however since Raspberry Pi OS Bookworm was released 2023-10-11, wpa-supplicant appears to instead now be started by NetworkManager] (b) your building's Wi-Fi SSID and password can be put into /etc/wpa_supplicant/wpa_supplicant.conf by running the `sudo raspi-config` command.
+It's normal for this to say `disabled` next to `active (running)`.  IIAB starts dnsmasq when the bridge (`br0`) comes up, rather than at a fixed point during boot.  IIAB also makes systemd restart dnsmasq if it fails, using `/etc/systemd/system/dnsmasq.service.d/iiab.conf`
 
 ## List of Ports / Services
 
 Many of the port numbers below can be changed when installing IIAB.  If you need to do this, look over the default ports in [default_vars.yml](https://github.com/iiab/iiab/blob/master/vars/default_vars.yml), and then override those that are necessary within [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F)
 
-|Protocol  | Port                              |Service                                         |
-|:--------:|:---------------------------------:|------------------------------------------------|
-| TCP      | 22                                | sshd                                           |
-| TCP      | 80                                | [nginx (was apache2)](https://github.com/iiab/iiab/tree/master/roles/nginx#readme)                            |
-| TCP      | 83, 5060, 5160, 5161, 10000-20000 | pbx (Asterisk & FreePBX)                       |
-| UDP      | 137, 138                          | samba                                          |
-| TCP      | 139, 445                          | samba                                          |
-| TCP      | 631                               | cups (printing)                                |
-| TCP      | 873                               | xinetd (xs-rsync, for legacy XOs) [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/0-DEPRECATED-ROLES/idmgr) |
-| UDP      | 1194                              | openvpn outgoing and not in iptables           |
-| TCP      | 1705                              | openvpn outgoing handle announcements          |        
-| TCP      | 1880                              | nodered                                        |
-| TCP      | 1883                              | mosquitto                                      |
-| TCP      | 3000                              | kiwix-serve                                    |
-| TCP      | 3128, 3129                        | squid                                          |
-| TCP      | 3130                              | squid / dansguardian [[DEPRECATED]](https://github.com/iiab/iiab/blob/master/roles/network/tasks/dansguardian.yml.unused)              |
-| TCP      | 4244                              | internetarchive                                |
-| TCP      | 4369, 5222, 5223, 5280, 47893     | ejabberd OR ejabberd-xs [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/0-DEPRECATED-ROLES/ejabberd)           |
-| UDP      | 5353                              | avahi, mDNS, bonjour                           |
-| UDP      | 5959-5970                         | remoteit (outbound traffic)                    |
-| TCP      | 8000                              | jupyterhub                                     |
-| TCP      | 8006                              | kalite-serve-fr [DEPRECATED]                   |
-| TCP      | 8007                              | kalite-serve-es [DEPRECATED]                   |
-| TCP      | 8008                              | kalite-serve (English & others) [DEPRECATED]   |
-| TCP      | 8009                              | kolibri                                        |
-| TCP      | 8010                              | calibre-serve (if avoiding idmgr/8080)         |
-| TCP      | 8080                              | calibre-serve OR idmgr (for legacy XOs)        |
-| TCP      | 1935, 8081                        | cham video streaming server (nginx,rtmp) [[PROPOSED]](https://github.com/iiab/iiab/pull/1743) |
-| TCP      | 8083                              | calibre-web                                    |
-| TCP      | 8089                              | sugarizer                                      |
-| TCP      | 8090                              | apache2 (NGINX proxying to legacy svcs) [[DEPRECATED]](https://github.com/iiab/iiab/tree/master/roles/nginx#readme) |
-| TCP      | 9090                              | captiveportal                                  |
-| TCP      | 9091, 51413                       | transmission (BitTorrent downloader)           |
-| TCP      | 10000-10499, 12080 (main), 12443  | azuracast                                      |
-| TCP      | 27017 (formerly 27018)            | mongodb (if used by Sugarizer)                 |
-| TCP      | 27701                             | anki sync server                               |
-| UDP      | 30000                             | minetest (Minecraft, but open source!)         |
+The **WAN side** column shows which values of [`ports_externally_visible`](#choose-which-ports-are-open) open the port to your building's network.  "3+" means 3, 4 or 5.  On the **LAN side**, all ports are open except for databases.
 
-### Firewall (iptables)
+| Protocol | Port | Service | WAN side |
+|:--------:|:----:|:--------|:--------:|
+| TCP | 22 | sshd | 1+ |
+| TCP, UDP | 53 | dnsmasq (DNS) | LAN side only |
+| UDP | 67 | dnsmasq (DHCP) | LAN side only |
+| TCP | 80 | [NGINX](https://github.com/iiab/iiab/tree/master/roles/nginx#readme): home page, Admin Console and most web apps | 2+ |
+| TCP | 83 | PBX: FreePBX's web interface | 3+ if enabled |
+| UDP | 137, 138 | Samba | 4+ (see below) |
+| TCP | 139, 445 | Samba | 4+ (see below) |
+| TCP | 631 | CUPS (printing) | 3+ |
+| TCP | 1880 | Node-RED | 3+ |
+| TCP | 1883 | Mosquitto | 3+ |
+| TCP | 2222 | Forgejo (SSH) | 5 |
+| TCP | 3000 | Kiwix | 3+ |
+| TCP | 3128, 3129 | Squid | 5 |
+| TCP | 3300 | Forgejo | Never: only listens on 127.0.0.1 |
+| TCP | 3306 | MariaDB (MySQL) | Never: database |
+| TCP | 4244 | Internet Archive | 3+ if enabled |
+| TCP | 4949 | Munin | 5 |
+| UDP | 5060, 5160, 5161, 10000-20000 | PBX: Asterisk phone calls | 3+ if enabled |
+| UDP | 5353 | Avahi (mDNS, Bonjour) | Always |
+| TCP | 5432 | PostgreSQL | Never: database |
+| UDP | 5959-5970 | [remote.it](https://github.com/iiab/iiab/tree/master/roles/remoteit#readme) | Outbound traffic |
+| TCP | 8000 | JupyterHub | 3+ |
+| TCP | 8009 | Kolibri | 3+ |
+| TCP | 8080 | Calibre | 3+ |
+| TCP | 8083 | Calibre-Web | 3+ |
+| TCP | 8089 | Sugarizer | 3+ |
+| TCP | 9091 | Transmission (web interface) | 3+ |
+| TCP | 10000-10499, 12080 (main), 12443 | AzuraCast | 3+ if enabled |
+| TCP | 27017 | MongoDB (if used by Sugarizer) | Never: only listens on 127.0.0.1 |
+| TCP | 27701 | Anki sync server [[PROPOSED]](https://github.com/iiab/iiab/pull/4389) | |
+| UDP | 30000 | Luanti (formerly Minetest) | 3+ |
+| TCP | 51413 | Transmission (BitTorrent peers) | 3+ if enabled |
+| TCP | 61734 | Gitea | 5 |
 
-On the [LAN side](#three-network-modes), all ports except for [databases ports](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L127-L139) are generally open.
+- **Admin Console and Captive Portal** don't use ports of their own.  NGINX passes requests to them using the Unix sockets `/run/admin-console/gunicorn.sock` and `/run/captiveportal/gunicorn.sock`
+- **Samba** itself only accepts devices with a 10.10.10.x address, so opening its ports on the WAN side isn't enough.  See `hosts allow` in [smb.conf.j2](https://github.com/iiab/iiab/blob/master/roles/samba/templates/smb.conf.j2).
+- **No longer used by IIAB**: 873 (xs-rsync), 1194 and 1705 (OpenVPN), 3130 (DansGuardian), 4369, 5222, 5223, 5280 and 47893 (ejabberd), 8006 to 8008 (KA Lite), 8010 (Calibre, alongside idmgr), 8090 (Apache), 9090 (Captive Portal).  Some of these can still be in use on older IIAB's.
 
-On the [WAN side](#three-network-modes), "campus access" to [10+ common IIAB services](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L163-L190) like Kiwix (3000), KA Lite (8008) and Calibre (8010 or 8080) is enabled by default.  Override this default by uncommenting **just one** of the following lines in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F):
+<a name="firewall-iptables"></a>
 
-    #ports_externally_visible: 0 # none
-    #ports_externally_visible: 1 # ssh only
-    #ports_externally_visible: 2 # ssh + http-or-https (for Admin Console's box.lan/admin too)
-    ports_externally_visible: 3  # ssh + http-or-https + common IIAB services  <--  DEFAULT
-    #ports_externally_visible: 4 # ssh + http-or-https + common IIAB services + Samba
-    #ports_externally_visible: 5 # all but databases
+## Firewall (ufw)
 
-If your IIAB is already installed, run [sudo iiab-network](https://github.com/iiab/iiab/blob/master/iiab-network) to put this firewall change into effect.
+IIAB's firewall is [ufw](https://help.ubuntu.com/community/UFW) (Uncomplicated Firewall).  It replaced iptables-persistent in [PR #4614](https://github.com/iiab/iiab/pull/4614).  IIAB sets it up using the `iiab-gen-iptables` command, which runs automatically as part of `sudo iiab-network`
 
-If necessary, you can further customize your iptables firewall by modifying [/opt/iiab/iiab/roles/network/templates/gateway/iiab-gen-iptables](https://github.com/iiab/iiab/blob/master/roles/network/templates/gateway/iiab-gen-iptables) (part of Ansible's [network](https://github.com/iiab/iiab/tree/master/roles/network#readme) role, this is the template for the `/usr/bin/iiab-gen-iptables` command).  As above, you'd then need to run `sudo iiab-network` to put your firewall changes into effect.
+- **[LAN side](#three-network-modes)**: Devices can reach all of IIAB's ports, except databases (ports 111, 3306, 5432 and 5984).
+- **[WAN side](#three-network-modes)**: Everything is blocked, except for the ports that you choose to open just below.
+- **From the LAN side to the Internet**: Refused, unless [you allow it](#can-client-devices-reach-the-internet).
 
-To see your current firewall rules, run `iptables-save` (which is more reliable than looking at `/etc/iptables/rules.v4`).  Use commands like `iptables -L -n` &mdash; also running `iptables -L -v -t nat` and `lsmod` can be useful, e.g. if verifying that 'MASQUERADING' is on (for IIAB's gateway behavior, summarized further above).
+### Choose Which Ports Are Open
 
-And if you really want to get rid of all iptables firewall rules, running `iptables -F` is the most important of [3 commands](https://github.com/iiab/iiab/blob/60763fab8e41ee126a21af250cb6639203cbaed3/roles/network/templates/gateway/iiab-gen-iptables#L115-L118).
+Set `ports_externally_visible` in [/etc/iiab/local_vars.yml](https://wiki.iiab.io/go/FAQ#What_is_local_vars.yml_and_how_do_I_customize_it%3F) to one of these values, to choose what your building's network can reach.  **In _Appliance_ mode, this applies to all devices**, as there is no LAN side.
+
+| Value | Opens on the WAN side |
+|:-----:|:----------------------|
+| `0` | Nothing |
+| `1` | SSH |
+| `2` | SSH and web (port 80), which includes Admin Console |
+| `3` | **DEFAULT**: SSH, web and common IIAB services like Kiwix, Kolibri and Calibre-Web.  See ["3+" in the list of ports](#list-of-ports--services). |
+| `4` | All of the above, and Samba |
+| `5` | Everything except databases |
+
+Then run `sudo iiab-network` to put this into effect.
+
+With value `3` or higher, ports marked "3+" are opened even if you haven't installed that app.  Ports marked "3+ if enabled" are only opened if the app is enabled.
+
+IPv6: On the WAN side, only these are open over IPv6: web, Transmission's BitTorrent port, Internet Archive and PBX.  Everything else, including SSH, is only open over IPv4.
+
+### Add Your Own Firewall Rules
+
+Use `ufw` commands.  There's no need to edit IIAB's own `iiab-gen-iptables` template any more: IIAB labels its rules with the comment `iiab-gen-iptables`, and only ever replaces those.  Your own rules are kept.
+
+In these examples, replace `eth0` with your WAN side interface.  (Run `grep WAN_DEVICE /etc/iiab/iiab.env` to see its name.)
+
+To open a port on the WAN side, e.g. for SSH access to Forgejo:
+
+```
+sudo ufw allow in on eth0 to any port 2222 proto tcp comment 'Forgejo SSH'
+```
+
+To close a port that IIAB opens, e.g. for Kiwix:
+
+```
+sudo ufw prepend deny in on eth0 to any port 3000 comment 'No Kiwix on WAN'
+```
+
+`prepend` is needed because the first matching rule wins.  Do **not** add `proto tcp` to this one: ufw would then treat it as a duplicate of IIAB's own rule, and skip it.
+
+To remove a rule, run `sudo ufw status numbered` to find its number, and then `sudo ufw delete NUMBER`
+
+### Inspect the Firewall
+
+| Command | What it shows |
+|:--------|:--------------|
+| `sudo ufw status verbose` | Firewall rules |
+| `sudo iptables -t nat -S` | Redirects and Internet sharing, which `ufw status` doesn't show.  `MASQUERADE` means that Internet sharing is on. |
+| `sudo iptables-save`<br>`sudo ip6tables-save` | Everything, for IPv4 and IPv6 |
+| `sudo iiab-gen-iptables --verbose` | Rebuilds the firewall, showing each step |
+
+ufw logs blocked traffic by default.  To see it, run `sudo dmesg | grep UFW`.  If this fills up your logs, run `sudo ufw logging off`
+
+### If Your Internet Connection Changes
+
+IIAB opens WAN side ports on each interface that has a default route (i.e. a connection to a router) at the time.  If you later connect your IIAB in another way, e.g. with a USB Ethernet adapter, or Wi-Fi instead of Ethernet, then the new connection starts out fully blocked, including SSH.  To fix this, run:
+
+```
+sudo iiab-gen-iptables
+```
+
+- **In _Appliance_ mode**, make sure that your IIAB is connected to its network before you run this.  Otherwise no ports are opened at all, and you'll need a screen and keyboard to log in.
+- IIAB supports up to 2 such connections at once.  If there are more, `sudo iiab-network` stops with an error.
+
+### Turn the Firewall Off
+
+To turn off the firewall, run `sudo ufw disable`
+
+This also turns off [Internet sharing](#can-client-devices-reach-the-internet) and the [Captive Portal](https://wiki.iiab.io/go/FAQ#Captive_Portal_Administration:_What_tips_%26_tricks_exist%3F)'s redirects, from the next reboot onwards.
+
+To turn it back on, run `sudo ufw enable`.  It's also turned back on by `iiab-gen-iptables`, `iiab-network`, `iiab-internet-on` and `iiab-internet-off`.
+
+If you'd rather manage your own firewall, see [Can I Opt Out of Networking?](#8-can-i-opt-out-of-networking)
+
+NOTE: Docker sets up its own firewall rules, that [bypass ufw](https://docs.docker.com/engine/network/packet-filtering-firewalls/#docker-and-ufw).  So if Docker is installed (e.g. for AzuraCast) `iiab-gen-iptables` also manages Docker's `DOCKER-USER` chain, and replaces any rules that you put there.
+
+### Upgrade an Older IIAB to ufw
+
+If your IIAB was installed before [PR #4614](https://github.com/iiab/iiab/pull/4614), `sudo iiab-network` will stop and ask you to run the following, once you've updated IIAB's code:
+
+```
+cd /opt/iiab/iiab
+sudo ./runrole --reinstall network
+sudo reboot
+```
+
+This installs ufw and removes iptables-persistent.  Customizations that you made in `/etc/iptables/rules.v4`, or in your own copy of `iiab-gen-iptables`, need to be redone as [ufw rules](#add-your-own-firewall-rules).
 
 **_Please also read ["Any other networking tips?"](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F) within [FAQ.IIAB.IO](https://wiki.iiab.io/go/FAQ)_**
-
-<!--
-## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
-- Simplify high-level explanations
-  - Scope & audience
-  - Paint the landscape, as simply as possible
-## DOC REFINEMENT IDEAS: (JV/AH 2022-10-24 DRAFT)
-  - Outline [NetworkManager](https://en.wikipedia.org/wiki/NetworkManager), [systemd](https://en.wikipedia.org/wiki/Systemd), [netplan](https://netplan.io) configuration tips from https://github.com/iiab/iiab/wiki/IIAB-Platforms &mdash; which other [key concepts](https://ubuntu.com/server/docs/network-configuration) ?
-  - For the ["Common Customizations"](#common-customizations) section especially?
-  - Mention past/future trends on Raspberry Pi & mainline OS's
-- Contextualize or mention associated mini-docs like:
-  - https://github.com/iiab/iiab/tree/master/roles/network#readme
-  - FAQ.IIAB.IO -> [18 How do I provide Wi-Fi (wireless) to all my kids?](https://wiki.iiab.io/go/FAQ#How_do_I_provide_Wi-Fi_(wireless)_to_all_my_kids%3F)
-  - FAQ.IIAB.IO -> [19 Can I create a Wi-Fi hotspot using an old laptop?](https://wiki.iiab.io/go/FAQ#Can_I_create_a_Wi-Fi_hotspot_using_an_old_laptop%3F)
-  - FAQ.IIAB.IO -> [20 How do I change the wireless network name?](https://wiki.iiab.io/go/FAQ#How_do_I_change_the_wireless_network_name%3F)
-  - FAQ.IIAB.IO -> [21 Can I name my server something other than http://BOX.LAN ?](https://wiki.iiab.io/go/FAQ#Can_I_name_my_server_something_other_than_http://BOX.LAN_%3F)
-  - FAQ.IIAB.IO -> [22 How do I set a static IP address?](https://wiki.iiab.io/go/FAQ#How_do_I_set_a_static_IP_address%3F)
-  - FAQ.IIAB.IO -> [23 Any other networking tips?](https://wiki.iiab.io/go/FAQ#Any_other_networking_tips%3F)
-- Delineate advanced (lesser supported) networking options
-  - Make 100% clear these are AT YOUR OWN RISK
-  - Provide tips to lead people in the right direction
-- Delineate UNSUPPORTED options!
--->
